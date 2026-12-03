@@ -1,0 +1,72 @@
+[
+ {
+  "text": "今天的天气。",
+  "ok": true,
+  "asr": "今天的天气",
+  "seed": 1234,
+  "same_seed_as_before": false,
+  "asr_same_as_before": null,
+  "len_now": 1.32,
+  "len_before": null
+ },
+ {
+  "text": "今天的天气很好。",
+  "ok": true,
+  "asr": "今天的天气很好",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.81,
+  "len_before": 1.81
+ },
+ {
+  "text": "早上有一点冷。",
+  "ok": true,
+  "asr": "早上有一点冷",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.5,
+  "len_before": 1.5
+ },
+ {
+  "text": "中午太阳出来了，",
+  "ok": true,
+  "asr": "中午太阳出来了",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.49,
+  "len_before": 1.49
+ },
+ {
+  "text": "天气很热。",
+  "ok": true,
+  "asr": "天气很热",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.121,
+  "len_before": 1.121
+ },
+ {
+  "text": "我和朋友去公园走一走。",
+  "ok": true,
+  "asr": "我和朋友去公园走一走",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 2.45,
+  "len_before": 2.45
+ },
+ {
+  "text": "我们在外面玩得很开心。",
+  "ok": true,
+  "asr": "我们在外面玩的很开心",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 2.5,
+  "len_before": 2.5
+ }
+]

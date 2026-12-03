@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 400 260" width="400" height="260">
+  <!-- 原创插图：家附近只有一个篮筐的室外篮球场（水彩风格，纯 SVG 手绘，无外部素材） -->
+  <defs>
+    <filter id="wc" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="7" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="3.2" xChannelSelector="R" yChannelSelector="G" result="d"/>
+      <feGaussianBlur in="d" stdDeviation="0.35"/>
+    </filter>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="5"/></filter>
+    <filter id="soft2" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="2"/></filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3" result="g"/>
+      <feColorMatrix in="g" type="matrix" values="0 0 0 0 0.45  0 0 0 0 0.38  0 0 0 0 0.3  0 0 0 0.09 0"/>
+    </filter>
+    <filter id="edge" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="5"/></filter>
+    <mask id="fade" maskUnits="userSpaceOnUse" x="0" y="0" width="400" height="260">
+      <rect x="7" y="7" width="386" height="246" rx="4" fill="#fff" filter="url(#edge)"/>
+    </mask>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d3e6ee"/><stop offset="0.6" stop-color="#e8f0ec"/><stop offset="1" stop-color="#f6f0e2"/></linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ece2d2"/><stop offset="1" stop-color="#e2d4bf"/></linearGradient>
+    <linearGradient id="court" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b4cdc2"/><stop offset="1" stop-color="#9dbcaf"/></linearGradient>
+    <linearGradient id="key" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9a78a"/><stop offset="1" stop-color="#cf9677"/></linearGradient>
+    <linearGradient id="trunk" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a98463"/><stop offset="0.5" stop-color="#9a7656"/><stop offset="1" stop-color="#7f5f45"/></linearGradient>
+    <radialGradient id="ball" cx="0.38" cy="0.35" r="0.7"><stop offset="0" stop-color="#f6b072"/><stop offset="0.6" stop-color="#e8874a"/><stop offset="1" stop-color="#cf6d35"/></radialGradient>
+    <linearGradient id="bottle" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9fc6d6"/><stop offset="0.45" stop-color="#c6e0ea"/><stop offset="1" stop-color="#88b4c6"/></linearGradient>
+    <linearGradient id="shoe" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbf8f2"/><stop offset="1" stop-color="#e7e0d4"/></linearGradient>
+  </defs>
+
+  <g mask="url(#fade)">
+    <!-- 天空和地面 -->
+    <rect width="400" height="260" fill="url(#sky)"/>
+    <rect x="0" y="128" width="400" height="132" fill="url(#ground)"/>
+    <g filter="url(#wc)">
+<g fill="#a9c79a"><ellipse cx="31.1" cy="118.8" rx="16" ry="9.1"/><ellipse cx="38.7" cy="115.7" rx="14.3" ry="8"/><ellipse cx="43.7" cy="111.7" rx="15.4" ry="9.1"/><ellipse cx="38.9" cy="119.6" rx="15.6" ry="9.4"/><ellipse cx="25.3" cy="104.3" rx="16" ry="8.2"/><ellipse cx="47.1" cy="113.4" rx="16.6" ry="9.8"/><ellipse cx="26" cy="105.2" rx="17" ry="8.6"/></g>
+<g fill="#bbd5aa"><ellipse cx="41.2" cy="107.8" rx="11.3" ry="6.5"/><ellipse cx="38.7" cy="108.2" rx="11.9" ry="7.2"/><ellipse cx="20.2" cy="113.9" rx="13.1" ry="8.1"/><ellipse cx="21.8" cy="102.7" rx="14.7" ry="7.6"/><ellipse cx="35.4" cy="116.5" rx="14.3" ry="7.3"/><ellipse cx="25.9" cy="102.3" rx="13" ry="6.7"/><ellipse cx="41.1" cy="112.8" rx="11.1" ry="7.8"/></g>
+<g fill="#cde2bb"><ellipse cx="20.1" cy="109.4" rx="10.8" ry="6.3"/><ellipse cx="35.2" cy="108.1" rx="10.6" ry="5.3"/><ellipse cx="34.6" cy="103.9" rx="11.5" ry="5.3"/><ellipse cx="34.4" cy="108.7" rx="9" ry="5.4"/><ellipse cx="20.6" cy="105.1" rx="11.1" ry="5.3"/><ellipse cx="36.9" cy="106.1" rx="9.8" ry="5.6"/><ellipse cx="20" cy="103.3" rx="10.3" ry="6.4"/></g>
+      <g fill="#a9c79a"><ellipse cx="92.8" cy="115.6" rx="12.2" ry="8.3"/><ellipse cx="79.1" cy="113.7" rx="14.8" ry="8.8"/><ellipse cx="81.7" cy="106.5" rx="12" ry="8.7"/><ellipse cx="105.5" cy="103.6" rx="15" ry="8.7"/><ellipse cx="87.1" cy="116.9" rx="15.2" ry="10.8"/><ellipse cx="103.3" cy="112.8" rx="13.7" ry="8.6"/><ellipse cx="83.1" cy="109.8" rx="15.3" ry="9.8"/></g>
+<g fill="#bbd5aa"><ellipse cx="86.2" cy="112.1" rx="12.6" ry="8.7"/><ellipse cx="80.6" cy="105" rx="11" ry="7"/><ellipse cx="86" cy="109.8" rx="9.6" ry="8.2"/><ellipse cx="88.2" cy="111.9" rx="10.7" ry="9.1"/><ellipse cx="93.4" cy="110.5" rx="11.7" ry="7.3"/><ellipse cx="82.9" cy="110" rx="11.4" ry="8.9"/><ellipse cx="96" cy="108.6" rx="12.2" ry="8.2"/></g>
+<g fill="#cde2bb"><ellipse cx="89" cy="106.9" rx="8.6" ry="5.3"/><ellipse cx="85.1" cy="96.2" rx="9.4" ry="7"/><ellipse cx="95.2" cy="103.5" rx="9.5" ry="6"/><ellipse cx="96.4" cy="100.5" rx="8.2" ry="5.6"/><ellipse cx="82.8" cy="104.4" rx="10" ry="5.8"/><ellipse cx="93.9" cy="103" rx="9.5" ry="5.9"/><ellipse cx="86.9" cy="109.5" rx="8.5" ry="5.6"/></g>
+      <g fill="#a9c79a"><ellipse cx="204.6" cy="95.4" rx="14.3" ry="8.8"/><ellipse cx="192.8" cy="95" rx="14.9" ry="11.4"/><ellipse cx="197.6" cy="114.3" rx="15.1" ry="10.6"/><ellipse cx="195.4" cy="95.5" rx="17" ry="9.7"/><ellipse cx="205.2" cy="93.6" rx="14.7" ry="9.1"/><ellipse cx="205.2" cy="95.8" rx="13.5" ry="9.5"/><ellipse cx="192" cy="95.2" rx="15.9" ry="9.5"/></g>
+<g fill="#bbd5aa"><ellipse cx="192.1" cy="93.2" rx="14.4" ry="8.6"/><ellipse cx="190" cy="94.1" rx="14.6" ry="7.3"/><ellipse cx="190.1" cy="106" rx="13.1" ry="7.5"/><ellipse cx="206.5" cy="97.4" rx="13.4" ry="8.1"/><ellipse cx="201.7" cy="106.4" rx="11.5" ry="9.6"/><ellipse cx="195.5" cy="92.8" rx="10.8" ry="8.1"/><ellipse cx="208.2" cy="97.5" rx="12.2" ry="8.3"/></g>
+<g fill="#cde2bb"><ellipse cx="204.3" cy="101.1" rx="9.7" ry="7.2"/><ellipse cx="186.4" cy="101.1" rx="11.4" ry="7.5"/><ellipse cx="190.5" cy="93.4" rx="11" ry="7.3"/><ellipse cx="187.2" cy="97.6" rx="9.6" ry="5.8"/><ellipse cx="195.8" cy="92.5" rx="10.8" ry="6"/><ellipse cx="202.6" cy="99.1" rx="9.5" ry="6.2"/><ellipse cx="184.9" cy="99.7" rx="9.6" ry="7.5"/></g>
+      <g fill="#a9c79a"><ellipse cx="254" cy="116.6" rx="11" ry="8"/><ellipse cx="252.6" cy="115.1" rx="10.9" ry="7.7"/><ellipse cx="265.6" cy="112.7" rx="14.1" ry="6.9"/><ellipse cx="260.1" cy="118.6" rx="13.1" ry="7.6"/><ellipse cx="266" cy="108.8" rx="11.9" ry="7"/><ellipse cx="265.4" cy="115.5" rx="11.5" ry="8.1"/><ellipse cx="251.2" cy="104.7" rx="11" ry="6.8"/></g>
+<g fill="#bbd5aa"><ellipse cx="259.2" cy="112.9" rx="9.9" ry="6.6"/><ellipse cx="248.5" cy="109.8" rx="11.1" ry="5.9"/><ellipse cx="247.7" cy="104.7" rx="11.2" ry="6"/><ellipse cx="263.3" cy="107.2" rx="11.3" ry="5.7"/><ellipse cx="249.8" cy="108.3" rx="11.3" ry="6.6"/><ellipse cx="262.2" cy="103.4" rx="10.8" ry="6.6"/><ellipse cx="245.1" cy="109.8" rx="10.4" ry="6.8"/></g>
+<g fill="#cde2bb"><ellipse cx="262.4" cy="107.4" rx="9.4" ry="5.5"/><ellipse cx="253.2" cy="110.4" rx="6.9" ry="5"/><ellipse cx="257.4" cy="108.3" rx="8.9" ry="4.4"/><ellipse cx="254.7" cy="111.1" rx="7.1" ry="5"/><ellipse cx="245.8" cy="104.1" rx="9.1" ry="4.7"/><ellipse cx="248.9" cy="108.4" rx="9.4" ry="4.5"/><ellipse cx="257.4" cy="108.9" rx="8.1" ry="5.2"/></g>
+      <!-- 球场后面的铁丝网 -->
+      <g stroke="#c9c9c2" stroke-width="0.6" opacity="0.7"><line x1="0" y1="98" x2="30" y2="130"/><line x1="30" y1="98" x2="0" y2="130"/><line x1="10" y1="98" x2="40" y2="130"/><line x1="40" y1="98" x2="10" y2="130"/><line x1="20" y1="98" x2="50" y2="130"/><line x1="50" y1="98" x2="20" y2="130"/><line x1="30" y1="98" x2="60" y2="130"/><line x1="60" y1="98" x2="30" y2="130"/><line x1="40" y1="98" x2="70" y2="130"/><line x1="70" y1="98" x2="40" y2="130"/><line x1="50" y1="98" x2="80" y2="130"/><line x1="80" y1="98" x2="50" y2="130"/><line x1="60" y1="98" x2="90" y2="130"/><line x1="90" y1="98" x2="60" y2="130"/><line x1="70" y1="98" x2="100" y2="130"/><line x1="100" y1="98" x2="70" y2="130"/><line x1="80" y1="98" x2="110" y2="130"/><line x1="110" y1="98" x2="80" y2="130"/><line x1="90" y1="98" x2="120" y2="130"/><line x1="120" y1="98" x2="90" y2="130"/><line x1="100" y1="98" x2="130" y2="130"/><line x1="130" y1="98" x2="100" y2="130"/><line x1="110" y1="98" x2="140" y2="130"/><line x1="140" y1="98" x2="110" y2="130"/><line x1="120" y1="98" x2="150" y2="130"/><line x1="150" y1="98" x2="120" y2="130"/><line x1="130" y1="98" x2="160" y2="130"/><line x1="160" y1="98" x2="130" y2="130"/><line x1="140" y1="98" x2="170" y2="130"/><line x1="170" y1="98" x2="140" y2="130"/><line x1="150" y1="98" x2="180" y2="130"/><line x1="180" y1="98" x2="150" y2="130"/><line x1="160" y1="98" x2="190" y2="130"/><line x1="190" y1="98" x2="160" y2="130"/><line x1="170" y1="98" x2="200" y2="130"/><line x1="200" y1="98" x2="170" y2="130"/><line x1="180" y1="98" x2="210" y2="130"/><line x1="210" y1="98" x2="180" y2="130"/><line x1="190" y1="98" x2="220" y2="130"/><line x1="220" y1="98" x2="190" y2="130"/><line x1="200" y1="98" x2="230" y2="130"/><line x1="230" y1="98" x2="200" y2="130"/><line x1="210" y1="98" x2="240" y2="130"/><line x1="240" y1="98" x2="210" y2="130"/><line x1="220" y1="98" x2="250" y2="130"/><line x1="250" y1="98" x2="220" y2="130"/><line x1="230" y1="98" x2="260" y2="130"/><line x1="260" y1="98" x2="230" y2="130"/><line x1="240" y1="98" x2="270" y2="130"/><line x1="270" y1="98" x2="240" y2="130"/><line x1="250" y1="98" x2="280" y2="130"/><line x1="280" y1="98" x2="250" y2="130"/><line x1="260" y1="98" x2="290" y2="130"/><line x1="290" y1="98" x2="260" y2="130"/><line x1="270" y1="98" x2="300" y2="130"/><line x1="300" y1="98" x2="270" y2="130"/><line x1="280" y1="98" x2="310" y2="130"/><line x1="310" y1="98" x2="280" y2="130"/><line x1="290" y1="98" x2="320" y2="130"/><line x1="320" y1="98" x2="290" y2="130"/><line x1="300" y1="98" x2="330" y2="130"/><line x1="330" y1="98" x2="300" y2="130"/><line x1="310" y1="98" x2="340" y2="130"/><line x1="340" y1="98" x2="310" y2="130"/><line x1="320" y1="98" x2="350" y2="130"/><line x1="350" y1="98" x2="320" y2="130"/><line x1="330" y1="98" x2="360" y2="130"/><line x1="360" y1="98" x2="330" y2="130"/><line x1="340" y1="98" x2="370" y2="130"/><line x1="370" y1="98" x2="340" y2="130"/><line x1="350" y1="98" x2="380" y2="130"/><line x1="380" y1="98" x2="350" y2="130"/><line x1="360" y1="98" x2="390" y2="130"/><line x1="390" y1="98" x2="360" y2="130"/><line x1="370" y1="98" x2="400" y2="130"/><line x1="400" y1="98" x2="370" y2="130"/><line x1="380" y1="98" x2="410" y2="130"/><line x1="410" y1="98" x2="380" y2="130"/><line x1="390" y1="98" x2="420" y2="130"/><line x1="420" y1="98" x2="390" y2="130"/></g>
+      <g fill="#b9b8b0"><rect x="0" y="96" width="400" height="2.2"/></g>
+      <g fill="#aeada5"><rect x="8" y="96" width="2.6" height="36"/><rect x="78" y="96" width="2.6" height="36"/><rect x="148" y="96" width="2.6" height="36"/><rect x="218" y="96" width="2.6" height="36"/><rect x="288" y="96" width="2.6" height="36"/><rect x="358" y="96" width="2.6" height="36"/></g>
+      <!-- 球场（只画半场） -->
+      <polygon points="12,132 278,132 334,262 -40,262" fill="url(#court)"/>
+      <polygon points="118,132 172,132 182,176 108,176" fill="url(#key)"/>
+      <g fill="none" stroke="#f7f4ec" stroke-width="2" stroke-linejoin="round" opacity="0.95">
+        <polygon points="12,132 278,132 334,262 -40,262"/>
+        <polygon points="118,132 172,132 182,176 108,176"/>
+        <ellipse cx="145" cy="176" rx="37" ry="9"/>
+        <path d="M50,132 C46,178 92,214 145,214 C198,214 244,178 240,132"/>
+      </g>
+      <!-- 篮球架（只有一个篮筐） -->
+      <rect x="142" y="58" width="6" height="74" fill="#9aa4a8"/>
+      <rect x="142" y="58" width="2" height="74" fill="#c4ccd0"/>
+      <ellipse cx="145" cy="133" rx="9" ry="2.4" fill="#8a9296"/>
+      <rect x="130" y="52" width="30" height="5" fill="#9aa4a8"/>
+      <rect x="120" y="50" width="50" height="34" rx="1.5" fill="#fbfaf6" stroke="#c8ced0" stroke-width="1.5"/>
+      <rect x="135" y="64" width="20" height="14" fill="none" stroke="#e17b55" stroke-width="1.6"/>
+      <rect x="143" y="84" width="4" height="4" fill="#d9683f"/>
+      <g stroke="#f4f2ec" stroke-width="1" fill="none" opacity="0.95">
+        <path d="M136,89 L139,102 M140.5,90 L141.5,103 M145,90.5 L145,103.5 M149.5,90 L148.5,103 M154,89 L151,102"/>
+        <path d="M137,94 L153,94 M138.5,98.5 L151.5,98.5 M139.5,102.5 L150.5,102.5"/>
+      </g>
+      <ellipse cx="145" cy="89" rx="9.5" ry="2.4" fill="none" stroke="#e06f3e" stroke-width="2"/>
+      <!-- 地上的篮球 -->
+      <circle cx="196" cy="198" r="11" fill="url(#ball)"/>
+      <g stroke="#8a4f2e" stroke-width="1" fill="none" opacity="0.85">
+        <path d="M185.2,197 C190,195 202,195 206.8,199"/><path d="M196,187 C192,192 192,204 196,209"/>
+        <path d="M188,190 C193,193 194,202 189.5,206.5"/><path d="M204,190.5 C199,193 198,202 203,206.5"/>
+      </g>
+      <ellipse cx="192" cy="192" rx="3.2" ry="2" fill="#ffffff" opacity="0.4"/>
+      <!-- 球场边的大树 -->
+      <ellipse cx="350" cy="214" rx="62" ry="13" fill="#7f8f6a" opacity="0.22" filter="url(#soft)"/>
+      <path d="M342,214 C346,190 346,160 342,128 L360,128 C356,160 358,190 364,214 Z" fill="url(#trunk)"/>
+      <path d="M346,146 C338,134 330,124 318,114 M356,140 C364,128 372,120 384,112 M350,134 C350,120 352,108 350,98" stroke="#8a6a4c" stroke-width="5" fill="none" stroke-linecap="round"/>
+      <path d="M342,214 C336,216 332,218 330,220 M364,214 C370,215 374,217 378,220" stroke="#8a6a4c" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <g fill="#6f9f62"><ellipse cx="322" cy="67.2" rx="31.4" ry="30.2"/><ellipse cx="382.1" cy="67.6" rx="35.4" ry="29.9"/><ellipse cx="312" cy="79.5" rx="33.2" ry="32.9"/><ellipse cx="334.6" cy="63.7" rx="33.7" ry="24.8"/><ellipse cx="324.4" cy="65.3" rx="37.4" ry="32.7"/><ellipse cx="319.9" cy="73.7" rx="29" ry="33.2"/><ellipse cx="346.7" cy="110.6" rx="36.4" ry="25.4"/><ellipse cx="341" cy="98.9" rx="28.5" ry="29.1"/><ellipse cx="342.5" cy="98.4" rx="29.6" ry="24.6"/><ellipse cx="376.8" cy="61.5" rx="29.7" ry="25.6"/><ellipse cx="371.6" cy="91.9" rx="31.4" ry="26.1"/><ellipse cx="363.8" cy="102.5" rx="33.5" ry="27.5"/></g>
+<g fill="#86b476"><ellipse cx="318.7" cy="67.8" rx="23.9" ry="23.5"/><ellipse cx="326" cy="82.4" rx="30.9" ry="20"/><ellipse cx="324.3" cy="67.4" rx="31.1" ry="25.2"/><ellipse cx="360.5" cy="90.7" rx="23.6" ry="20.6"/><ellipse cx="324.4" cy="60.3" rx="27" ry="23.7"/><ellipse cx="345.5" cy="98.6" rx="27.5" ry="20.1"/><ellipse cx="323.5" cy="82.9" rx="24.2" ry="21.3"/><ellipse cx="341.1" cy="55.2" rx="28.7" ry="25.6"/><ellipse cx="377.4" cy="68" rx="30.4" ry="26.8"/><ellipse cx="367.4" cy="56.3" rx="27.8" ry="26.3"/><ellipse cx="327.3" cy="60.3" rx="24.1" ry="21.9"/><ellipse cx="324.8" cy="64" rx="24.9" ry="27"/></g>
+<g fill="#a2c98f"><ellipse cx="365.7" cy="72.3" rx="22.1" ry="21.3"/><ellipse cx="337.5" cy="45.6" rx="21" ry="20.9"/><ellipse cx="348.9" cy="54.1" rx="18.3" ry="20.1"/><ellipse cx="347.2" cy="52.8" rx="20.7" ry="20.2"/><ellipse cx="341.7" cy="43.4" rx="23.3" ry="20.4"/><ellipse cx="356.2" cy="66.2" rx="22.4" ry="17.4"/><ellipse cx="355.1" cy="74.4" rx="21.6" ry="18.2"/><ellipse cx="347.3" cy="76.3" rx="19.1" ry="16.1"/><ellipse cx="330.5" cy="73.9" rx="21.9" ry="18.2"/><ellipse cx="332.8" cy="55.9" rx="18.7" ry="17.5"/><ellipse cx="332.6" cy="74.7" rx="23.9" ry="15.6"/><ellipse cx="326" cy="68.4" rx="23.1" ry="16.9"/></g>
+<g fill="#cfe5b8" opacity="0.5"><ellipse cx="320" cy="54.8" rx="14.8" ry="8.6"/><ellipse cx="347.7" cy="58.5" rx="14.8" ry="8.6"/><ellipse cx="322.2" cy="70.8" rx="14.8" ry="8.6"/></g>
+      <g fill="#7aa86b" opacity="0.9"><ellipse cx="318" cy="126" rx="20" ry="10"/><ellipse cx="384" cy="124" rx="20" ry="10"/></g>
+      <!-- 树下的水瓶和篮球鞋 -->
+      <g>
+        <rect x="318" y="198" width="11" height="26" rx="3" fill="url(#bottle)"/>
+        <rect x="319.5" y="194" width="8" height="5" rx="1" fill="#6f9fb4"/>
+        <rect x="318" y="206" width="11" height="6" fill="#7fb0c3" opacity="0.6"/>
+        <rect x="320" y="200" width="2" height="20" rx="1" fill="#ffffff" opacity="0.6"/>
+      </g>
+      <g id="sneaker">
+        <path d="M337,227 L337,206 C337,203 339,201 342,201 L350,201 C351,206 352,211 356,214 C362,217 370,218 373,222 L373,227 Z" fill="url(#shoe)"/>
+        <path d="M337,204 C340,202 346,202 350,201 L350.5,204 C346,205 341,205 337,207 Z" fill="#d36b55"/>
+        <path d="M338,219 C346,217 356,218 366,221 L366,223 C356,221 346,220 338,222 Z" fill="#8fb0c4" opacity="0.9"/><circle cx="341" cy="214" r="1.8" fill="#d36b55" opacity="0.8"/>
+        <rect x="336" y="225" width="38.5" height="4.5" rx="1.8" fill="#efe8dc"/>
+        <rect x="336" y="228" width="38.5" height="2" rx="1" fill="#d36b55"/>
+        <g stroke="#9fb6c6" stroke-width="1"><line x1="349" y1="207" x2="353" y2="206"/><line x1="350.5" y1="210" x2="355" y2="209"/><line x1="352" y1="213" x2="357.5" y2="212"/></g>
+        <path d="M353,214 C356,220 352,224 346,226" stroke="#9fb6c6" stroke-width="0.9" fill="none"/>
+      </g>
+      <use href="#sneaker" transform="translate(13,6)"/>
+
+    </g>
+
+    <!-- 地面阴影 -->
+    <g filter="url(#soft2)" fill="#8a6a4a">
+      <g opacity="0.2"><ellipse cx="200" cy="209" rx="12" ry="2.6"/><ellipse cx="324" cy="225" rx="9" ry="2"/><ellipse cx="362" cy="233" rx="28" ry="3"/></g>
+      <g opacity="0.12"><path d="M146,134 L196,140 L196,143 L146,137 Z"/></g>
+    </g>
+    <!-- 纸纹 -->
+    <rect width="400" height="260" filter="url(#grain)"/>
+  </g>
+</svg>

@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 400 260" width="400" height="260">
+  <!-- 原创插图：树荫下的充电桩旁正在充电的小汽车，街对面是公园（水彩风格，纯 SVG 手绘，无外部素材） -->
+  <defs>
+    <filter id="wc" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="7" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="3.2" xChannelSelector="R" yChannelSelector="G" result="d"/>
+      <feGaussianBlur in="d" stdDeviation="0.35"/>
+    </filter>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="5"/></filter>
+    <filter id="soft2" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="2"/></filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3" result="g"/>
+      <feColorMatrix in="g" type="matrix" values="0 0 0 0 0.45  0 0 0 0 0.38  0 0 0 0 0.3  0 0 0 0.09 0"/>
+    </filter>
+    <filter id="edge" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="5"/></filter>
+    <mask id="fade" maskUnits="userSpaceOnUse" x="0" y="0" width="400" height="260">
+      <rect x="7" y="7" width="386" height="246" rx="4" fill="#fff" filter="url(#edge)"/>
+    </mask>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#dce9ee"/><stop offset="0.6" stop-color="#ecf0ea"/><stop offset="1" stop-color="#f5efe1"/>
+    </linearGradient>
+    <linearGradient id="lawn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d3dfb8"/><stop offset="1" stop-color="#c3d4a6"/>
+    </linearGradient>
+    <linearGradient id="road" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d9d2c6"/><stop offset="1" stop-color="#cbc2b5"/>
+    </linearGradient>
+    <linearGradient id="walk" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ece1cf"/><stop offset="1" stop-color="#e3d4bd"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b9dad5"/><stop offset="0.55" stop-color="#9dc6c1"/><stop offset="1" stop-color="#86b2ad"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e8f0f0"/><stop offset="1" stop-color="#c7d7da"/>
+    </linearGradient>
+    <linearGradient id="post" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f3f2ec"/><stop offset="0.6" stop-color="#e6e7df"/><stop offset="1" stop-color="#cfd3cb"/>
+    </linearGradient>
+    <linearGradient id="bark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a98a6c"/><stop offset="0.5" stop-color="#b99a7a"/><stop offset="1" stop-color="#957659"/>
+    </linearGradient>
+    <radialGradient id="crown" cx="0.4" cy="0.35" r="0.7">
+      <stop offset="0" stop-color="#b3d293"/><stop offset="0.6" stop-color="#93bb76"/><stop offset="1" stop-color="#7ea866"/>
+    </radialGradient>
+    <radialGradient id="far" cx="0.45" cy="0.35" r="0.7">
+      <stop offset="0" stop-color="#d4e3c2"/><stop offset="1" stop-color="#b8cea6"/>
+    </radialGradient>
+    <g id="wheel"><circle r="12.5" fill="#5e5652"/><circle r="7" fill="#dcd8d0"/><circle r="5" fill="#c9c5bc"/><circle r="1.8" fill="#a9a49b"/>
+      <g stroke="#b8b3a9" stroke-width="1"><line x1="0" y1="-5" x2="0" y2="5"/><line x1="-4.3" y1="-2.5" x2="4.3" y2="2.5"/><line x1="-4.3" y1="2.5" x2="4.3" y2="-2.5"/></g></g>
+  </defs>
+
+  <g mask="url(#fade)">
+    <!-- 天空 -->
+    <rect width="400" height="260" fill="url(#sky)"/>
+    <g filter="url(#soft2)" fill="#ffffff" opacity="0.75">
+      <ellipse cx="236" cy="40" rx="20" ry="5"/><ellipse cx="250" cy="37" rx="11" ry="4.5"/>
+    </g>
+
+    <g filter="url(#wc)">
+      <!-- 街对面的公园：草地和成片的树 -->
+      <rect x="0" y="130" width="400" height="24" fill="url(#lawn)"/>
+      <g>
+        <rect x="27" y="118" width="2.6" height="16" fill="#c4b6a2"/><rect x="70" y="114" width="3" height="20" fill="#c4b6a2"/><rect x="118" y="116" width="3" height="18" fill="#c4b6a2"/><rect x="166" y="112" width="3" height="22" fill="#c4b6a2"/><rect x="214" y="118" width="2.6" height="16" fill="#c4b6a2"/>
+        <ellipse cx="28" cy="110" rx="19" ry="15" fill="url(#far)"/><ellipse cx="50" cy="118" rx="16" ry="12" fill="#c6d8b2"/>
+        <ellipse cx="72" cy="102" rx="22" ry="18" fill="url(#far)"/><ellipse cx="96" cy="116" rx="17" ry="13" fill="#cadcb6"/>
+        <ellipse cx="120" cy="106" rx="21" ry="16" fill="url(#far)"/><ellipse cx="144" cy="117" rx="15" ry="12" fill="#c6d8b2"/>
+        <ellipse cx="168" cy="98" rx="23" ry="19" fill="url(#far)"/><ellipse cx="194" cy="114" rx="17" ry="13" fill="#cadcb6"/>
+        <ellipse cx="216" cy="108" rx="19" ry="15" fill="url(#far)"/><ellipse cx="246" cy="116" rx="16" ry="12" fill="#c6d8b2"/><ellipse cx="268" cy="104" rx="20" ry="16" fill="url(#far)"/>
+        <g fill="#dbe7c6" opacity="0.7"><ellipse cx="66" cy="94" rx="8" ry="4"/><ellipse cx="162" cy="90" rx="9" ry="4"/><ellipse cx="114" cy="99" rx="7" ry="3.5"/><ellipse cx="22" cy="103" rx="6" ry="3"/><ellipse cx="211" cy="101" rx="6" ry="3"/></g>
+      </g>
+      <!-- 公园矮栏杆 -->
+      <g stroke="#e6ddcc" stroke-width="1.2"><line x1="0" y1="142" x2="400" y2="142"/>
+        <line x1="10" y1="142" x2="10" y2="150"/><line x1="40" y1="142" x2="40" y2="150"/><line x1="70" y1="142" x2="70" y2="150"/><line x1="100" y1="142" x2="100" y2="150"/><line x1="130" y1="142" x2="130" y2="150"/><line x1="160" y1="142" x2="160" y2="150"/><line x1="190" y1="142" x2="190" y2="150"/><line x1="220" y1="142" x2="220" y2="150"/><line x1="250" y1="142" x2="250" y2="150"/><line x1="280" y1="142" x2="280" y2="150"/><line x1="370" y1="142" x2="370" y2="150"/></g>
+
+      <!-- 对面的人行道、马路、近处的人行道 -->
+      <rect x="0" y="150" width="400" height="8" fill="#ebe2d2"/>
+      <rect x="0" y="158" width="400" height="62" fill="url(#road)"/>
+      <g fill="#f1ece2" opacity="0.9"><rect x="6" y="184" width="22" height="2.2"/><rect x="52" y="184" width="22" height="2.2"/><rect x="290" y="184" width="22" height="2.2"/><rect x="336" y="184" width="22" height="2.2"/></g>
+      <rect x="0" y="220" width="400" height="5" fill="#efe7da"/>
+      <rect x="0" y="225" width="400" height="35" fill="url(#walk)"/>
+      <g stroke="#d6c6ac" stroke-width="0.8" opacity="0.7"><line x1="0" y1="240" x2="400" y2="240"/><line x1="40" y1="225" x2="38" y2="240"/><line x1="120" y1="240" x2="118" y2="260"/><line x1="200" y1="225" x2="198" y2="240"/><line x1="270" y1="240" x2="268" y2="260"/><line x1="370" y1="225" x2="368" y2="240"/></g>
+    </g>
+
+    <!-- 树荫（落在车尾、充电桩和人行道上） -->
+    <g filter="url(#soft)" opacity="0.3" fill="#6f7d62">
+      <ellipse cx="316" cy="232" rx="92" ry="20"/><ellipse cx="262" cy="214" rx="34" ry="9"/>
+    </g>
+
+    <g filter="url(#wc)">
+      <!-- 车身投影 -->
+      <g filter="url(#soft2)" opacity="0.25" fill="#5f5a52"><ellipse cx="172" cy="219" rx="86" ry="4"/></g>
+      <!-- 小汽车（侧面，车头朝左） -->
+      <path d="M92,203 C87,198 87,188 93,181 C101,174 118,170 138,167.5 L159,149 C163,145.6 169,144 177,144 L214,144 C224,144 232,147.5 238,155 L248,168 C252,172.6 253.4,178 253.4,184 L253.4,199 C253.4,202 251.4,204 248.4,204 L96,204 C94.4,204 93,203.6 92,203 Z" fill="url(#body)"/>
+      <path d="M143,166 L161,150.6 C164,148.2 168.6,147.2 173.6,147.2 L195.4,147.2 L195.4,166 Z" fill="url(#glass)"/>
+      <path d="M200,147.2 L213.6,147.2 C221.6,147.2 227.6,150.4 232.6,156.2 L239.6,166 L200,166 Z" fill="url(#glass)"/>
+      <path d="M160,163 L172,150 L178,150 L166,163 Z M209,163 L219,150 L223,150 L213,163 Z" fill="#fff" opacity="0.45"/>
+      <rect x="195.4" y="146" width="4.6" height="21" fill="#8fbab5"/>
+      <path d="M138,168 L242,168" stroke="#b9d8d3" stroke-width="1.2"/>
+      <path d="M197.6,168 L197.6,200" stroke="#7fa8a3" stroke-width="0.9"/><path d="M146,169 C145,180 146,192 148,200" stroke="#7fa8a3" stroke-width="0.9" fill="none"/>
+      <rect x="182" y="173" width="9" height="2.4" rx="1.2" fill="#7fa8a3"/><rect x="226" y="173" width="9" height="2.4" rx="1.2" fill="#7fa8a3"/>
+      <path d="M140,163 L147,161 L149,167 L141,168 Z" fill="#8fbab5"/>
+      <ellipse cx="95" cy="184" rx="3.4" ry="4.2" fill="#fbf3dc"/>
+      <path d="M249.4,170 L253.2,172 L253.2,182 L249.4,181 Z" fill="#e6907e"/>
+      <path d="M90,196 L254,196" stroke="#7aa6a1" stroke-width="1.4" opacity="0.6"/>
+      <!-- 轮拱和车轮 -->
+      <path d="M105,204 C105,190 139,190 139,204 Z" fill="#6f9894"/>
+      <path d="M205,204 C205,190 239,190 239,204 Z" fill="#6f9894"/>
+      <use href="#wheel" transform="translate(122,206)"/><use href="#wheel" transform="translate(222,206)"/>
+      <!-- 充电口和插头 -->
+      <rect x="238" y="176" width="8" height="8" rx="1.5" fill="#e9eeec"/>
+      <rect x="240" y="178.4" width="5" height="4" rx="1" fill="#8a9a96"/>
+
+      <!-- 充电桩 -->
+      <rect x="282" y="234" width="24" height="6" rx="1.5" fill="#d9d8cf"/>
+      <path d="M285,236 L285,184 C285,177 289,174 294,174 C299,174 303,177 303,184 L303,236 Z" fill="url(#post)"/>
+      <rect x="288" y="186" width="12" height="9" rx="1.5" fill="#cfe2dc"/>
+      <circle cx="294" cy="180" r="1.8" fill="#8fd09a"/>
+      <rect x="289.5" y="200" width="9" height="12" rx="2" fill="#d5d9d2"/>
+      <rect x="285" y="226" width="18" height="2" fill="#cfd3cb"/>
+      <!-- 充电线：从桩上垂下、搭到车尾的充电口 -->
+      <path d="M294,206 C292,224 274,232 262,222 C255,216 248,196 244,182" stroke="#6d6a66" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+      <rect x="241" y="178" width="6" height="7" rx="1.5" fill="#7a7672" transform="rotate(-18 244 181)"/>
+
+      <!-- 人行道上的大树 -->
+      <path d="M331,252 C334,226 332,190 329,146 L348,146 C344,190 344,226 349,252 Z" fill="url(#bark)"/>
+      <path d="M334,168 C324,150 312,138 300,130 M342,160 C352,144 360,134 372,124 M338,150 C338,136 339,124 340,110" stroke="#a5866a" stroke-width="5.5" fill="none" stroke-linecap="round"/>
+      <rect x="320" y="249" width="40" height="5" rx="2" fill="#d6c3a4"/>
+      <g>
+        <ellipse cx="300" cy="92" rx="44" ry="36" fill="url(#crown)"/>
+        <ellipse cx="362" cy="78" rx="46" ry="42" fill="url(#crown)"/>
+        <ellipse cx="330" cy="52" rx="44" ry="34" fill="url(#crown)"/>
+        <ellipse cx="270" cy="116" rx="30" ry="20" fill="#8db471"/>
+        <ellipse cx="380" cy="124" rx="34" ry="22" fill="#86ad6b"/>
+        <ellipse cx="322" cy="122" rx="40" ry="20" fill="#8cb470"/>
+        <ellipse cx="286" cy="60" rx="24" ry="18" fill="#a2c785"/>
+        <g fill="#c2dca5" opacity="0.75"><ellipse cx="318" cy="36" rx="16" ry="8"/><ellipse cx="290" cy="76" rx="14" ry="7"/><ellipse cx="352" cy="56" rx="15" ry="8"/><ellipse cx="276" cy="106" rx="10" ry="5"/></g>
+        <g fill="#7aa262" opacity="0.7"><ellipse cx="344" cy="104" rx="18" ry="8"/><ellipse cx="300" cy="118" rx="16" ry="6"/><ellipse cx="380" cy="104" rx="14" ry="7"/></g>
+      </g>
+    </g>
+
+    <!-- 树荫里漏下的光斑 -->
+    <g filter="url(#soft2)" fill="#fff8e6" opacity="0.5">
+      <ellipse cx="262" cy="244" rx="7" ry="2"/><ellipse cx="318" cy="234" rx="5" ry="1.6"/><ellipse cx="372" cy="246" rx="6" ry="1.8"/><ellipse cx="236" cy="230" rx="4" ry="1.4"/>
+    </g>
+    <!-- 地面阴影 -->
+    <g filter="url(#soft2)" opacity="0.2" fill="#8a6a4a">
+      <ellipse cx="294" cy="240" rx="16" ry="2.2"/><ellipse cx="340" cy="254" rx="22" ry="2.5"/>
+    </g>
+    <!-- 纸纹 -->
+    <rect width="400" height="260" filter="url(#grain)"/>
+  </g>
+</svg>

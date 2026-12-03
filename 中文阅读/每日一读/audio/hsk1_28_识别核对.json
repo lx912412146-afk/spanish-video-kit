@@ -1,0 +1,92 @@
+[
+ {
+  "text": "我和朋友吃饭。",
+  "ok": true,
+  "asr": "我和朋友吃饭",
+  "seed": 1234,
+  "same_seed_as_before": false,
+  "asr_same_as_before": null,
+  "len_now": 1.391,
+  "len_before": null
+ },
+ {
+  "text": "今天晚上，",
+  "ok": true,
+  "asr": "今天晚上",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 0.981,
+  "len_before": 0.981
+ },
+ {
+  "text": "我和朋友一起吃饭。",
+  "ok": true,
+  "asr": "我和朋友一起吃饭",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.826,
+  "len_before": 1.826
+ },
+ {
+  "text": "我们想吃面条。",
+  "ok": true,
+  "asr": "我们想吃面条",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.614,
+  "len_before": 1.613
+ },
+ {
+  "text": "朋友还要一杯茶。",
+  "ok": true,
+  "asr": "朋友还要一杯茶",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.65,
+  "len_before": 1.65
+ },
+ {
+  "text": "我喝水，",
+  "ok": true,
+  "asr": "我喝水",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 0.872,
+  "len_before": 0.873
+ },
+ {
+  "text": "不喝茶。",
+  "ok": true,
+  "asr": "不喝茶",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 0.94,
+  "len_before": 0.94
+ },
+ {
+  "text": "吃完饭，",
+  "ok": true,
+  "asr": "吃完饭",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 0.961,
+  "len_before": 0.961
+ },
+ {
+  "text": "我们一起回家。",
+  "ok": true,
+  "asr": "我们一起回家",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.45,
+  "len_before": 1.45
+ }
+]

@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 400 260" width="400" height="260">
+  <!-- 原创插图：黄昏草地上的小型音乐节（水彩风格，纯 SVG 手绘，无外部素材） -->
+  <defs>
+    <filter id="wc" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="7" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="3.2" xChannelSelector="R" yChannelSelector="G" result="d"/>
+      <feGaussianBlur in="d" stdDeviation="0.35"/>
+    </filter>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="5"/></filter>
+    <filter id="soft2" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="2"/></filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3" result="g"/>
+      <feColorMatrix in="g" type="matrix" values="0 0 0 0 0.45  0 0 0 0 0.38  0 0 0 0 0.3  0 0 0 0.09 0"/>
+    </filter>
+    <filter id="edge" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="5"/></filter>
+    <mask id="fade" maskUnits="userSpaceOnUse" x="0" y="0" width="400" height="260">
+      <rect x="7" y="7" width="386" height="246" rx="4" fill="#fff" filter="url(#edge)"/>
+    </mask>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f7eee8"/><stop offset="0.35" stop-color="#f9e4cf"/><stop offset="0.6" stop-color="#f6cc9e"/><stop offset="1" stop-color="#f2b47f"/>
+    </linearGradient>
+    <linearGradient id="dusk" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#e3d4e6" stop-opacity="0"/><stop offset="0.6" stop-color="#ddcde3" stop-opacity="0.25"/><stop offset="1" stop-color="#cdbfdc" stop-opacity="0.75"/>
+    </linearGradient>
+    <linearGradient id="grass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#bccb8c"/><stop offset="1" stop-color="#9db874"/>
+    </linearGradient>
+    <linearGradient id="back" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#76739a"/><stop offset="1" stop-color="#8c86a8"/>
+    </linearGradient>
+    <linearGradient id="deck" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a7846a"/><stop offset="1" stop-color="#937259"/>
+    </linearGradient>
+    <radialGradient id="bulb" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#fffbe8"/><stop offset="0.6" stop-color="#ffe7a8"/><stop offset="1" stop-color="#f4c86c"/>
+    </radialGradient>
+    <radialGradient id="sun" cx="0.45" cy="0.4" r="0.6">
+      <stop offset="0" stop-color="#fde6b2"/><stop offset="1" stop-color="#f8c375"/>
+    </radialGradient>
+    <g id="b"><circle r="2.6" fill="url(#bulb)"/><rect x="-1.2" y="-4.2" width="2.4" height="1.8" fill="#8a7a68"/></g>
+    <g id="bb"><circle r="3.4" fill="url(#bulb)"/><rect x="-1.5" y="-5.4" width="3" height="2.2" fill="#8a7a68"/></g>
+  </defs>
+
+  <g mask="url(#fade)">
+    <!-- 黄昏的天空和落日 -->
+    <rect width="400" height="260" fill="url(#sky)"/>
+    <rect width="400" height="150" fill="url(#dusk)"/>
+    <g filter="url(#soft)" opacity="0.9"><circle cx="150" cy="126" r="30" fill="#fde0a6"/></g>
+    <circle cx="150" cy="127" r="13" fill="url(#sun)"/>
+    <g filter="url(#soft2)" fill="#fbe8d6" opacity="0.8">
+      <ellipse cx="300" cy="58" rx="26" ry="5"/><ellipse cx="318" cy="54" rx="14" ry="4.5"/><ellipse cx="190" cy="96" rx="20" ry="3.5"/>
+    </g>
+    <path d="M0,136 C40,126 80,124 120,130 C170,122 220,124 260,130 C310,124 360,124 400,130 L400,150 L0,150 Z" fill="#cfb2bf" opacity="0.85"/>
+    <rect x="0" y="142" width="400" height="118" fill="url(#grass)"/>
+    <g filter="url(#soft)" opacity="0.35"><ellipse cx="150" cy="150" rx="120" ry="10" fill="#f8d9a0"/></g>
+
+    <g filter="url(#wc)">
+      <!-- 远处草地尽头的帐篷 -->
+      <g>
+        <path d="M24,150 L36,134 L48,150 Z" fill="#e39b73"/><path d="M36,134 L36,150" stroke="#c27b58" stroke-width="1"/><path d="M33,150 L36,141 L39,150 Z" fill="#b8704f"/>
+        <path d="M54,151 L68,132 L82,151 Z" fill="#8dbbb3"/><path d="M68,132 L68,151" stroke="#6f9e96" stroke-width="1"/><path d="M64,151 L68,141 L72,151 Z" fill="#6a958e"/>
+        <path d="M88,150 L98,137 L108,150 Z" fill="#e9c46f"/><path d="M95,150 L98,143 L101,150 Z" fill="#c9a04f"/>
+        <path d="M114,151 L124,138 L134,151 Z" fill="#c7a3c0"/><path d="M121,151 L124,144 L127,151 Z" fill="#a8829f"/>
+      </g>
+
+      <!-- 舞台后面的光 -->
+      <g filter="url(#soft)" opacity="0.7"><ellipse cx="300" cy="140" rx="96" ry="54" fill="#fbe0b0"/></g>
+      <!-- 舞台 -->
+      <rect x="226" y="98" width="148" height="66" fill="url(#back)"/>
+      <rect x="222" y="86" width="6" height="84" fill="#8a8692"/><rect x="372" y="86" width="6" height="84" fill="#8a8692"/>
+      <rect x="218" y="84" width="164" height="10" fill="#a29eaa"/>
+      <path d="M220,93 L230,85 L240,93 L250,85 L260,93 L270,85 L280,93 L290,85 L300,93 L310,85 L320,93 L330,85 L340,93 L350,85 L360,93 L370,85 L380,93" stroke="#85818e" stroke-width="1" fill="none"/>
+      <!-- 彩色的灯光 -->
+      <g filter="url(#soft2)" opacity="0.45">
+        <path d="M244,96 L230,164 L262,164 Z" fill="#f6a9bb"/><path d="M280,96 L268,164 L300,164 Z" fill="#f8d47e"/>
+        <path d="M320,96 L304,164 L338,164 Z" fill="#94d6cc"/><path d="M356,96 L340,164 L372,164 Z" fill="#f6a9bb"/>
+      </g>
+      <g><rect x="240" y="94" width="8" height="6" rx="1.5" fill="#e88aa2"/><rect x="276" y="94" width="8" height="6" rx="1.5" fill="#efc35f"/><rect x="316" y="94" width="8" height="6" rx="1.5" fill="#6fc0b4"/><rect x="352" y="94" width="8" height="6" rx="1.5" fill="#e88aa2"/></g>
+      <!-- 台上的乐器：鼓、镲、话筒架 -->
+      <circle cx="304" cy="148" r="12" fill="#efe4d8"/><circle cx="304" cy="148" r="12" fill="none" stroke="#b9746a" stroke-width="2.2"/>
+      <ellipse cx="290" cy="138" rx="6" ry="3" fill="#d9c9bd"/><rect x="284" y="138" width="12" height="7" fill="#b9746a"/>
+      <path d="M322,160 L322,128" stroke="#7f7a86" stroke-width="1.4"/><ellipse cx="322" cy="127" rx="9" ry="1.8" fill="#e6c56c"/>
+      <path d="M264,160 L264,124 L258,118" stroke="#7f7a86" stroke-width="1.4" fill="none"/><circle cx="257" cy="117" r="2.2" fill="#6d6873"/>
+      <rect x="232" y="138" width="16" height="22" rx="1.5" fill="#6f6a76"/><circle cx="240" cy="146" r="4" fill="#5f5a66"/><circle cx="240" cy="155" r="2.4" fill="#5f5a66"/>
+      <rect x="352" y="138" width="16" height="22" rx="1.5" fill="#6f6a76"/><circle cx="360" cy="146" r="4" fill="#5f5a66"/><circle cx="360" cy="155" r="2.4" fill="#5f5a66"/>
+      <!-- 舞台地板 -->
+      <path d="M220,160 L380,160 L388,168 L212,168 Z" fill="#c2a283"/>
+      <rect x="212" y="168" width="176" height="24" fill="url(#deck)"/>
+      <g stroke="#7f624c" stroke-width="0.8" opacity="0.7"><line x1="212" y1="176" x2="388" y2="176"/><line x1="212" y1="184" x2="388" y2="184"/></g>
+      <g filter="url(#soft2)" opacity="0.4"><ellipse cx="300" cy="164" rx="70" ry="4" fill="#fff0c8"/></g>
+    </g>
+
+    <!-- 阴影 -->
+    <g filter="url(#soft2)" opacity="0.2" fill="#5f6a45">
+      <ellipse cx="300" cy="194" rx="96" ry="5"/><ellipse cx="24" cy="206" rx="10" ry="2.5"/>
+    </g>
+
+    <g filter="url(#wc)">
+      <!-- 草丛和小花 -->
+      <g stroke="#8fae6c" stroke-width="1.2" fill="none" stroke-linecap="round">
+        <path d="M60,236 L58,228 M63,236 L64,227 M66,236 L69,229"/><path d="M170,224 L168,216 M173,224 L174,215 M176,224 L179,217"/>
+        <path d="M120,198 L118,191 M123,198 L125,190"/><path d="M360,236 L358,228 M363,236 L364,227 M366,236 L369,229"/><path d="M250,226 L248,218 M253,226 L254,217"/>
+      </g>
+      <g fill="#f7e6b8"><circle cx="70" cy="226" r="1.6"/><circle cx="178" cy="214" r="1.6"/><circle cx="256" cy="216" r="1.5"/></g>
+
+      <!-- 挂灯串的木杆 -->
+      <rect x="20" y="62" width="4.5" height="146" rx="1.5" fill="#a98563"/>
+      <rect x="196" y="88" width="3.5" height="72" rx="1.2" fill="#ae8b69" opacity="0.9"/>
+      <!-- 头顶的几长串灯泡 -->
+      <g fill="none" stroke="#7d6e60" stroke-width="0.9">
+        <path d="M22,64 C120,104 260,92 404,8"/>
+        <path d="M22,64 C110,124 280,122 404,50"/>
+        <path d="M198,90 C250,118 320,110 404,82"/>
+      </g>
+      <g filter="url(#soft)" opacity="0.55" fill="#ffe9b0">
+        <circle cx="80" cy="85" r="6"/><circle cx="160" cy="94" r="6"/><circle cx="250" cy="76" r="7"/><circle cx="340" cy="38" r="8"/>
+        <circle cx="90" cy="99" r="6"/><circle cx="190" cy="110" r="7"/><circle cx="290" cy="102" r="7"/><circle cx="370" cy="72" r="8"/>
+      </g>
+      <g>
+        <use href="#b" transform="translate(46,77)"/><use href="#b" transform="translate(74,86)"/><use href="#b" transform="translate(104,92)"/><use href="#b" transform="translate(134,95)"/>
+        <use href="#b" transform="translate(164,95)"/><use href="#b" transform="translate(194,92)"/><use href="#b" transform="translate(224,86)"/><use href="#b" transform="translate(254,76)"/>
+        <use href="#bb" transform="translate(284,64)"/><use href="#bb" transform="translate(314,50)"/><use href="#bb" transform="translate(344,34)"/><use href="#bb" transform="translate(374,20)"/>
+        <use href="#b" transform="translate(44,83)"/><use href="#b" transform="translate(72,99)"/><use href="#b" transform="translate(102,108)"/><use href="#b" transform="translate(132,113)"/>
+        <use href="#b" transform="translate(162,115)"/><use href="#b" transform="translate(192,115)"/><use href="#b" transform="translate(222,113)"/><use href="#bb" transform="translate(252,108)"/>
+        <use href="#bb" transform="translate(282,101)"/><use href="#bb" transform="translate(312,92)"/><use href="#bb" transform="translate(342,80)"/><use href="#bb" transform="translate(372,67)"/>
+        <use href="#b" transform="translate(222,101)"/><use href="#b" transform="translate(250,108)"/><use href="#b" transform="translate(280,109)"/><use href="#b" transform="translate(310,106)"/><use href="#b" transform="translate(340,99)"/><use href="#b" transform="translate(370,91)"/>
+      </g>
+    </g>
+
+    <!-- 纸纹 -->
+    <rect width="400" height="260" filter="url(#grain)"/>
+  </g>
+</svg>

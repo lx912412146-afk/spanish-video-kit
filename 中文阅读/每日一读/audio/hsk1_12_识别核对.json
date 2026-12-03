@@ -1,0 +1,92 @@
+[
+ {
+  "text": "我喝牛奶。",
+  "ok": true,
+  "asr": "我喝牛奶",
+  "seed": 1234,
+  "same_seed_as_before": false,
+  "asr_same_as_before": null,
+  "len_now": 0.964,
+  "len_before": null
+ },
+ {
+  "text": "我早上喝一杯牛奶。",
+  "ok": true,
+  "asr": "我早上喝一杯牛奶",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.771,
+  "len_before": 1.771
+ },
+ {
+  "text": "我不喝咖啡，",
+  "ok": true,
+  "asr": "我不喝咖啡",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.28,
+  "len_before": 1.28
+ },
+ {
+  "text": "也不喝茶。",
+  "ok": true,
+  "asr": "也不喝茶",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.03,
+  "len_before": 1.03
+ },
+ {
+  "text": "妈妈喝水，",
+  "ok": true,
+  "asr": "妈妈喝水",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.03,
+  "len_before": 1.03
+ },
+ {
+  "text": "爸爸喝茶。",
+  "ok": true,
+  "asr": "爸爸喝茶",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.197,
+  "len_before": 1.197
+ },
+ {
+  "text": "我们在家吃早饭。",
+  "ok": true,
+  "asr": "我们在家吃早饭",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.701,
+  "len_before": 1.701
+ },
+ {
+  "text": "吃完饭，",
+  "ok": true,
+  "asr": "吃完饭",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 0.96,
+  "len_before": 0.961
+ },
+ {
+  "text": "我去学校。",
+  "ok": true,
+  "asr": "我去学校",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.085,
+  "len_before": 1.084
+ }
+]

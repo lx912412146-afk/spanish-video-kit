@@ -1,0 +1,300 @@
+{
+ "voice": "qwen3_M1F5_25",
+ "file": "daily_b1_29.mp3",
+ "duration": 61.92,
+ "sentence_pause": 1.0,
+ "loudness": {
+  "integrated_lufs": -16.48,
+  "sentence_max_dev_lu": 0.53,
+  "short_term_std_lu": 0.95,
+  "short_term_std_full_lu": 0.98,
+  "peak_dbfs": -1.59,
+  "buzz_hz": 10641.4,
+  "buzz_db": 4.7,
+  "comb_db": -0.13
+ },
+ "voice_cfg": {
+  "label": "Qwen3-TTS 1.7B（克隆合成音色 Supertonic 3 M1+F5 0.25：更细、稍高的西语男声；真人感最强，2026-10-15 自然度机测 4.26，Supertonic 约 3.4）。2026-11-10 分级阅读第二批（原速）：加 safe_short_term 0.97 和 leveler_ladder，短时响度波动超过安全线时只对这一篇依次加强慢速电平再试（同 qwen3_M1F5_25_slow；默认一档 1.0 秒 ±4 dB 不变，已通过的篇目结果不变）。2026-11-24 每日一读第二批：leveler_ladder 末尾也加 0.4 秒 ±10 dB、0.3 秒 ±12 dB 两档（同 qwen3_M1F5_25_slow；B1-16 在句间 0.8 秒、前四档的短时响度波动是 1.11—1.00 LU）；只有前面各档都不过才会用到，已通过的篇目结果不变",
+  "engine": "worker",
+  "python": "self",
+  "script": "qwen3tts.py",
+  "mode": "clone",
+  "model_dir": "西班牙语/models/qwen3-base",
+  "language": "spanish",
+  "seed": 1234,
+  "num_threads": 4,
+  "dtype": "float32",
+  "ref_audio": "西班牙语/配音选型/参考音色/M1F5_25.wav",
+  "lead_in": 0.5,
+  "sentence_pause": 1.0,
+  "tail": 1.2,
+  "clause_pause": 0.28,
+  "lufs": -16.0,
+  "kbps": 128,
+  "debuzz": [],
+  "safe_short_term": 0.97,
+  "leveler_ladder": [
+   [
+    0.75,
+    6.0
+   ],
+   [
+    0.75,
+    8.0
+   ],
+   [
+    0.5,
+    8.0
+   ],
+   [
+    0.4,
+    10.0
+   ],
+   [
+    0.3,
+    12.0
+   ]
+  ],
+  "leveler_win": 0.4,
+  "leveler_rng": 10.0
+ },
+ "sentences": [
+  {
+   "k": 1,
+   "para": 1,
+   "start": 0.5,
+   "end": 1.96,
+   "parts": [
+    [
+     0.5,
+     1.96
+    ]
+   ],
+   "segments": [
+    "Escribir un diario."
+   ],
+   "text": "Escribir un diario.",
+   "read": "Escribir un diario."
+  },
+  {
+   "k": 2,
+   "para": 2,
+   "start": 2.96,
+   "end": 7.52,
+   "parts": [
+    [
+     2.96,
+     5.36
+    ],
+    [
+     5.64,
+     7.52
+    ]
+   ],
+   "segments": [
+    "Empecé a escribir un diario el año pasado,",
+    "cuando me sentía un poco perdido."
+   ],
+   "text": "Empecé a escribir un diario el año pasado, cuando me sentía un poco perdido.",
+   "read": "Empecé a escribir un diario el año pasado, cuando me sentía un poco perdido."
+  },
+  {
+   "k": 3,
+   "para": 2,
+   "start": 8.52,
+   "end": 14.99,
+   "parts": [
+    [
+     8.52,
+     9.48
+    ],
+    [
+     9.76,
+     10.83
+    ],
+    [
+     11.11,
+     13.54
+    ],
+    [
+     13.82,
+     14.99
+    ]
+   ],
+   "segments": [
+    "Cada tarde,",
+    "al oscurecer,",
+    "me siento a solas frente al escritorio,",
+    "junto a la ventana."
+   ],
+   "text": "Cada tarde, al oscurecer, me siento a solas frente al escritorio, junto a la ventana.",
+   "read": "Cada tarde, al oscurecer, me siento a solas frente al escritorio, junto a la ventana."
+  },
+  {
+   "k": 4,
+   "para": 2,
+   "start": 15.99,
+   "end": 21.57,
+   "parts": [
+    [
+     15.99,
+     17.2
+    ],
+    [
+     17.48,
+     21.57
+    ]
+   ],
+   "segments": [
+    "Enciendo una vela,",
+    "abro el diario y me pongo a escribir con una pluma que me regaló mi abuela."
+   ],
+   "text": "Enciendo una vela, abro el diario y me pongo a escribir con una pluma que me regaló mi abuela.",
+   "read": "Enciendo una vela, abro el diario y me pongo a escribir con una pluma que me regaló mi abuela."
+  },
+  {
+   "k": 5,
+   "para": 2,
+   "start": 22.57,
+   "end": 26.64,
+   "parts": [
+    [
+     22.57,
+     26.64
+    ]
+   ],
+   "segments": [
+    "Junto al diario hay una flor seca que recogí en un paseo por el campo."
+   ],
+   "text": "Junto al diario hay una flor seca que recogí en un paseo por el campo.",
+   "read": "Junto al diario hay una flor seca que recogí en un paseo por el campo."
+  },
+  {
+   "k": 6,
+   "para": 2,
+   "start": 27.64,
+   "end": 32.17,
+   "parts": [
+    [
+     27.64,
+     29.92
+    ],
+    [
+     30.2,
+     32.17
+    ]
+   ],
+   "segments": [
+    "Antes me limitaba a contar lo que hacía;",
+    "ahora también escribo lo que siento."
+   ],
+   "text": "Antes me limitaba a contar lo que hacía; ahora también escribo lo que siento.",
+   "read": "Antes me limitaba a contar lo que hacía; ahora también escribo lo que siento."
+  },
+  {
+   "k": 7,
+   "para": 3,
+   "start": 33.17,
+   "end": 37.19,
+   "parts": [
+    [
+     33.17,
+     37.19
+    ]
+   ],
+   "segments": [
+    "Poner las cosas por escrito me ayuda a ver los problemas con más claridad."
+   ],
+   "text": "Poner las cosas por escrito me ayuda a ver los problemas con más claridad.",
+   "read": "Poner las cosas por escrito me ayuda a ver los problemas con más claridad."
+  },
+  {
+   "k": 8,
+   "para": 3,
+   "start": 38.19,
+   "end": 43.65,
+   "parts": [
+    [
+     38.19,
+     40.87
+    ],
+    [
+     41.15,
+     43.65
+    ]
+   ],
+   "segments": [
+    "Además, al releer el principio del diario,",
+    "me sorprende lo mucho que he cambiado."
+   ],
+   "text": "Además, al releer el principio del diario, me sorprende lo mucho que he cambiado.",
+   "read": "Además, al releer el principio del diario, me sorprende lo mucho que he cambiado."
+  },
+  {
+   "k": 9,
+   "para": 3,
+   "start": 44.65,
+   "end": 49.17,
+   "parts": [
+    [
+     44.65,
+     46.4
+    ],
+    [
+     46.68,
+     49.17
+    ]
+   ],
+   "segments": [
+    "No hace falta escribir mucho:",
+    "lo importante es ser sincero con uno mismo."
+   ],
+   "text": "No hace falta escribir mucho: lo importante es ser sincero con uno mismo.",
+   "read": "No hace falta escribir mucho: lo importante es ser sincero con uno mismo."
+  },
+  {
+   "k": 10,
+   "para": 3,
+   "start": 50.17,
+   "end": 55.05,
+   "parts": [
+    [
+     50.17,
+     51.72
+    ],
+    [
+     52.0,
+     55.05
+    ]
+   ],
+   "segments": [
+    "Si te apetece probarlo,",
+    "te aconsejo que empieces con una sola frase cada noche."
+   ],
+   "text": "Si te apetece probarlo, te aconsejo que empieces con una sola frase cada noche.",
+   "read": "Si te apetece probarlo, te aconsejo que empieces con una sola frase cada noche."
+  },
+  {
+   "k": 11,
+   "para": 3,
+   "start": 56.05,
+   "end": 60.72,
+   "parts": [
+    [
+     56.05,
+     57.36
+    ],
+    [
+     57.64,
+     60.72
+    ]
+   ],
+   "segments": [
+    "Sin este diario,",
+    "ya habría olvidado muchos momentos valiosos de mi vida."
+   ],
+   "text": "Sin este diario, ya habría olvidado muchos momentos valiosos de mi vida.",
+   "read": "Sin este diario, ya habría olvidado muchos momentos valiosos de mi vida."
+  }
+ ]
+}

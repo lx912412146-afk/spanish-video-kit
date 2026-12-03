@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 400 260" width="400" height="260">
+  <!-- 原创插图：姑姑家的木桌上放着一把吉他、一副响板、一把打开的折扇和一条绣花披肩（水彩风格，纯 SVG 手绘，不画人） -->
+  <defs>
+    <filter id="wc" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="7" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="3.2" xChannelSelector="R" yChannelSelector="G" result="d"/>
+      <feGaussianBlur in="d" stdDeviation="0.35"/>
+    </filter>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="5"/></filter>
+    <filter id="soft2" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="2"/></filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3" result="g"/>
+      <feColorMatrix in="g" type="matrix" values="0 0 0 0 0.45  0 0 0 0 0.38  0 0 0 0 0.3  0 0 0 0.09 0"/>
+    </filter>
+    <filter id="edge" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="5"/></filter>
+    <mask id="fade" maskUnits="userSpaceOnUse" x="0" y="0" width="400" height="260">
+      <rect x="7" y="7" width="386" height="246" rx="4" fill="#fff" filter="url(#edge)"/>
+    </mask>
+    <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbf3e6"/><stop offset="0.6" stop-color="#f6e6d1"/><stop offset="1" stop-color="#efdac0"/>
+    </linearGradient>
+    <linearGradient id="desk" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d2a77c"/><stop offset="1" stop-color="#c3966b"/>
+    </linearGradient>
+    <linearGradient id="deskF" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b08559"/><stop offset="1" stop-color="#9f774f"/>
+    </linearGradient>
+    <linearGradient id="top" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f1c98c"/><stop offset="0.6" stop-color="#e3b072"/><stop offset="1" stop-color="#d49c5e"/>
+    </linearGradient>
+    <linearGradient id="shawl" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#cf6355"/><stop offset="1" stop-color="#bf5246"/>
+    </linearGradient>
+    <linearGradient id="shawlH" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b44b40"/><stop offset="1" stop-color="#c45a4d"/>
+    </linearGradient>
+    <linearGradient id="fanleaf" x1="0" y1="-46" x2="0" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fbf1e1"/><stop offset="1" stop-color="#f2e1c9"/>
+    </linearGradient>
+    <radialGradient id="cast" cx="0.38" cy="0.35" r="0.75">
+      <stop offset="0" stop-color="#a8724a"/><stop offset="0.65" stop-color="#93603d"/><stop offset="1" stop-color="#7f5032"/>
+    </radialGradient>
+    <g id="rose">
+      <circle r="5.2" fill="#f3d3c3"/><circle r="3.4" fill="#ecb6a6"/><circle cx="0.4" cy="-0.4" r="1.6" fill="#f7e1d2"/>
+      <ellipse cx="-7.4" cy="2" rx="3.6" ry="1.6" fill="#93b07c" transform="rotate(-20 -7.4 2)"/><ellipse cx="7" cy="2.6" rx="3.4" ry="1.5" fill="#93b07c" transform="rotate(25 7 2.6)"/>
+      <circle cx="-4.6" cy="-5" r="1.4" fill="#f1d08a"/><circle cx="5" cy="-4.4" r="1.2" fill="#f1d08a"/>
+    </g>
+    <path id="cface" d="M-5,-12 C-13,-11 -16,-3 -16,3 C-16,11 -9,16 0,16 C9,16 16,11 16,3 C16,-3 13,-11 5,-12 L4.4,-16.6 C4,-19.6 -4,-19.6 -4.4,-16.6 Z"/>
+    <g id="cgrain" fill="none" stroke="#d2a072" stroke-width="0.9" opacity="0.55" stroke-linecap="round">
+      <path d="M-11,9 C-6,13.6 6,13.6 11,9"/><path d="M-12.6,2 C-10,8.4 10,8.4 12.6,2"/><path d="M-11,-4.4 C-7,1.6 7,1.6 11,-4.4"/><path d="M-6,-9 C-3,-5.6 3,-5.6 6,-9"/>
+    </g>
+  </defs>
+
+  <g mask="url(#fade)">
+    <!-- 墙面和窗光 -->
+    <rect width="400" height="260" fill="url(#wall)"/>
+    <g filter="url(#soft)" opacity="0.45"><path d="M250,56 L360,50 L360,132 L250,136 Z" fill="#fff6e2"/></g>
+
+    <g transform="translate(200,252) scale(1.2) translate(-200,-252)">
+    <g filter="url(#wc)">
+      <!-- 木桌 -->
+      <path d="M0,136 L400,136 L400,224 L0,224 Z" fill="url(#desk)"/>
+      <rect x="0" y="134" width="400" height="3" fill="#e5c9a6"/>
+      <rect x="0" y="222" width="400" height="14" fill="url(#deskF)"/>
+      <rect x="0" y="220" width="400" height="3" fill="#dfbf98"/>
+      <rect x="0" y="236" width="400" height="24" fill="#e7d3b8"/>
+      <rect x="22" y="236" width="9" height="24" fill="#9f774f"/>
+      <g stroke="#b98e64" stroke-width="0.8" opacity="0.5" fill="none">
+        <path d="M0,152 C80,150 160,154 240,151 C300,149 360,152 400,151"/><path d="M0,184 C90,182 170,186 260,183 C320,181 370,184 400,183"/>
+        <path d="M0,208 C70,206 150,210 230,207"/>
+      </g>
+    </g>
+
+    <!-- 披肩 -->
+    <g filter="url(#soft2)" opacity="0.2" fill="#6a4030"><path d="M214,226 L404,226 L404,252 L216,250 Z"/></g>
+    <g filter="url(#wc)">
+      <path d="M234,164 C276,160 336,158 404,158 L404,222 L218,222 C222,204 228,184 234,164 Z" fill="url(#shawl)"/>
+      <path d="M218,222 L404,222 L404.0,246.0 L399.0,246.0 L393.9,245.8 L388.9,245.5 L383.9,245.0 L378.9,244.5 L373.8,243.8 L368.8,243.1 L363.8,242.4 L358.7,241.6 L353.7,240.8 L348.7,240.1 L343.6,239.5 L338.6,238.9 L333.6,238.5 L328.6,238.2 L323.5,238.0 L318.5,238.0 L313.5,238.1 L308.4,238.4 L303.4,238.8 L298.4,239.4 L293.3,240.0 L288.3,240.7 L283.3,241.4 L278.2,242.2 L273.2,243.0 L268.2,243.7 L263.2,244.4 L258.1,244.9 L253.1,245.4 L248.1,245.8 L243.0,245.9 L238.0,246.0 L233.0,245.9 L227.9,245.7 L222.9,245.3 L217.9,244.8 Z" fill="url(#shawlH)"/>
+      <path d="M218,222 L404,222" stroke="#a84238" stroke-width="1.6" opacity="0.6"/>
+      <g stroke="#a84238" stroke-width="0.9" opacity="0.45" fill="none">
+        <path d="M246,226 C248,232 246,238 248,244"/><path d="M318,226 C320,233 318,240 320,246"/><path d="M270,170 C286,186 304,196 330,210"/>
+      </g>
+      <use href="#rose" transform="translate(240,196) scale(0.9,0.7020000000000001)"/><use href="#rose" transform="translate(300,182) scale(0.9,0.7020000000000001)"/><use href="#rose" transform="translate(366,192) scale(1.1,0.8580000000000001)"/><use href="#rose" transform="translate(262,214) scale(0.8,0.6240000000000001)"/><use href="#rose" transform="translate(346,214) scale(0.85,0.663)"/><use href="#rose" transform="translate(240,236) scale(0.9,0.7020000000000001)"/><use href="#rose" transform="translate(288,236) scale(1.0,0.78)"/><use href="#rose" transform="translate(360,236) scale(0.95,0.741)"/><use href="#rose" transform="translate(392,176) scale(0.8,0.6240000000000001)"/>
+      <g stroke="#c4584b" stroke-width="1.1" fill="none" stroke-linecap="round">
+        <path d="M220.0,245.0 q-0.2,5.8 -0.5,11.7 M222.6,245.2 q-0.3,6.4 -0.7,12.9 M225.2,245.5 q-0.2,5.8 -0.5,11.5 M227.8,245.6 q0.8,5.6 1.5,11.2 M230.4,245.8 q-0.1,5.0 -0.2,9.9 M233.0,245.9 q-0.2,5.2 -0.5,10.4 M235.6,246.0 q-0.3,6.7 -0.5,13.5 M238.2,246.0 q-0.1,6.0 -0.3,11.9 M240.8,246.0 q-0.1,6.2 -0.2,12.4 M243.4,245.9 q-0.1,5.1 -0.2,10.2 M246.0,245.8 q0.5,5.6 0.9,11.1 M248.6,245.7 q-0.5,5.9 -1.0,11.8 M251.2,245.6 q-0.3,6.1 -0.6,12.2 M253.8,245.4 q-0.4,5.8 -0.9,11.5 M256.4,245.1 q0.5,5.6 0.9,11.1 M259.0,244.9 q0.4,5.8 0.8,11.6 M261.6,244.6 q0.1,6.3 0.3,12.5 M264.2,244.2 q-0.2,6.0 -0.3,12.1 M266.8,243.9 q0.4,6.0 0.9,12.0 M269.4,243.5 q0.7,4.9 1.4,9.9 M272.0,243.2 q-0.6,5.5 -1.2,11.0 M274.6,242.8 q-0.3,5.1 -0.5,10.1 M277.2,242.4 q-0.2,4.9 -0.3,9.8 M279.8,242.0 q0.2,5.6 0.5,11.2 M282.4,241.6 q0.7,5.7 1.4,11.4 M285.0,241.2 q-0.3,6.1 -0.6,12.1 M287.6,240.8 q0.3,6.5 0.6,13.0 M290.2,240.4 q0.4,6.7 0.7,13.4 M292.8,240.1 q-0.5,6.7 -0.9,13.4 M295.4,239.7 q0.8,5.3 1.5,10.6 M298.0,239.4 q0.7,4.8 1.4,9.6 M300.6,239.1 q-0.6,6.6 -1.2,13.1 M303.2,238.9 q0.7,5.1 1.3,10.1 M305.8,238.6 q0.6,6.7 1.2,13.3 M308.4,238.4 q0.4,6.2 0.8,12.4 M311.0,238.3 q-0.8,5.4 -1.6,10.7 M313.6,238.1 q0.6,6.0 1.2,12.0 M316.2,238.1 q0.0,6.6 0.0,13.3 M318.8,238.0 q-0.5,4.8 -1.0,9.5 M321.4,238.0 q-0.4,5.6 -0.9,11.3 M324.0,238.0 q-0.5,4.8 -1.0,9.6 M326.6,238.1 q-0.6,5.7 -1.2,11.5 M329.2,238.2 q-0.5,5.0 -1.1,10.0 M331.8,238.4 q0.5,4.8 0.9,9.6 M334.4,238.6 q-0.5,6.5 -1.0,13.0 M337.0,238.8 q0.6,6.0 1.2,12.0 M339.6,239.0 q-0.3,5.2 -0.5,10.5 M342.2,239.3 q0.4,6.5 0.8,13.0 M344.8,239.6 q0.5,6.0 0.9,12.0 M347.4,240.0 q-0.3,5.9 -0.6,11.8 M350.0,240.3 q0.5,6.1 0.9,12.2 M352.6,240.7 q-0.3,4.9 -0.6,9.7 M355.2,241.1 q0.6,5.3 1.2,10.7 M357.8,241.5 q0.3,5.3 0.6,10.7 M360.4,241.9 q-0.2,5.6 -0.4,11.2 M363.0,242.3 q0.6,5.7 1.3,11.5 M365.6,242.6 q-0.2,6.1 -0.4,12.1 M368.2,243.0 q-0.2,5.1 -0.5,10.1 M370.8,243.4 q0.2,5.7 0.5,11.4 M373.4,243.8 q-0.3,6.7 -0.6,13.5 M376.0,244.1 q0.7,6.6 1.3,13.3 M378.6,244.5 q-0.4,5.6 -0.9,11.3 M381.2,244.8 q0.7,5.2 1.3,10.4 M383.8,245.0 q0.2,5.1 0.5,10.2 M386.4,245.3 q-0.5,6.1 -1.1,12.1 M389.0,245.5 q0.2,4.8 0.4,9.6 M391.6,245.7 q0.1,4.9 0.2,9.7 M394.2,245.8 q-0.1,6.7 -0.1,13.4 M396.8,245.9 q-0.6,5.4 -1.3,10.7 M399.4,246.0 q-0.3,5.4 -0.6,10.7 M402.0,246.0 q0.3,5.0 0.6,10.0"/>
+      </g>
+    </g>
+
+    <!-- 物件的影子（光从右上方来） -->
+    <g filter="url(#soft2)" opacity="0.22" fill="#6a4a36">
+      <ellipse cx="108" cy="198" rx="72" ry="12"/>
+      <path d="M164,168 L284,148 L286,154 L166,176 Z" opacity="0.7"/>
+      <ellipse cx="180" cy="213" rx="19" ry="3.6"/><ellipse cx="212" cy="222" rx="11" ry="2.6"/>
+      <ellipse cx="300" cy="214" rx="44" ry="5"/>
+    </g>
+
+    <g filter="url(#wc)">
+      <!-- 吉他：平放在桌上 -->
+      <g transform="translate(88,182) scale(0.94,0.7) rotate(-12)">
+        <path d="M-34,4 C-34,-20 -18,-34 0,-34 C14,-34 20,-23 26,-22 C32,-21 37,-28 47,-27 C61,-26 71,-16 71,0 C71,16 61,26 47,27 C37,28 32,21 26,22 C20,23 14,34 0,34 C-18,34 -34,20 -34,4 Z" fill="#a0683f" transform="translate(0,9)"/>
+        <path d="M-34,0 C-34,-22 -18,-34 0,-34 C14,-34 20,-23 26,-22 C32,-21 37,-28 47,-27 C61,-26 71,-16 71,0 C71,16 61,26 47,27 C37,28 32,21 26,22 C20,23 14,34 0,34 C-18,34 -34,22 -34,0 Z" fill="url(#top)"/>
+        <path d="M-34,0 C-34,-22 -18,-34 0,-34 C14,-34 20,-23 26,-22 C32,-21 37,-28 47,-27 C61,-26 71,-16 71,0 C71,16 61,26 47,27 C37,28 32,21 26,22 C20,23 14,34 0,34 C-18,34 -34,22 -34,0 Z" fill="none" stroke="#b47a48" stroke-width="2"/>
+        <circle cx="38" cy="0" r="13" fill="none" stroke="#c48b52" stroke-width="2.4"/>
+        <circle cx="38" cy="0" r="9" fill="#6e5040"/>
+        <rect x="-12" y="-14" width="6" height="28" rx="1.5" fill="#8a5a3a"/>
+        <path d="M68,-5 L176,-4.2 L176,4.2 L68,5 Z" fill="#7a5640"/>
+        <g stroke="#e0c49a" stroke-width="0.6" opacity="0.8"><line x1="88" y1="-4.8" x2="88" y2="4.8"/><line x1="104" y1="-4.7" x2="104" y2="4.7"/><line x1="118" y1="-4.6" x2="118" y2="4.6"/><line x1="131" y1="-4.5" x2="131" y2="4.5"/><line x1="143" y1="-4.5" x2="143" y2="4.5"/><line x1="154" y1="-4.4" x2="154" y2="4.4"/><line x1="164" y1="-4.3" x2="164" y2="4.3"/></g>
+        <path d="M176,-6.4 L202,-8 L204,8 L176,6.4 Z" fill="#8f6446"/>
+        <g fill="#e8d6b4"><circle cx="184" cy="-9" r="1.8"/><circle cx="192" cy="-9.6" r="1.8"/><circle cx="200" cy="-10.2" r="1.8"/><circle cx="184" cy="9" r="1.8"/><circle cx="192" cy="9.6" r="1.8"/><circle cx="200" cy="10.2" r="1.8"/></g>
+        <g stroke="#f6ead2" stroke-width="0.55" opacity="0.95">
+          <line x1="-9" y1="-5" x2="178" y2="-3.6"/><line x1="-9" y1="-3" x2="178" y2="-2.2"/><line x1="-9" y1="-1" x2="178" y2="-0.7"/>
+          <line x1="-9" y1="1" x2="178" y2="0.7"/><line x1="-9" y1="3" x2="178" y2="2.2"/><line x1="-9" y1="5" x2="178" y2="3.6"/>
+        </g>
+      </g>
+
+      <!-- 一副响板：两只用一根细绳穿过“耳朵”打结连在一起 -->
+      <!-- 平放的一只：椭圆正面朝上，下沿露出厚度和中间那道合缝 -->
+      <g transform="translate(178,212) scale(1,0.6) rotate(52)"><use href="#cface" fill="#6f4129"/></g>
+      <g transform="translate(178,209.4) scale(1,0.6) rotate(52)"><use href="#cface" fill="none" stroke="#4a3426" stroke-width="1.5"/></g>
+      <g transform="translate(178,206) scale(1,0.6) rotate(52)">
+        <use href="#cface" fill="url(#cast)"/>
+        <use href="#cgrain"/>
+        <circle cx="0" cy="-16" r="1.5" fill="#4a3426"/>
+      </g>
+      <!-- 侧立的一只：转成四分之三侧面，右边露出两片之间的缝 -->
+      <g transform="translate(212.4,203) scale(0.66,1) rotate(-6)"><use href="#cface" fill="#6f4129"/></g>
+      <g transform="translate(209.6,203) scale(0.66,1) rotate(-6)"><use href="#cface" fill="none" stroke="#4a3426" stroke-width="1.5"/></g>
+      <g transform="translate(207,203) scale(0.66,1) rotate(-6)">
+        <use href="#cface" fill="url(#cast)"/>
+        <use href="#cgrain"/>
+        <circle cx="0" cy="-16" r="1.5" fill="#4a3426"/>
+      </g>
+      <!-- 细绳：穿过两只的耳朵，中间打一个结，留两个小绳圈 -->
+      <g stroke="#b8473d" stroke-width="1.2" fill="none" stroke-linecap="round">
+        <path d="M190.6,200 C192,197 193,194 196,191.6"/>
+        <path d="M196,191.6 C199,189.6 203,188 205.4,187.4"/>
+        <path d="M196,191.6 C190,186 185,190 190,192.6 C192,193.4 194,192.6 196,191.6"/>
+        <path d="M196,191.6 C195,184.6 201,183.4 201,187.6"/>
+        <path d="M196,191.6 C196.4,195 195,198 196,201"/>
+      </g>
+      <circle cx="196" cy="191.6" r="1.6" fill="#a63f36"/>
+
+      <!-- 打开的折扇，放在披肩上 -->
+      <g transform="translate(300,212) scale(1.05,0.8)">
+        <path d="M-14.67,-3.12 L-44.99,-9.56 Q-46.12,-13.99 -42.73,-17.05 Q-43.09,-21.60 -39.22,-24.03 Q-38.81,-28.59 -34.58,-30.33 Q-33.41,-34.75 -28.95,-35.75 Q-27.04,-39.90 -22.48,-40.13 Q-19.89,-43.90 -15.36,-43.36 Q-12.17,-46.64 -7.79,-45.34 Q-4.10,-48.03 0.00,-46.00 Q4.10,-48.03 7.79,-45.34 Q12.17,-46.64 15.36,-43.36 Q19.89,-43.90 22.48,-40.13 Q27.04,-39.90 28.95,-35.75 Q33.41,-34.75 34.58,-30.33 Q38.81,-28.59 39.22,-24.03 Q43.09,-21.60 42.73,-17.05 Q46.12,-13.99 44.99,-9.56 L14.67,-3.12 L13.93,-5.56 L12.79,-7.84 L11.28,-9.89 L9.44,-11.66 L7.33,-13.09 L5.01,-14.14 L2.54,-14.78 L0.00,-15.00 L-2.54,-14.78 L-5.01,-14.14 L-7.33,-13.09 L-9.44,-11.66 L-11.28,-9.89 L-12.79,-7.84 L-13.93,-5.56 L-14.67,-3.12 Z" fill="url(#fanleaf)"/>
+        <path d="M-13.93,-5.56 L-42.73,-17.05 L-39.22,-24.03 L-12.79,-7.84 Z M-11.28,-9.89 L-34.58,-30.33 L-28.95,-35.75 L-9.44,-11.66 Z M-7.33,-13.09 L-22.48,-40.13 L-15.36,-43.36 L-5.01,-14.14 Z M-2.54,-14.78 L-7.79,-45.34 L0.00,-46.00 L0.00,-15.00 Z M2.54,-14.78 L7.79,-45.34 L15.36,-43.36 L5.01,-14.14 Z M7.33,-13.09 L22.48,-40.13 L28.95,-35.75 L9.44,-11.66 Z M11.28,-9.89 L34.58,-30.33 L39.22,-24.03 L12.79,-7.84 Z M13.93,-5.56 L42.73,-17.05 L44.99,-9.56 L14.67,-3.12 Z" fill="#e6d2b6" opacity="0.45"/>
+        <g transform="translate(-29.4,-17.0)"><circle r="3.4" fill="#e07a6c"/><circle r="1.3" fill="#f7e6b0"/></g><ellipse cx="-25.0" cy="-24.5" rx="2.6" ry="1.2" fill="#8fb27a" transform="rotate(-46 -25.0 -24.5)"/><g transform="translate(-14.1,-26.5)"><circle r="3.4" fill="#e7a1a0"/><circle r="1.3" fill="#f7e6b0"/></g><ellipse cx="-7.3" cy="-30.1" rx="2.6" ry="1.2" fill="#8fb27a" transform="rotate(-14 -7.3 -30.1)"/><g transform="translate(0.0,-35.0)"><circle r="3.4" fill="#d9604f"/><circle r="1.3" fill="#f7e6b0"/></g><ellipse cx="8.9" cy="-34.9" rx="2.6" ry="1.2" fill="#8fb27a" transform="rotate(14 8.9 -34.9)"/><g transform="translate(14.1,-26.5)"><circle r="3.4" fill="#e7a1a0"/><circle r="1.3" fill="#f7e6b0"/></g><ellipse cx="20.9" cy="-22.9" rx="2.6" ry="1.2" fill="#8fb27a" transform="rotate(42 20.9 -22.9)"/><g transform="translate(29.4,-17.0)"><circle r="3.4" fill="#e07a6c"/><circle r="1.3" fill="#f7e6b0"/></g><ellipse cx="33.7" cy="-9.5" rx="2.6" ry="1.2" fill="#8fb27a" transform="rotate(74 33.7 -9.5)"/><g transform="translate(-17.0,-17.0)"><circle r="3.4" fill="#efc56a"/><circle r="1.3" fill="#f7e6b0"/></g><ellipse cx="-12.8" cy="-21.5" rx="2.6" ry="1.2" fill="#8fb27a" transform="rotate(-31 -12.8 -21.5)"/><g transform="translate(17.0,-17.0)"><circle r="3.4" fill="#efc56a"/><circle r="1.3" fill="#f7e6b0"/></g><ellipse cx="21.5" cy="-12.8" rx="2.6" ry="1.2" fill="#8fb27a" transform="rotate(59 21.5 -12.8)"/>
+        <path d="M-14.67,-3.12 L-44.99,-9.56 Q-46.12,-13.99 -42.73,-17.05 Q-43.09,-21.60 -39.22,-24.03 Q-38.81,-28.59 -34.58,-30.33 Q-33.41,-34.75 -28.95,-35.75 Q-27.04,-39.90 -22.48,-40.13 Q-19.89,-43.90 -15.36,-43.36 Q-12.17,-46.64 -7.79,-45.34 Q-4.10,-48.03 0.00,-46.00 Q4.10,-48.03 7.79,-45.34 Q12.17,-46.64 15.36,-43.36 Q19.89,-43.90 22.48,-40.13 Q27.04,-39.90 28.95,-35.75 Q33.41,-34.75 34.58,-30.33 Q38.81,-28.59 39.22,-24.03 Q43.09,-21.60 42.73,-17.05 Q46.12,-13.99 44.99,-9.56 L14.67,-3.12 L13.93,-5.56 L12.79,-7.84 L11.28,-9.89 L9.44,-11.66 L7.33,-13.09 L5.01,-14.14 L2.54,-14.78 L0.00,-15.00 L-2.54,-14.78 L-5.01,-14.14 L-7.33,-13.09 L-9.44,-11.66 L-11.28,-9.89 L-12.79,-7.84 L-13.93,-5.56 L-14.67,-3.12 Z" fill="none" stroke="#d4b48a" stroke-width="0.9"/>
+        <path d="M0,0 L-15.65,-3.33 M0,0 L-14.86,-5.93 M0,0 L-13.64,-8.36 M0,0 L-12.03,-10.55 M0,0 L-10.07,-12.43 M0,0 L-7.82,-13.96 M0,0 L-5.34,-15.08 M0,0 L-2.71,-15.77 M0,0 L0.00,-16.00 M0,0 L2.71,-15.77 M0,0 L5.34,-15.08 M0,0 L7.82,-13.96 M0,0 L10.07,-12.43 M0,0 L12.03,-10.55 M0,0 L13.64,-8.36 M0,0 L14.86,-5.93 M0,0 L15.65,-3.33" stroke="#a87a50" stroke-width="1.4" stroke-linecap="round"/>
+        <circle r="2.4" fill="#c9a36e"/><circle r="1" fill="#8f6a4c"/>
+      </g>
+    </g>
+
+    </g>
+    <!-- 纸纹 -->
+    <rect width="400" height="260" filter="url(#grain)"/>
+  </g>
+</svg>

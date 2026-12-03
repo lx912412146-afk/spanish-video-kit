@@ -1,0 +1,292 @@
+{
+ "voice": "qwen3_M1F5_25_slow",
+ "file": "daily_a1_24.mp3",
+ "duration": 58.715,
+ "sentence_pause": 1.0,
+ "loudness": {
+  "integrated_lufs": -16.45,
+  "sentence_max_dev_lu": 0.32,
+  "short_term_std_lu": 0.97,
+  "short_term_std_full_lu": 0.98,
+  "peak_dbfs": -1.82,
+  "buzz_hz": 12000.0,
+  "buzz_db": 4.5,
+  "comb_db": -1.05
+ },
+ "voice_cfg": {
+  "label": "Qwen3-TTS 1.7B 克隆音色 M1F5_25，0.8 倍速、音高 +1 半音（2026-10-18 用户要求：语速慢到 0.8 倍、声音稍微高一些；合成后用 soxr 重采样 + ffmpeg atempo 处理，原始合成和 qwen3_M1F5_25 共用缓存；逗号停顿保持 0.28 秒、慢速电平改为 0.75 秒窗 ±6 dB：放慢后短时响度波动在 es02 上从 1.06 降到 0.95 LU（上限 1.0））。2026-11-10 分级阅读第二批：leveler_ladder 末尾加 0.4 秒 ±10 dB、0.3 秒 ±12 dB 两档（a2_18 加了一句以后，前三档的短时响度波动是 1.01–1.06 LU，0.4 秒 ±10 dB 降到 0.96 LU）；只有前面各档都不过才会用到，已通过的篇目结果不变",
+  "engine": "worker",
+  "python": "self",
+  "script": "qwen3tts.py",
+  "mode": "clone",
+  "model_dir": "西班牙语/models/qwen3-base",
+  "language": "spanish",
+  "seed": 1234,
+  "num_threads": 4,
+  "dtype": "float32",
+  "ref_audio": "西班牙语/配音选型/参考音色/M1F5_25.wav",
+  "lead_in": 0.5,
+  "sentence_pause": 1.0,
+  "tail": 1.2,
+  "clause_pause": 0.28,
+  "lufs": -16.0,
+  "kbps": 128,
+  "debuzz": [],
+  "tempo": 0.8,
+  "pitch_cents": 100,
+  "leveler_win": 0.75,
+  "leveler_rng": 6.0,
+  "safe_short_term": 0.97,
+  "leveler_ladder": [
+   [
+    0.75,
+    8.0
+   ],
+   [
+    0.5,
+    8.0
+   ],
+   [
+    0.4,
+    10.0
+   ],
+   [
+    0.3,
+    12.0
+   ]
+  ]
+ },
+ "sentences": [
+  {
+   "k": 1,
+   "para": 1,
+   "start": 0.5,
+   "end": 2.088,
+   "parts": [
+    [
+     0.5,
+     2.088
+    ]
+   ],
+   "segments": [
+    "El salón de mi casa."
+   ],
+   "text": "El salón de mi casa.",
+   "read": "El salón de mi casa."
+  },
+  {
+   "k": 2,
+   "para": 2,
+   "start": 3.088,
+   "end": 5.798,
+   "parts": [
+    [
+     3.088,
+     5.798
+    ]
+   ],
+   "segments": [
+    "Me gusta mucho el salón de mi casa."
+   ],
+   "text": "Me gusta mucho el salón de mi casa.",
+   "read": "Me gusta mucho el salón de mi casa."
+  },
+  {
+   "k": 3,
+   "para": 2,
+   "start": 6.798,
+   "end": 10.568,
+   "parts": [
+    [
+     6.798,
+     10.568
+    ]
+   ],
+   "segments": [
+    "Tiene un sofá azul con dos cojines de color naranja."
+   ],
+   "text": "Tiene un sofá azul con dos cojines de color naranja.",
+   "read": "Tiene un sofá azul con dos cojines de color naranja."
+  },
+  {
+   "k": 4,
+   "para": 2,
+   "start": 11.568,
+   "end": 14.975,
+   "parts": [
+    [
+     11.568,
+     14.975
+    ]
+   ],
+   "segments": [
+    "Al lado del sofá hay una lámpara de pie."
+   ],
+   "text": "Al lado del sofá hay una lámpara de pie.",
+   "read": "Al lado del sofá hay una lámpara de pie."
+  },
+  {
+   "k": 5,
+   "para": 2,
+   "start": 15.975,
+   "end": 20.278,
+   "parts": [
+    [
+     15.975,
+     20.278
+    ]
+   ],
+   "segments": [
+    "Delante del sofá hay una alfombra y una mesita baja."
+   ],
+   "text": "Delante del sofá hay una alfombra y una mesita baja.",
+   "read": "Delante del sofá hay una alfombra y una mesita baja."
+  },
+  {
+   "k": 6,
+   "para": 2,
+   "start": 21.278,
+   "end": 24.748,
+   "parts": [
+    [
+     21.278,
+     24.748
+    ]
+   ],
+   "segments": [
+    "En un rincón hay una planta grande en una maceta."
+   ],
+   "text": "En un rincón hay una planta grande en una maceta.",
+   "read": "En un rincón hay una planta grande en una maceta."
+  },
+  {
+   "k": 7,
+   "para": 2,
+   "start": 25.748,
+   "end": 29.598,
+   "parts": [
+    [
+     25.748,
+     29.598
+    ]
+   ],
+   "segments": [
+    "Enfrente hay una estantería con los libros de mi padre."
+   ],
+   "text": "Enfrente hay una estantería con los libros de mi padre.",
+   "read": "Enfrente hay una estantería con los libros de mi padre."
+  },
+  {
+   "k": 8,
+   "para": 3,
+   "start": 30.598,
+   "end": 33.088,
+   "parts": [
+    [
+     30.598,
+     33.088
+    ]
+   ],
+   "segments": [
+    "Por la noche estamos todos aquí."
+   ],
+   "text": "Por la noche estamos todos aquí.",
+   "read": "Por la noche estamos todos aquí."
+  },
+  {
+   "k": 9,
+   "para": 3,
+   "start": 34.088,
+   "end": 37.498,
+   "parts": [
+    [
+     34.088,
+     37.498
+    ]
+   ],
+   "segments": [
+    "Mi padre lee en el sofá con la lámpara encendida."
+   ],
+   "text": "Mi padre lee en el sofá con la lámpara encendida.",
+   "read": "Mi padre lee en el sofá con la lámpara encendida."
+  },
+  {
+   "k": 10,
+   "para": 3,
+   "start": 38.498,
+   "end": 41.908,
+   "parts": [
+    [
+     38.498,
+     41.908
+    ]
+   ],
+   "segments": [
+    "Mi madre y yo jugamos a las cartas en la mesita."
+   ],
+   "text": "Mi madre y yo jugamos a las cartas en la mesita.",
+   "read": "Mi madre y yo jugamos a las cartas en la mesita."
+  },
+  {
+   "k": 11,
+   "para": 3,
+   "start": 42.908,
+   "end": 46.928,
+   "parts": [
+    [
+     42.908,
+     45.018
+    ],
+    [
+     45.298,
+     46.928
+    ]
+   ],
+   "segments": [
+    "Yo me siento en la alfombra,",
+    "porque es muy suave."
+   ],
+   "text": "Yo me siento en la alfombra, porque es muy suave.",
+   "read": "Yo me siento en la alfombra, porque es muy suave."
+  },
+  {
+   "k": 12,
+   "para": 3,
+   "start": 47.928,
+   "end": 51.038,
+   "parts": [
+    [
+     47.928,
+     51.038
+    ]
+   ],
+   "segments": [
+    "Hablamos de nuestro día y nos reímos mucho."
+   ],
+   "text": "Hablamos de nuestro día y nos reímos mucho.",
+   "read": "Hablamos de nuestro día y nos reímos mucho."
+  },
+  {
+   "k": 13,
+   "para": 3,
+   "start": 52.038,
+   "end": 57.515,
+   "parts": [
+    [
+     52.038,
+     53.913
+    ],
+    [
+     54.193,
+     57.515
+    ]
+   ],
+   "segments": [
+    "Es un salón sencillo,",
+    "pero aquí pasamos los mejores momentos del día."
+   ],
+   "text": "Es un salón sencillo, pero aquí pasamos los mejores momentos del día.",
+   "read": "Es un salón sencillo, pero aquí pasamos los mejores momentos del día."
+  }
+ ]
+}

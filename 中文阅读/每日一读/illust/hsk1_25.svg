@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 400 260" width="400" height="260">
+  <!-- 原创插图：苹果多少钱——水果摊：遮阳篷下的苹果、香蕉、橙子、梨、葡萄，苹果堆里插着空白价签，摊前竹篮里有五个苹果和一串香蕉（水彩风格，纯 SVG 手绘，无外部素材） -->
+  <defs>
+    <filter id="wc" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="7" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="3.2" xChannelSelector="R" yChannelSelector="G" result="d"/>
+      <feGaussianBlur in="d" stdDeviation="0.35"/>
+    </filter>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="5"/></filter>
+    <filter id="soft2" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="2"/></filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3" result="g"/>
+      <feColorMatrix in="g" type="matrix" values="0 0 0 0 0.45  0 0 0 0 0.38  0 0 0 0 0.3  0 0 0 0.09 0"/>
+    </filter>
+    <filter id="edge" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="5"/></filter>
+    <mask id="fade" maskUnits="userSpaceOnUse" x="0" y="0" width="400" height="260">
+      <rect x="7" y="7" width="386" height="246" rx="4" fill="#fff" filter="url(#edge)"/>
+    </mask>
+    <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbf3e6"/><stop offset="0.6" stop-color="#f8e9d6"/><stop offset="1" stop-color="#f4dfc8"/>
+    </linearGradient>
+    <linearGradient id="shade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ead6bb"/><stop offset="1" stop-color="#f3e4cd"/>
+    </linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ece0cc"/><stop offset="1" stop-color="#e3d2b8"/>
+    </linearGradient>
+    <linearGradient id="wicker" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c99a64"/><stop offset="0.45" stop-color="#e2bb84"/><stop offset="1" stop-color="#bf8f5a"/>
+    </linearGradient>
+    <radialGradient id="appleG" cx="0.36" cy="0.34" r="0.72">
+      <stop offset="0" stop-color="#f69a86"/><stop offset="0.55" stop-color="#e2604f"/><stop offset="1" stop-color="#c4443a"/>
+    </radialGradient>
+    <radialGradient id="orangeG" cx="0.36" cy="0.34" r="0.7">
+      <stop offset="0" stop-color="#f9c98e"/><stop offset="0.6" stop-color="#f0a055"/><stop offset="1" stop-color="#df8540"/>
+    </radialGradient>
+    <radialGradient id="pearG" cx="0.36" cy="0.4" r="0.7">
+      <stop offset="0" stop-color="#f1efb4"/><stop offset="0.7" stop-color="#d9de8a"/><stop offset="1" stop-color="#bfc86c"/>
+    </radialGradient>
+    <radialGradient id="grapeG" cx="0.35" cy="0.35" r="0.7">
+      <stop offset="0" stop-color="#c7aed6"/><stop offset="0.7" stop-color="#9b7bb2"/><stop offset="1" stop-color="#84669c"/>
+    </radialGradient>
+    <linearGradient id="banG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f8de7a"/><stop offset="1" stop-color="#e9bd45"/>
+    </linearGradient>
+    <g id="apple">
+      <path d="M0,-7 C4,-11 11,-9 11,-1 C11,7 5,11 0,10 C-5,11 -11,7 -11,-1 C-11,-9 -4,-11 0,-7 Z" fill="url(#appleG)"/>
+      <path d="M0,-7 C0,-10 1,-12 2.4,-13.4" stroke="#7a5a3c" stroke-width="1.3" fill="none" stroke-linecap="round"/>
+      <path d="M1.6,-11 C4,-14.4 8.4,-13.6 9.6,-11.6 C6.6,-9.6 3.6,-9.6 1.6,-11 Z" fill="#7fb062"/>
+      <ellipse cx="-5" cy="-3" rx="2.4" ry="3.6" fill="#ffffff" opacity="0.4" transform="rotate(20 -5 -3)"/>
+    </g>
+    <g id="orange"><circle r="6.2" fill="url(#orangeG)"/><circle cx="-1.8" cy="-1.8" r="1.4" fill="#ffffff" opacity="0.4"/><circle cy="-5.4" r="0.8" fill="#8a9a4c"/></g>
+    <g id="pear">
+      <path d="M0,-9 C3,-9 3.4,-5 4,-3 C7,-1 8,3 7,6 C6,9 -6,9 -7,6 C-8,3 -7,-1 -4,-3 C-3.4,-5 -3,-9 0,-9 Z" fill="url(#pearG)"/>
+      <path d="M0,-9 L0.8,-12" stroke="#7a5a3c" stroke-width="1"/>
+      <ellipse cx="-3" cy="2" rx="1.6" ry="2.6" fill="#ffffff" opacity="0.4"/>
+    </g>
+    <g id="grapes">
+      <g fill="url(#grapeG)">
+        <circle cx="-6" cy="-6" r="3.4"/><circle cx="0" cy="-6.6" r="3.4"/><circle cx="6" cy="-6" r="3.4"/>
+        <circle cx="-3" cy="-1" r="3.4"/><circle cx="3" cy="-1" r="3.4"/><circle cx="-6.4" cy="-1.6" r="3"/><circle cx="6.4" cy="-1.6" r="3"/>
+        <circle cx="0" cy="4" r="3.4"/><circle cx="-4" cy="3.4" r="3"/><circle cx="4" cy="3.4" r="3"/>
+      </g>
+      <g fill="#ffffff" opacity="0.45"><circle cx="-7" cy="-7" r="0.9"/><circle cx="-1" cy="-7.6" r="0.9"/><circle cx="2" cy="-2" r="0.9"/><circle cx="-1" cy="3" r="0.9"/></g>
+      <path d="M0,-10 L1,-14" stroke="#7a8a4c" stroke-width="1.2"/>
+    </g>
+    <g id="banana">
+      <path d="M0,0 C8,3 20,2 28,-6 C29.5,-7.4 31,-6 30,-4.6 C22,6 8,8 -1,3 Z" fill="url(#banG)"/>
+      <path d="M2,1.6 C10,4.4 20,3 28,-5" stroke="#d9a63a" stroke-width="0.7" fill="none" opacity="0.7"/>
+      <circle cx="30.2" cy="-5.6" r="1.2" fill="#7a5a3c"/>
+    </g>
+    <g id="bunch">
+      <use href="#banana" transform="rotate(-26)"/><use href="#banana" transform="rotate(-10)"/><use href="#banana" transform="rotate(6)"/><use href="#banana" transform="rotate(20)"/>
+      <path d="M-6,-2 L1,-1 L1,3 L-6,3 Z" fill="#a39a58"/><rect x="-9" y="-1" width="4" height="3.4" rx="1" fill="#8a7e44"/>
+    </g>
+  </defs>
+
+  <g mask="url(#fade)">
+    <!-- 墙 -->
+    <rect width="400" height="260" fill="url(#wall)"/>
+
+    <g filter="url(#wc)">
+      <!-- 摊位后面（遮阳篷下的阴影） -->
+      <rect x="26" y="66" width="348" height="110" fill="url(#shade)"/>
+
+      <!-- 后排：橙子、梨、葡萄 -->
+      <use href="#orange" transform="translate(66,96)"/><use href="#orange" transform="translate(82,96)"/><use href="#orange" transform="translate(98,96)"/>
+      <use href="#orange" transform="translate(55,102)"/><use href="#orange" transform="translate(65,102)"/><use href="#orange" transform="translate(75,102)"/><use href="#orange" transform="translate(85,102)"/><use href="#orange" transform="translate(95,102)"/><use href="#orange" transform="translate(105,102)"/>
+      <use href="#orange" transform="translate(50,109)"/><use href="#orange" transform="translate(60,109)"/><use href="#orange" transform="translate(70,109)"/><use href="#orange" transform="translate(80,109)"/><use href="#orange" transform="translate(90,109)"/><use href="#orange" transform="translate(100,109)"/><use href="#orange" transform="translate(110,109)"/>
+      <use href="#pear" transform="translate(146,103)"/><use href="#pear" transform="translate(158,103)"/><use href="#pear" transform="translate(170,103)"/><use href="#pear" transform="translate(182,103)"/><use href="#pear" transform="translate(194,103)"/>
+      <use href="#pear" transform="translate(140,110)"/><use href="#pear" transform="translate(152,110)"/><use href="#pear" transform="translate(164,110)"/><use href="#pear" transform="translate(176,110)"/><use href="#pear" transform="translate(188,110)"/><use href="#pear" transform="translate(200,110)"/>
+      <use href="#grapes" transform="translate(236,104)"/><use href="#grapes" transform="translate(258,102)"/><use href="#grapes" transform="translate(280,104)"/>
+      <use href="#grapes" transform="translate(247,110) scale(0.9)"/><use href="#grapes" transform="translate(270,110) scale(0.9)"/>
+      <g fill="#d6b48c">
+        <rect x="44" y="110" width="76" height="18"/><rect x="132" y="110" width="76" height="18"/><rect x="222" y="110" width="74" height="18"/>
+      </g>
+      <g stroke="#bf9a70" stroke-width="0.9"><line x1="44" y1="116" x2="120" y2="116"/><line x1="44" y1="122" x2="120" y2="122"/><line x1="132" y1="116" x2="208" y2="116"/><line x1="132" y1="122" x2="208" y2="122"/><line x1="222" y1="116" x2="296" y2="116"/><line x1="222" y1="122" x2="296" y2="122"/></g>
+      <rect x="26" y="128" width="348" height="4" fill="#c9a27c"/>
+
+      <!-- 挂着的香蕉 -->
+      <path d="M352,72 L352,84 M336,72 L337,100" stroke="#9c7a52" stroke-width="1.2"/>
+      <use href="#bunch" transform="translate(352,88) rotate(78) scale(0.95)"/>
+      <use href="#bunch" transform="translate(338,104) rotate(100) scale(0.8)"/>
+
+      <!-- 前排：苹果（插着空白价签）和香蕉 -->
+      <use href="#apple" transform="translate(90,134) scale(0.78)"/><use href="#apple" transform="translate(105,134) scale(0.78)"/><use href="#apple" transform="translate(120,134) scale(0.78)"/><use href="#apple" transform="translate(135,134) scale(0.78)"/><use href="#apple" transform="translate(150,134) scale(0.78)"/><use href="#apple" transform="translate(165,134) scale(0.78)"/>
+      <use href="#apple" transform="translate(75,142) scale(0.78)"/><use href="#apple" transform="translate(90,142) scale(0.78)"/><use href="#apple" transform="translate(105,142) scale(0.78)"/><use href="#apple" transform="translate(120,142) scale(0.78)"/><use href="#apple" transform="translate(135,142) scale(0.78)"/><use href="#apple" transform="translate(150,142) scale(0.78)"/><use href="#apple" transform="translate(165,142) scale(0.78)"/><use href="#apple" transform="translate(180,142) scale(0.78)"/>
+      <use href="#apple" transform="translate(68,150) scale(0.78)"/><use href="#apple" transform="translate(83,150) scale(0.78)"/><use href="#apple" transform="translate(98,150) scale(0.78)"/><use href="#apple" transform="translate(113,150) scale(0.78)"/><use href="#apple" transform="translate(128,150) scale(0.78)"/><use href="#apple" transform="translate(143,150) scale(0.78)"/><use href="#apple" transform="translate(158,150) scale(0.78)"/><use href="#apple" transform="translate(173,150) scale(0.78)"/><use href="#apple" transform="translate(188,150) scale(0.78)"/>
+      <use href="#bunch" transform="translate(222,146) rotate(-12)"/>
+      <use href="#bunch" transform="translate(262,148) rotate(-18)"/>
+      <use href="#bunch" transform="translate(296,147) rotate(-8) scale(0.95)"/>
+      <use href="#bunch" transform="translate(240,138) rotate(-22) scale(0.85)"/>
+      <use href="#bunch" transform="translate(282,138) rotate(-14) scale(0.85)"/>
+      <g fill="#d6b48c"><rect x="58" y="150" width="140" height="20"/><rect x="208" y="150" width="128" height="20"/></g>
+      <g stroke="#bf9a70" stroke-width="0.9"><line x1="58" y1="157" x2="198" y2="157"/><line x1="58" y1="163.5" x2="198" y2="163.5"/><line x1="208" y1="157" x2="336" y2="157"/><line x1="208" y1="163.5" x2="336" y2="163.5"/></g>
+      <!-- 苹果箱正面钉着的空白价签 -->
+      <rect x="114" y="151" width="28" height="16" rx="1.6" fill="#fffaf0" stroke="#d6bf9c" stroke-width="0.9" transform="rotate(-3 128 159)"/>
+      <rect x="117" y="154" width="22" height="10" rx="1" fill="none" stroke="#f0d9c8" stroke-width="0.7" transform="rotate(-3 128 159)"/>
+      <g fill="#a08463"><circle cx="117.4" cy="153.8" r="1"/><circle cx="138.6" cy="152.6" r="1"/></g>
+
+      <!-- 柜台 -->
+      <rect x="20" y="168" width="360" height="6" fill="#e3c39c"/>
+      <rect x="22" y="174" width="356" height="40" fill="#cfa77c"/>
+      <g stroke="#b88f64" stroke-width="1"><line x1="22" y1="187" x2="378" y2="187"/><line x1="22" y1="200" x2="378" y2="200"/></g>
+      <g stroke="#bf9870" stroke-width="0.8" opacity="0.7"><line x1="90" y1="174" x2="90" y2="187"/><line x1="200" y1="187" x2="200" y2="200"/><line x1="300" y1="174" x2="300" y2="187"/><line x1="150" y1="200" x2="150" y2="214"/><line x1="330" y1="200" x2="330" y2="214"/></g>
+
+      <!-- 遮阳篷和柱子 -->
+      <rect x="22" y="53" width="6" height="161" fill="#c9a27c"/><rect x="372" y="53" width="6" height="161" fill="#c9a27c"/>
+      <path d="M20,53 L40,53 L40,70 Q30,80 20,70 Z" fill="#e59b74"/><path d="M40,53 L60,53 L60,70 Q50,80 40,70 Z" fill="#fbf1e2"/>
+      <path d="M60,53 L80,53 L80,70 Q70,80 60,70 Z" fill="#e59b74"/><path d="M80,53 L100,53 L100,70 Q90,80 80,70 Z" fill="#fbf1e2"/>
+      <path d="M100,53 L120,53 L120,70 Q110,80 100,70 Z" fill="#e59b74"/><path d="M120,53 L140,53 L140,70 Q130,80 120,70 Z" fill="#fbf1e2"/>
+      <path d="M140,53 L160,53 L160,70 Q150,80 140,70 Z" fill="#e59b74"/><path d="M160,53 L180,53 L180,70 Q170,80 160,70 Z" fill="#fbf1e2"/>
+      <path d="M180,53 L200,53 L200,70 Q190,80 180,70 Z" fill="#e59b74"/><path d="M200,53 L220,53 L220,70 Q210,80 200,70 Z" fill="#fbf1e2"/>
+      <path d="M220,53 L240,53 L240,70 Q230,80 220,70 Z" fill="#e59b74"/><path d="M240,53 L260,53 L260,70 Q250,80 240,70 Z" fill="#fbf1e2"/>
+      <path d="M260,53 L280,53 L280,70 Q270,80 260,70 Z" fill="#e59b74"/><path d="M280,53 L300,53 L300,70 Q290,80 280,70 Z" fill="#fbf1e2"/>
+      <path d="M300,53 L320,53 L320,70 Q310,80 300,70 Z" fill="#e59b74"/><path d="M320,53 L340,53 L340,70 Q330,80 320,70 Z" fill="#fbf1e2"/>
+      <path d="M340,53 L360,53 L360,70 Q350,80 340,70 Z" fill="#e59b74"/><path d="M360,53 L380,53 L380,70 Q370,80 360,70 Z" fill="#fbf1e2"/>
+      <rect x="16" y="49" width="368" height="5" rx="1.5" fill="#c9a27c"/>
+
+      <!-- 地面 -->
+      <rect x="0" y="214" width="400" height="46" fill="url(#ground)"/>
+      <rect x="0" y="212" width="400" height="3" fill="#d6be9a"/>
+      <g stroke="#d9c6a6" stroke-width="0.8" opacity="0.8"><line x1="0" y1="230" x2="400" y2="230"/><line x1="60" y1="214" x2="52" y2="230"/><line x1="180" y1="214" x2="176" y2="230"/><line x1="300" y1="214" x2="304" y2="230"/><line x1="120" y1="230" x2="112" y2="260"/><line x1="240" y1="230" x2="240" y2="260"/><line x1="360" y1="230" x2="368" y2="260"/></g>
+
+      <!-- 竹篮：五个苹果和一串香蕉 -->
+      <path d="M62,214 C62,160 170,160 170,214" stroke="#b88a54" stroke-width="3.6" fill="none" stroke-linecap="round"/>
+      <use href="#apple" transform="translate(86,196)"/>
+      <use href="#apple" transform="translate(108,194)"/>
+      <use href="#apple" transform="translate(130,197)"/>
+      <use href="#bunch" transform="translate(140,206) rotate(-28) scale(0.95)"/>
+      <use href="#apple" transform="translate(96,206)"/>
+      <use href="#apple" transform="translate(119,207)"/>
+      <path d="M52,212 L180,212 L170,250 L62,250 Z" fill="url(#wicker)"/>
+      <g stroke="#b58653" stroke-width="1" opacity="0.8" fill="none">
+        <path d="M54,221 L178,221"/><path d="M56.6,230 L175.6,230"/><path d="M59,240 L173,240"/>
+      </g>
+      <g stroke="#c99a64" stroke-width="1" opacity="0.8">
+        <line x1="66" y1="212" x2="72" y2="250"/><line x1="82" y1="212" x2="86" y2="250"/><line x1="98" y1="212" x2="100" y2="250"/><line x1="116" y1="212" x2="116" y2="250"/>
+        <line x1="134" y1="212" x2="132" y2="250"/><line x1="150" y1="212" x2="146" y2="250"/><line x1="166" y1="212" x2="160" y2="250"/>
+      </g>
+      <rect x="48" y="208" width="136" height="7" rx="3" fill="#d8ad74"/>
+      <path d="M52,211 L180,211" stroke="#ecc995" stroke-width="1.2"/>
+    </g>
+
+    <!-- 阴影 -->
+    <g filter="url(#soft2)" opacity="0.2" fill="#8a6a4a">
+      <ellipse cx="116" cy="252" rx="62" ry="3.6"/><ellipse cx="200" cy="216" rx="180" ry="2.4"/>
+    </g>
+    <!-- 纸纹 -->
+    <rect width="400" height="260" filter="url(#grain)"/>
+  </g>
+</svg>

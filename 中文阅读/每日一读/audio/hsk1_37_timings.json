@@ -1,0 +1,168 @@
+{
+ "file": "hsk1_37.mp3",
+ "duration": 22.589,
+ "tempo": 0.75,
+ "tempo_before": 0.75,
+ "sentence_pause": 1.0,
+ "title_read": "我喜欢冬天。",
+ "title_variant": 0,
+ "loudness": {
+  "integrated_lufs": -16.47,
+  "sentence_max_dev_lu": 0.26,
+  "short_term_std_lu": 0.69,
+  "short_term_std_full_lu": 0.7,
+  "peak_dbfs": -1.95,
+  "buzz_hz": 6598.4,
+  "buzz_db": 6.5,
+  "comb_db": 0.83
+ },
+ "voice_cfg": {
+  "label": "Qwen3-TTS 克隆 ref_zh.wav（中文女声），0.75 倍速",
+  "engine": "worker",
+  "python": "self",
+  "script": "qwen3tts.py",
+  "mode": "clone",
+  "model_dir": "西班牙语/models/qwen3-base",
+  "language": "chinese",
+  "seed": 1234,
+  "num_threads": 4,
+  "dtype": "float32",
+  "ref_audio": "教学视频/第一册第1课/build/ref_zh.wav",
+  "ref_text": "同学们好，欢迎来到西班牙语课堂。今天我们一起学习发音、语法和课文，请大家跟着我认真练习。",
+  "lead_in": 0.5,
+  "sentence_pause": 0.8,
+  "tail": 1.2,
+  "clause_pause": 0.35,
+  "lufs": -16.0,
+  "kbps": 128,
+  "debuzz": [],
+  "max_s_per_char": 0.4,
+  "tempo": 0.75,
+  "pitch_cents": 0
+ },
+ "sentences": [
+  {
+   "k": 1,
+   "para": 0,
+   "start": 0.5,
+   "end": 2.02,
+   "parts": [
+    [
+     0.5,
+     2.02
+    ]
+   ],
+   "segments": [
+    "我喜欢冬天。"
+   ],
+   "text": "我喜欢冬天。",
+   "read": "我喜欢冬天。",
+   "asr_final": "我喜欢冬天"
+  },
+  {
+   "k": 2,
+   "para": 1,
+   "start": 3.02,
+   "end": 6.53,
+   "parts": [
+    [
+     3.02,
+     4.51
+    ],
+    [
+     4.86,
+     6.53
+    ]
+   ],
+   "segments": [
+    "我喜欢冬天，",
+    "也喜欢夏天。"
+   ],
+   "text": "我喜欢冬天，也喜欢夏天。",
+   "read": "我喜欢冬天，也喜欢夏天。",
+   "asr_final": "我喜欢冬天也喜欢夏天"
+  },
+  {
+   "k": 3,
+   "para": 1,
+   "start": 7.53,
+   "end": 10.782,
+   "parts": [
+    [
+     7.53,
+     8.89
+    ],
+    [
+     9.24,
+     10.782
+    ]
+   ],
+   "segments": [
+    "冬天很冷，",
+    "我在家喝热水。"
+   ],
+   "text": "冬天很冷，我在家喝热水。",
+   "read": "冬天很冷，我在家喝热水。",
+   "asr_final": "冬天很冷我在家喝热水"
+  },
+  {
+   "k": 4,
+   "para": 1,
+   "start": 11.782,
+   "end": 14.992,
+   "parts": [
+    [
+     11.782,
+     13.122
+    ],
+    [
+     13.472,
+     14.992
+    ]
+   ],
+   "segments": [
+    "夏天很热，",
+    "我喜欢吃西瓜。"
+   ],
+   "text": "夏天很热，我喜欢吃西瓜。",
+   "read": "夏天很热，我喜欢吃西瓜。",
+   "asr_final": "夏天很热我喜欢吃西瓜"
+  },
+  {
+   "k": 5,
+   "para": 1,
+   "start": 15.992,
+   "end": 18.092,
+   "parts": [
+    [
+     15.992,
+     18.092
+    ]
+   ],
+   "segments": [
+    "春天和秋天也很好。"
+   ],
+   "text": "春天和秋天也很好。",
+   "read": "春天和秋天也很好。",
+   "asr_final": "春天和秋天也很好"
+  },
+  {
+   "k": 6,
+   "para": 1,
+   "start": 19.092,
+   "end": 21.389,
+   "parts": [
+    [
+     19.092,
+     21.389
+    ]
+   ],
+   "segments": [
+    "每个季节都有好天气。"
+   ],
+   "text": "每个季节都有好天气。",
+   "read": "每个季节都有好天气。",
+   "asr_final": "每个季节都有好天气"
+  }
+ ]
+}

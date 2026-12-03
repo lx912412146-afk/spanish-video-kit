@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 400 260" width="400" height="260">
+  <!-- 原创插图：下雨天坐车去学校（雨中的公交车坐满了人，停在学校门口；水彩风格，纯 SVG 手绘，无外部素材） -->
+  <defs>
+    <filter id="wc" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="7" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="3.2" xChannelSelector="R" yChannelSelector="G" result="d"/>
+      <feGaussianBlur in="d" stdDeviation="0.35"/>
+    </filter>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="5"/></filter>
+    <filter id="soft2" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="2"/></filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3" result="g"/>
+      <feColorMatrix in="g" type="matrix" values="0 0 0 0 0.45  0 0 0 0 0.38  0 0 0 0 0.3  0 0 0 0.09 0"/>
+    </filter>
+    <filter id="edge" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="5"/></filter>
+    <mask id="fade" maskUnits="userSpaceOnUse" x="0" y="0" width="400" height="260">
+      <rect x="7" y="7" width="386" height="246" rx="4" fill="#fff" filter="url(#edge)"/>
+    </mask>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e6eaeb"/><stop offset="0.6" stop-color="#e2e7e7"/><stop offset="1" stop-color="#e9e9e2"/>
+    </linearGradient>
+    <linearGradient id="road" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#cdd3d4"/><stop offset="1" stop-color="#bfc7c9"/>
+    </linearGradient>
+    <linearGradient id="walk" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#dcd6cb"/><stop offset="1" stop-color="#d1cabd"/>
+    </linearGradient>
+    <linearGradient id="busbody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9cc8b4"/><stop offset="1" stop-color="#83b29e"/>
+    </linearGradient>
+    <linearGradient id="busglass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f3e6cc"/><stop offset="1" stop-color="#e8d5b4"/>
+    </linearGradient>
+    <linearGradient id="glassov" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d9e6ea" stop-opacity="0.55"/><stop offset="0.5" stop-color="#e8f0ee" stop-opacity="0.15"/><stop offset="1" stop-color="#cbdde2" stop-opacity="0.5"/>
+    </linearGradient>
+    <linearGradient id="swall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#efe3d1"/><stop offset="1" stop-color="#e4d2b8"/>
+    </linearGradient>
+    <linearGradient id="roof" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d99d7e"/><stop offset="1" stop-color="#c7825f"/>
+    </linearGradient>
+    <linearGradient id="trunk" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#9a7a5c"/><stop offset="0.45" stop-color="#b39172"/><stop offset="1" stop-color="#8a6b50"/>
+    </linearGradient>
+    <radialGradient id="lamp" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#fff4cf"/><stop offset="1" stop-color="#fff4cf" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="wins"><rect x="44" y="124" width="204" height="36"/></clipPath>
+    <g id="pax"><path d="M-6,8 C-6,-1 -4.4,-5 0,-5.4 C4.4,-5 6,-1 6,8 Z"/><circle cy="-9.6" r="3.8" fill="#ead0b8"/><path d="M-3.8,-9.6 C-4,-14.4 4,-14.4 3.8,-9.6 C2.2,-11.8 -2.2,-11.8 -3.8,-9.6 Z" fill="#8a7666"/></g>
+    <g id="sw"><rect width="12" height="14" fill="#cdd9dc"/><rect x="5.3" width="1.4" height="14" fill="#ece2d4"/><rect x="-1" y="13.5" width="14" height="2" fill="#d6c3a8"/></g>
+  </defs>
+
+  <g mask="url(#fade)">
+    <!-- 阴天的天空 -->
+    <rect width="400" height="260" fill="url(#sky)"/>
+    <g filter="url(#soft)" fill="#d6dcdf" opacity="0.8">
+      <ellipse cx="300" cy="34" rx="70" ry="14"/><ellipse cx="370" cy="50" rx="50" ry="12"/>
+    </g>
+    <!-- 远处的楼，雨里有点模糊 -->
+    <g opacity="0.7" filter="url(#soft2)">
+      <rect x="10" y="96" width="40" height="80" fill="#dde1e1"/><rect x="56" y="110" width="34" height="66" fill="#e2e2dd"/><rect x="150" y="100" width="44" height="76" fill="#dcdfdf"/>
+    </g>
+
+    <g filter="url(#wc)">
+      <!-- 学校（右后方） -->
+      <rect x="276" y="92" width="130" height="80" fill="url(#swall)"/>
+      <rect x="272" y="87" width="134" height="6" rx="1" fill="#d9c2a3"/>
+      <rect x="310" y="74" width="40" height="98" fill="#ead9c0"/>
+      <path d="M304,76 L330,60 L356,76 Z" fill="url(#roof)"/>
+      <circle cx="330" cy="88" r="7" fill="#f6f2ea" stroke="#c9ab88" stroke-width="1.5"/>
+      <g fill="#cdb69a"><circle cx="330" cy="82.4" r="0.7"/><circle cx="335.6" cy="88" r="0.7"/><circle cx="330" cy="93.6" r="0.7"/><circle cx="324.4" cy="88" r="0.7"/></g>
+      <g stroke="#7d6c5e" stroke-linecap="round"><line x1="330" y1="88" x2="325.4" y2="85.3" stroke-width="0.9"/><line x1="330" y1="88" x2="327.6" y2="89.7" stroke-width="1.6"/></g>
+      <g><use href="#sw" x="284" y="100"/><use href="#sw" x="364" y="100"/><use href="#sw" x="382" y="100"/><use href="#sw" x="284" y="128"/><use href="#sw" x="364" y="128"/><use href="#sw" x="382" y="128"/></g>
+      <rect x="320" y="100" width="20" height="14" fill="#cdd9dc"/>
+      <!-- 雨天教室里亮着灯 -->
+      <g fill="#f6e3b8"><rect x="365" y="101" width="10" height="12"/><rect x="285" y="129" width="10" height="12"/></g>
+      <rect x="318" y="142" width="24" height="30" fill="#c3d2d6"/><rect x="329.3" y="142" width="1.4" height="30" fill="#e0d3c0"/>
+      <rect x="314" y="138" width="32" height="5" rx="1.2" fill="#c98a68"/>
+      <!-- 校门和围栏 -->
+      <g stroke="#b9aa98" stroke-width="1.2">
+        <line x1="296" y1="168" x2="404" y2="168"/>
+        <line x1="300" y1="162" x2="300" y2="176"/><line x1="308" y1="162" x2="308" y2="176"/><line x1="352" y1="162" x2="352" y2="176"/><line x1="360" y1="162" x2="360" y2="176"/><line x1="368" y1="162" x2="368" y2="176"/><line x1="376" y1="162" x2="376" y2="176"/><line x1="384" y1="162" x2="384" y2="176"/><line x1="392" y1="162" x2="392" y2="176"/><line x1="400" y1="162" x2="400" y2="176"/>
+      </g>
+      <rect x="310" y="156" width="7" height="21" fill="#d3bfa4"/><rect x="343" y="156" width="7" height="21" fill="#d3bfa4"/>
+      <!-- 湿湿的树 -->
+      <path d="M118,178 C121,160 119,146 121,128 L127,128 C127,146 126,160 130,178 Z" fill="url(#trunk)"/>
+      <g fill="#8fb37e"><circle cx="124" cy="110" r="24"/><circle cx="104" cy="124" r="15"/><circle cx="144" cy="124" r="16"/></g>
+      <g fill="#a2c290"><circle cx="118" cy="104" r="14"/><circle cx="138" cy="116" r="9"/></g>
+      <path d="M232,176 C234,162 233,150 234,136 L239,136 C239,150 238,162 241,176 Z" fill="url(#trunk)"/>
+      <g fill="#8fb37e"><circle cx="236" cy="120" r="19"/><circle cx="220" cy="130" r="12"/><circle cx="252" cy="130" r="12"/></g>
+      <g fill="#a2c290"><circle cx="231" cy="114" r="11"/></g>
+
+      <!-- 对面人行道 -->
+      <rect x="0" y="172" width="400" height="8" fill="#dcd5c9"/>
+      <rect x="0" y="179" width="400" height="2" fill="#c8bfb1"/>
+      <!-- 湿的马路 -->
+      <rect x="0" y="181" width="400" height="52" fill="url(#road)"/>
+      <g stroke="#e4e8e7" stroke-width="1.6" stroke-dasharray="12 10" opacity="0.8"><line x1="0" y1="221" x2="400" y2="221"/></g>
+      <!-- 车在水里的倒影 -->
+      <g opacity="0.28" filter="url(#soft2)">
+        <rect x="34" y="206" width="256" height="20" fill="#8fbca8"/>
+        <rect x="290" y="206" width="6" height="12" fill="#fff0c0"/>
+      </g>
+      <!-- 水洼 -->
+      <ellipse cx="330" cy="226" rx="40" ry="5" fill="#d6dfe2"/>
+      <g fill="none" stroke="#eef3f3" stroke-width="0.9" opacity="0.9">
+        <ellipse cx="318" cy="226" rx="7" ry="1.6"/><ellipse cx="342" cy="225" rx="5" ry="1.2"/><ellipse cx="330" cy="228" rx="10" ry="2"/>
+      </g>
+      <ellipse cx="90" cy="228" rx="30" ry="3.6" fill="#d6dfe2"/>
+      <ellipse cx="86" cy="228" rx="6" ry="1.3" fill="none" stroke="#eef3f3" stroke-width="0.9"/>
+
+      <!-- 公交车 -->
+      <path d="M40,110 L272,110 C284,110 292,118 294,130 L296,196 C296,202 292,204 288,204 L36,204 C32,204 30,201 30,197 L30,120 C30,114 34,110 40,110 Z" fill="url(#busbody)"/>
+      <path d="M40,110 L272,110 C282,110 288,114 291,120 L30,120 C30,114 34,110 40,110 Z" fill="#c4e0d2"/>
+      <rect x="30" y="160" width="266" height="9" fill="#f2ead9"/>
+      <rect x="30" y="190" width="266" height="5" fill="#73a08d" opacity="0.7"/>
+      <!-- 车窗：里面坐满了人 -->
+      <rect x="44" y="124" width="204" height="36" fill="url(#busglass)"/>
+      <g clip-path="url(#wins)">
+        <use href="#pax" fill="#9fb2c4" transform="translate(54,152)"/><use href="#pax" fill="#d6a58c" transform="translate(68,150)"/>
+        <use href="#pax" fill="#c9b6d8" transform="translate(92,152)"/><use href="#pax" fill="#e2c37f" transform="translate(106,151)"/>
+        <use href="#pax" fill="#a9bf9d" transform="translate(128,150)"/>
+        <use href="#pax" fill="#9fb2c4" transform="translate(150,152)"/><use href="#pax" fill="#e7a58a" transform="translate(164,150)"/>
+        <use href="#pax" fill="#d6a58c" transform="translate(190,151)"/><use href="#pax" fill="#a9bf9d" transform="translate(204,152)"/>
+        <use href="#pax" fill="#c9b6d8" transform="translate(228,150)"/><use href="#pax" fill="#9fb2c4" transform="translate(240,152)"/>
+        <g fill="#d9c4a2"><rect x="44" y="124" width="204" height="2.4"/></g>
+      </g>
+      <rect x="44" y="124" width="204" height="36" fill="url(#glassov)"/>
+      <g fill="#8dbba6"><rect x="80" y="122" width="4" height="40"/><rect x="118" y="122" width="4" height="40"/><rect x="156" y="122" width="4" height="40"/><rect x="194" y="122" width="4" height="40"/><rect x="232" y="122" width="4" height="40"/></g>
+      <g stroke="#fff" stroke-width="1.6" opacity="0.4"><path d="M50,156 L60,128"/><path d="M126,156 L136,128"/><path d="M200,156 L210,128"/></g>
+      <!-- 车门 -->
+      <rect x="252" y="122" width="24" height="78" rx="2" fill="#7aa895"/>
+      <rect x="254.5" y="125" width="9" height="72" rx="1" fill="#c9dbdc"/><rect x="265" y="125" width="9" height="72" rx="1" fill="#c9dbdc"/>
+      <path d="M256,190 L262,132 M267,190 L272,140" stroke="#fff" stroke-width="1.2" opacity="0.4"/>
+      <!-- 车头和前挡风玻璃 -->
+      <path d="M280,122 L284,122 C289,124 291,128 292,134 L293,162 L280,162 Z" fill="#c6d8db"/>
+      <rect x="252" y="113" width="34" height="6" rx="1.5" fill="#efc77e"/>
+      <circle cx="290" cy="183" r="3.6" fill="#fff3cc"/>
+      <circle cx="290" cy="183" r="12" fill="url(#lamp)" opacity="0.9"/>
+      <path d="M294,140 L300,138 L301,150 L296,151 Z" fill="#6e8f81"/>
+      <!-- 车轮 -->
+      <path d="M58,204 C58,188 102,188 102,204 Z" fill="#6f9a87"/><path d="M216,204 C216,188 260,188 260,204 Z" fill="#6f9a87"/>
+      <circle cx="80" cy="205" r="14" fill="#5e5852"/><circle cx="80" cy="205" r="6.5" fill="#b9b4ad"/><circle cx="80" cy="205" r="2.4" fill="#8f8a83"/>
+      <circle cx="238" cy="205" r="14" fill="#5e5852"/><circle cx="238" cy="205" r="6.5" fill="#b9b4ad"/><circle cx="238" cy="205" r="2.4" fill="#8f8a83"/>
+      <!-- 车轮溅起的水花 -->
+      <g fill="#e9f0f1" opacity="0.9"><circle cx="58" cy="214" r="1.6"/><circle cx="52" cy="210" r="1.2"/><circle cx="60" cy="208" r="1"/><circle cx="258" cy="214" r="1.6"/><circle cx="264" cy="210" r="1.2"/><circle cx="256" cy="208" r="1"/></g>
+
+      <!-- 近处的人行道 -->
+      <rect x="0" y="232" width="400" height="3" fill="#c8bfb1"/>
+      <rect x="0" y="235" width="400" height="25" fill="url(#walk)"/>
+      <g stroke="#c9c0b2" stroke-width="0.8" opacity="0.7"><line x1="0" y1="248" x2="400" y2="248"/><line x1="70" y1="235" x2="68" y2="248"/><line x1="190" y1="235" x2="188" y2="248"/><line x1="310" y1="235" x2="308" y2="248"/><line x1="130" y1="248" x2="128" y2="260"/><line x1="250" y1="248" x2="248" y2="260"/></g>
+      <g fill="none" stroke="#eef2f1" stroke-width="0.8" opacity="0.9"><ellipse cx="150" cy="242" rx="9" ry="1.6"/><ellipse cx="280" cy="252" rx="7" ry="1.4"/><ellipse cx="40" cy="250" rx="6" ry="1.2"/></g>
+    </g>
+
+    <!-- 地面阴影 -->
+    <g filter="url(#soft2)" opacity="0.2" fill="#5f6b70">
+      <ellipse cx="164" cy="206" rx="134" ry="4"/><ellipse cx="124" cy="179" rx="14" ry="2"/><ellipse cx="236" cy="177" rx="12" ry="2"/>
+    </g>
+    <!-- 雨 -->
+    <path d="M255,194 l-2.4,9.2 M386,194 l-2.5,9.7 M12,122 l-2.5,9.8 M266,236 l-1.7,6.5 M192,65 l-2.1,8.2 M235,3 l-1.8,6.9 M115,240 l-2.4,9.1 M65,209 l-1.7,6.6 M253,33 l-1.6,6.0 M357,55 l-1.8,6.9 M403,229 l-1.9,7.2 M394,141 l-2.3,8.7 M84,247 l-2.3,8.8 M396,234 l-1.9,7.2 M148,43 l-1.7,6.6 M27,79 l-2.2,8.4 M1,178 l-1.9,7.4 M127,214 l-2.1,7.9 M129,126 l-2.3,8.8 M23,255 l-1.6,6.1 M307,221 l-1.6,6.1 M323,96 l-2.2,8.3 M4,12 l-1.7,6.7 M392,51 l-2.3,9.0 M381,247 l-1.9,7.4 M145,137 l-2.4,9.1 M44,196 l-2.4,9.2 M352,10 l-2.5,9.8 M37,89 l-2.2,8.4 M376,89 l-2.5,9.7 M224,82 l-1.9,7.3 M73,20 l-1.7,6.6 M283,261 l-1.7,6.6 M20,259 l-2.1,8.1 M166,62 l-2.2,8.4 M339,119 l-2.0,7.7 M23,240 l-1.6,6.1 M202,220 l-1.7,6.5 M300,249 l-2.2,8.5 M323,28 l-2.0,7.7 M61,221 l-1.9,7.2 M186,262 l-2.4,9.4 M400,119 l-2.1,8.0 M299,126 l-1.9,7.2 M166,38 l-2.0,7.5 M405,251 l-2.2,8.5 M205,89 l-1.7,6.4 M112,205 l-2.5,9.5 M148,206 l-2.4,9.1 M285,174 l-2.4,9.0 M149,185 l-1.9,7.1 M199,202 l-2.3,8.8 M120,248 l-2.2,8.6 M238,3 l-2.1,8.2 M103,176 l-2.0,7.9 M335,170 l-2.4,9.2 M143,169 l-2.3,9.0 M340,92 l-2.4,9.4 M357,180 l-2.6,9.9 M392,136 l-2.1,8.1 M68,219 l-2.5,9.7 M196,181 l-2.3,8.9 M299,45 l-2.4,9.1 M238,174 l-2.0,7.7 M256,203 l-2.2,8.5 M295,7 l-1.7,6.6 M181,170 l-1.8,6.9 M281,165 l-1.6,6.2 M193,59 l-1.6,6.2 M55,83 l-1.7,6.7 M79,9 l-2.0,7.9 M156,160 l-2.2,8.4 M98,237 l-1.6,6.0 M166,73 l-2.0,7.6 M47,218 l-1.9,7.5 M15,161 l-1.7,6.4 M224,89 l-2.2,8.3 M393,214 l-2.0,7.7 M333,168 l-1.9,7.5 M58,156 l-2.1,8.3 M392,254 l-2.2,8.4 M144,234 l-1.6,6.0 M44,148 l-2.2,8.5 M58,165 l-2.5,9.6 M154,113 l-1.8,6.9 M120,255 l-2.0,7.5 M394,239 l-2.2,8.4 M107,257 l-2.1,8.0 M170,84 l-2.6,9.9 M202,75 l-2.1,7.9 M50,163 l-2.0,7.8 M120,205 l-2.4,9.3 M5,140 l-1.8,7.1 M383,205 l-1.8,7.0 M110,41 l-2.6,10.0 M120,159 l-2.1,7.9 M264,158 l-2.3,9.0 M48,199 l-1.9,7.2 M219,88 l-1.9,7.2 M217,122 l-1.9,7.4 M305,155 l-1.6,6.1 M103,119 l-2.5,9.7 M364,143 l-1.6,6.1 M319,112 l-2.2,8.3 M290,166 l-2.1,7.9 M374,101 l-2.0,7.6 M349,51 l-1.9,7.2 M340,17 l-2.4,9.3 M285,113 l-1.9,7.1 M320,239 l-1.7,6.6 M196,144 l-2.1,8.0 M136,40 l-2.2,8.3 M333,18 l-1.8,6.9 M336,207 l-2.3,8.7 M10,189 l-2.6,9.9 M409,184 l-1.6,6.2 M345,57 l-2.2,8.6 M390,187 l-1.7,6.5 M120,241 l-1.7,6.6 M250,108 l-1.7,6.6 M255,11 l-1.7,6.4 M155,19 l-1.6,6.2 M236,194 l-2.5,9.5 M55,113 l-1.9,7.3 M246,128 l-2.5,9.8 M153,15 l-2.3,8.8 M62,165 l-2.1,8.0 M373,145 l-2.2,8.5 M108,145 l-1.8,7.0 M308,135 l-1.7,6.5 M96,97 l-2.3,8.9 M74,187 l-2.2,8.6 M35,175 l-1.7,6.4 M51,156 l-1.8,7.0 M360,126 l-1.9,7.3 M327,8 l-2.3,8.9 M22,40 l-2.6,9.8 M279,58 l-1.7,6.5 M399,174 l-2.4,9.3 M57,164 l-1.9,7.4 M96,87 l-2.2,8.5 M143,101 l-1.7,6.5 M341,170 l-2.4,9.2 M178,223 l-2.1,8.1 M243,150 l-2.3,9.0 M162,25 l-1.6,6.1 M83,10 l-2.5,9.6 M197,199 l-1.6,6.0 M193,233 l-2.2,8.5 M176,122 l-1.7,6.4" stroke="#8fa6b3" stroke-width="0.9" stroke-linecap="round" opacity="0.45" fill="none"/>
+    <!-- 纸纹 -->
+    <rect width="400" height="260" filter="url(#grain)"/>
+  </g>
+</svg>

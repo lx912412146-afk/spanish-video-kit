@@ -1,0 +1,142 @@
+{
+ "id": "daily_a1_27",
+ "level": "A1",
+ "no": 27,
+ "title_es": "Mi guitarra",
+ "title_zh": "我的吉他",
+ "slogan": "每日一读 积少成多",
+ "voice": "qwen3_M1F5_25_slow",
+ "_说明": "西班牙语每日一读 A1 第 27 篇。原创短文。只用陈述式现在时，有 se llama、cuando + 现在时、me duelen、equivocarse。12 句，116 词。特别判断：房间角落、靠在椅子上的木吉他、空着的乐谱架、地上的吉他盒、窗户都和选题表画面对应；第 4 句 un atril vacío, porque toco de memoria 解释乐谱架为什么是空的，de memoria 译作“凭记忆”；apoyada en una silla 译作“靠在一把椅子上”；estuche 在这里是吉他盒，释义取“琴盒”，第 5 句写明是黑色的；abuelo 不分爷爷、外公，译作“爷爷”；tocar 在这里是弹奏乐器，释义取“弹”；me equivoco 按上下文译作“弹错”；第 12 句 la casa está llena de música 译作“家里充满了音乐”。第 7 句写 los dedos me duelen un poco，不让 dedos 落在句末；第 9 句把 Aprendo 放在句首，不写 Con él aprendo，免得 él 后面的第一人称动词被识别成第三人称；第 8 句写 cada sábado，不写 los jueves、los sábados，免得 -es、-os 词尾在句末被吞。第 2 句 habitación, cerca、第 3 句 toco,、第 4 句 vacío, porque、第 6 句 tarde, después、第 11 句 mucho, pero、第 12 句 guitarra, 照常停顿；全篇没有列举，no_pause_commas 为空。词汇：guitarra 在标题里，排在最前；tocar 原文是 toco，apoyado 原文是阴性 apoyada，dedo 原文是复数 dedos，practicar 原文是 practico，equivocarse 原文是 me equivoco。",
+ "no_pause_commas": {},
+ "vocab": [
+  [
+   "guitarra",
+   "吉他",
+   "guitarra"
+  ],
+  [
+   "regalo",
+   "礼物",
+   "regalo"
+  ],
+  [
+   "rincón",
+   "角落",
+   "rincón"
+  ],
+  [
+   "tocar",
+   "弹",
+   "toco"
+  ],
+  [
+   "apoyado",
+   "靠着的",
+   "apoyada"
+  ],
+  [
+   "silla",
+   "椅子",
+   "silla"
+  ],
+  [
+   "atril",
+   "乐谱架",
+   "atril"
+  ],
+  [
+   "vacío",
+   "空的",
+   "vacío"
+  ],
+  [
+   "de memoria",
+   "凭记忆",
+   "de memoria"
+  ],
+  [
+   "estuche",
+   "琴盒",
+   "estuche"
+  ],
+  [
+   "suelo",
+   "地上",
+   "suelo"
+  ],
+  [
+   "dedo",
+   "手指",
+   "dedos"
+  ],
+  [
+   "practicar",
+   "练习",
+   "practico"
+  ],
+  [
+   "equivocarse",
+   "弹错",
+   "me equivoco"
+  ],
+  [
+   "música",
+   "音乐",
+   "música"
+  ]
+ ],
+ "paras": [
+  [
+   {
+    "es": "Mi guitarra es de madera y es un regalo de mi abuelo.",
+    "zh": "我的吉他是木头的，是爷爷送给我的礼物。"
+   },
+   {
+    "es": "La tengo en un rincón de mi habitación, cerca de la ventana.",
+    "zh": "我把它放在房间的角落里，靠近窗户。"
+   },
+   {
+    "es": "Cuando no toco, la guitarra está apoyada en una silla.",
+    "zh": "我不弹的时候，吉他就靠在一把椅子上。"
+   },
+   {
+    "es": "Al lado hay un atril vacío, porque toco de memoria.",
+    "zh": "旁边有一个空着的乐谱架，因为我都是凭记忆弹的。"
+   },
+   {
+    "es": "El estuche negro de la guitarra está en el suelo.",
+    "zh": "黑色的吉他盒放在地上。"
+   }
+  ],
+  [
+   {
+    "es": "Toco cada tarde, después de estudiar.",
+    "zh": "我每天下午学完习以后弹吉他。"
+   },
+   {
+    "es": "A veces los dedos me duelen un poco.",
+    "zh": "有时候手指会有点疼。"
+   },
+   {
+    "es": "Mi profesor se llama Jorge y viene a casa cada sábado.",
+    "zh": "我的老师叫豪尔赫，每个星期六来我家。"
+   },
+   {
+    "es": "Aprendo con él una canción nueva cada semana.",
+    "zh": "我每个星期跟他学一首新歌。"
+   },
+   {
+    "es": "Ahora practico una canción para el cumpleaños de mi madre.",
+    "zh": "现在我在练一首歌，准备妈妈过生日时弹给她听。"
+   },
+   {
+    "es": "Todavía me equivoco mucho, pero mi familia siempre canta conmigo.",
+    "zh": "我还常常弹错，可是家里人总会跟着我一起唱。"
+   },
+   {
+    "es": "Con mi guitarra, la casa está llena de música.",
+    "zh": "有了我的吉他，家里充满了音乐。"
+   }
+  ]
+ ]
+}

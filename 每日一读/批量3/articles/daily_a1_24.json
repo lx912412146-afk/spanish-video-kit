@@ -1,0 +1,142 @@
+{
+ "id": "daily_a1_24",
+ "level": "A1",
+ "no": 24,
+ "title_es": "El salón de mi casa",
+ "title_zh": "我家的客厅",
+ "slogan": "每日一读 积少成多",
+ "voice": "qwen3_M1F5_25_slow",
+ "_说明": "西班牙语每日一读 A1 第 24 篇。原创短文。只用陈述式现在时，有 me gusta、hay、tener、jugar a las cartas、reírse。12 句，114 词。特别判断：沙发和靠垫、地毯、小茶几、落地灯、一盆绿植、书架都和选题表画面对应，位置写清楚：落地灯在沙发旁边，地毯和小茶几在沙发前面，绿植在角落里，书架在对面；颜色只写蓝色沙发、两个橙色靠垫；dos cojines de color naranja 用 de color 收尾，避开复数形容词落在句末；mesita baja 是矮的小桌，按画面译作“小茶几”；lámpara de pie 是落地灯；enfrente 译作“对面”；con la lámpara encendida 译作“开着落地灯”；jugamos a las cartas 译作“打牌”；sencillo 在这里说客厅简单、不讲究，译作“朴素”；los mejores momentos del día 译作“一天里最美好的时光”；第 12 句用 aquí（这里），和第 7 句 estamos todos aquí 一致，也和译文“在这里度过”对得上。第 10 句 alfombra, porque 和第 12 句 sencillo, pero 照常停顿；全篇没有列举，no_pause_commas 为空。词汇：salón 在标题里，排在最前；cojín 原文是复数 cojines，bajo 原文是阴性 baja，enfrente 原文是句首的 Enfrente，encendido 原文是阴性 encendida，jugar a las cartas 原文是 jugamos a las cartas，reírse 原文是 nos reímos。",
+ "no_pause_commas": {},
+ "vocab": [
+  [
+   "salón",
+   "客厅",
+   "salón"
+  ],
+  [
+   "sofá",
+   "沙发",
+   "sofá"
+  ],
+  [
+   "cojín",
+   "靠垫",
+   "cojines"
+  ],
+  [
+   "lámpara de pie",
+   "落地灯",
+   "lámpara de pie"
+  ],
+  [
+   "alfombra",
+   "地毯",
+   "alfombra"
+  ],
+  [
+   "mesita",
+   "小茶几",
+   "mesita"
+  ],
+  [
+   "bajo",
+   "矮的",
+   "baja"
+  ],
+  [
+   "planta",
+   "植物",
+   "planta"
+  ],
+  [
+   "enfrente",
+   "对面",
+   "Enfrente"
+  ],
+  [
+   "estantería",
+   "书架",
+   "estantería"
+  ],
+  [
+   "encendido",
+   "开着的",
+   "encendida"
+  ],
+  [
+   "jugar a las cartas",
+   "打牌",
+   "jugamos a las cartas"
+  ],
+  [
+   "suave",
+   "柔软的",
+   "suave"
+  ],
+  [
+   "reírse",
+   "笑",
+   "nos reímos"
+  ],
+  [
+   "sencillo",
+   "朴素的",
+   "sencillo"
+  ]
+ ],
+ "paras": [
+  [
+   {
+    "es": "Me gusta mucho el salón de mi casa.",
+    "zh": "我很喜欢我家的客厅。"
+   },
+   {
+    "es": "Tiene un sofá azul con dos cojines de color naranja.",
+    "zh": "客厅里有一张蓝色的沙发，上面放着两个橙色的靠垫。"
+   },
+   {
+    "es": "Al lado del sofá hay una lámpara de pie.",
+    "zh": "沙发旁边有一盏落地灯。"
+   },
+   {
+    "es": "Delante del sofá hay una alfombra y una mesita baja.",
+    "zh": "沙发前面铺着一块地毯，还放着一张矮矮的小茶几。"
+   },
+   {
+    "es": "En un rincón hay una planta grande en una maceta.",
+    "zh": "角落里有一大盆绿植。"
+   },
+   {
+    "es": "Enfrente hay una estantería con los libros de mi padre.",
+    "zh": "对面是一个书架，上面放着爸爸的书。"
+   }
+  ],
+  [
+   {
+    "es": "Por la noche estamos todos aquí.",
+    "zh": "晚上，我们全家都待在这里。"
+   },
+   {
+    "es": "Mi padre lee en el sofá con la lámpara encendida.",
+    "zh": "爸爸开着落地灯，坐在沙发上看书。"
+   },
+   {
+    "es": "Mi madre y yo jugamos a las cartas en la mesita.",
+    "zh": "妈妈和我在小茶几上打牌。"
+   },
+   {
+    "es": "Yo me siento en la alfombra, porque es muy suave.",
+    "zh": "我坐在地毯上，因为地毯很软。"
+   },
+   {
+    "es": "Hablamos de nuestro día y nos reímos mucho.",
+    "zh": "我们聊聊这一天的事，常常笑个不停。"
+   },
+   {
+    "es": "Es un salón sencillo, pero aquí pasamos los mejores momentos del día.",
+    "zh": "这个客厅很朴素，可我们一天里最美好的时光都在这里度过。"
+   }
+  ]
+ ]
+}

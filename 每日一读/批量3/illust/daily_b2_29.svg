@@ -1,0 +1,288 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 400 260" width="400" height="260">
+  <!-- 原创插图：村子边上的木房子——屋顶一半是太阳能板、一半长满绿植，阳台摆满花盆，四周的树都留着（水彩风格，纯 SVG 手绘，无外部素材） -->
+  <defs>
+    <filter id="wc" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="7" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="3.2" xChannelSelector="R" yChannelSelector="G" result="d"/>
+      <feGaussianBlur in="d" stdDeviation="0.35"/>
+    </filter>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="5"/></filter>
+    <filter id="soft2" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="2"/></filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3" result="g"/>
+      <feColorMatrix in="g" type="matrix" values="0 0 0 0 0.45  0 0 0 0 0.38  0 0 0 0 0.3  0 0 0 0.09 0"/>
+    </filter>
+    <filter id="edge" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="5"/></filter>
+    <mask id="fade" maskUnits="userSpaceOnUse" x="0" y="0" width="400" height="260">
+      <rect x="7" y="7" width="386" height="246" rx="4" fill="#fff" filter="url(#edge)"/>
+    </mask>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d8e8ef"/><stop offset="0.6" stop-color="#e9f0ec"/><stop offset="1" stop-color="#f5efe0"/>
+    </linearGradient>
+    <linearGradient id="meadow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#cfdcae"/><stop offset="1" stop-color="#bccf98"/>
+    </linearGradient>
+    <linearGradient id="woodF" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e2bd8c"/><stop offset="1" stop-color="#d4aa76"/>
+    </linearGradient>
+    <linearGradient id="woodS" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c99e6c"/><stop offset="1" stop-color="#b98d5e"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e3eef0"/><stop offset="1" stop-color="#bcd1d6"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a7bccd"/><stop offset="1" stop-color="#8aa3b8"/>
+    </linearGradient>
+    <linearGradient id="green" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a9cb88"/><stop offset="1" stop-color="#95bb76"/>
+    </linearGradient>
+    <radialGradient id="crown" cx="0.4" cy="0.35" r="0.7">
+      <stop offset="0" stop-color="#b3d293"/><stop offset="0.6" stop-color="#93bb76"/><stop offset="1" stop-color="#7ea866"/>
+    </radialGradient>
+    <radialGradient id="crown2" cx="0.4" cy="0.35" r="0.7">
+      <stop offset="0" stop-color="#a9c98a"/><stop offset="1" stop-color="#7a9f63"/>
+    </radialGradient>
+    <linearGradient id="bark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a98a6c"/><stop offset="0.5" stop-color="#b99a7a"/><stop offset="1" stop-color="#957659"/>
+    </linearGradient>
+  </defs>
+
+  <g mask="url(#fade)">
+    <rect width="400" height="260" fill="url(#sky)"/>
+    <g filter="url(#soft2)" fill="#ffffff" opacity="0.85">
+      <ellipse cx="250" cy="30" rx="24" ry="6"/><ellipse cx="266" cy="26" rx="13" ry="5.5"/><ellipse cx="350" cy="50" rx="18" ry="4.5"/>
+    </g>
+    <g filter="url(#wc)">
+      <!-- 远处的小山和村子 -->
+      <path d="M0,150 C40,140 80,138 120,142 C170,146 220,140 280,138 C330,136 370,140 400,138 L400,200 L0,200 Z" fill="#d6e0bf"/>
+      <g>
+        <rect x="18" y="138" width="16" height="11" fill="#f5efe4"/><path d="M16,139 L26,131 L36,139 Z" fill="#d99a7a"/><rect x="24" y="142" width="3" height="4" fill="#c9cfcf"/>
+        <rect x="36" y="141" width="20" height="10" fill="#f2eadc"/><path d="M34,142 L46,134 L58,142 Z" fill="#cf8f70"/><rect x="42" y="144" width="3" height="4" fill="#c9cfcf"/><rect x="49" y="144" width="3" height="4" fill="#c9cfcf"/>
+        <rect x="58" y="136" width="14" height="14" fill="#f6f0e6"/><path d="M56,137 L65,129 L74,137 Z" fill="#dca184"/><rect x="63" y="140" width="3" height="4" fill="#c9cfcf"/>
+        <rect x="74" y="142" width="18" height="9" fill="#f2eadc"/><path d="M72,143 L83,136 L94,143 Z" fill="#d99a7a"/>
+        <rect x="6" y="143" width="12" height="8" fill="#efe6d6"/><path d="M4,144 L12,138 L20,144 Z" fill="#cf8f70"/>
+        <g fill="#a9c28e"><ellipse cx="98" cy="146" rx="7" ry="5"/><ellipse cx="14" cy="136" rx="5" ry="4"/></g>
+      </g>
+      <!-- 草地 -->
+      <path d="M0,176 C80,170 160,174 240,170 C310,168 360,172 400,170 L400,260 L0,260 Z" fill="url(#meadow)"/>
+
+      <!-- 房子后面的树（没有砍） -->
+      <path d="M287,120 L291,74 L297,74 L301,120 Z" fill="url(#bark)"/>
+      <ellipse cx="294" cy="62" rx="30" ry="24" fill="url(#crown2)"/><ellipse cx="276" cy="72" rx="16" ry="12" fill="#8db471"/><ellipse cx="290" cy="50" rx="14" ry="8" fill="#b6d398" opacity="0.8"/>
+
+      <!-- 木房子：山墙一侧 -->
+      <polygon points="300,126 340,106 340,192 300,212" fill="url(#woodS)"/>
+      <polygon points="300,126 340,106 320,76" fill="#c4976a"/>
+      <g stroke="#a9805a" stroke-width="0.7" opacity="0.7">
+        <line x1="308" y1="108" x2="308" y2="208"/>
+        <line x1="316" y1="88" x2="316" y2="204"/>
+        <line x1="324" y1="84" x2="324" y2="200"/>
+        <line x1="332" y1="96" x2="332" y2="196"/>
+      </g>
+      <polygon points="312,144 328,136 328,160 312,168" fill="url(#glass)" stroke="#f1e2c8" stroke-width="1.4"/>
+      <!-- 正面墙：木板 -->
+      <rect x="156" y="126" width="144" height="86" fill="url(#woodF)"/>
+      <g stroke="#bf9465" stroke-width="0.7" opacity="0.6">
+        <line x1="165" y1="126" x2="165" y2="212"/>
+        <line x1="174" y1="126" x2="174" y2="212"/>
+        <line x1="183" y1="126" x2="183" y2="212"/>
+        <line x1="192" y1="126" x2="192" y2="212"/>
+        <line x1="201" y1="126" x2="201" y2="212"/>
+        <line x1="210" y1="126" x2="210" y2="212"/>
+        <line x1="219" y1="126" x2="219" y2="212"/>
+        <line x1="228" y1="126" x2="228" y2="212"/>
+        <line x1="237" y1="126" x2="237" y2="212"/>
+        <line x1="246" y1="126" x2="246" y2="212"/>
+        <line x1="255" y1="126" x2="255" y2="212"/>
+        <line x1="264" y1="126" x2="264" y2="212"/>
+        <line x1="273" y1="126" x2="273" y2="212"/>
+        <line x1="282" y1="126" x2="282" y2="212"/>
+        <line x1="291" y1="126" x2="291" y2="212"/>
+      </g>
+      <rect x="154" y="207" width="146" height="7" fill="#d9d0c2"/>
+      <polygon points="300,207 340,187 340,194 300,214" fill="#c9bfb0"/>
+      <g fill="url(#glass)" stroke="#f3e5cc" stroke-width="1.6">
+        <rect x="168" y="134" width="30" height="28"/><rect x="214" y="132" width="28" height="34"/><rect x="258" y="134" width="30" height="28"/>
+        <rect x="166" y="178" width="34" height="24"/><rect x="256" y="178" width="34" height="24"/>
+      </g>
+      <g stroke="#f3e5cc" stroke-width="1.2"><line x1="183" y1="134" x2="183" y2="162"/><line x1="228" y1="132" x2="228" y2="166"/><line x1="273" y1="134" x2="273" y2="162"/><line x1="183" y1="178" x2="183" y2="202"/><line x1="273" y1="178" x2="273" y2="202"/></g>
+      <path d="M171,158 L180,138 L184,138 L175,158 Z M261,158 L270,138 L274,138 L265,158 Z M169,199 L178,181 L182,181 L173,199 Z" fill="#fff" opacity="0.45"/>
+      <rect x="216" y="176" width="24" height="36" rx="1.5" fill="#b4875b"/><rect x="219" y="180" width="18" height="12" fill="url(#glass)"/><circle cx="235" cy="196" r="1.3" fill="#8a6644"/>
+      <!-- 屋顶：一半太阳能板，一半绿植 -->
+      <polygon points="148,129 306,129 324,76 170,76" fill="#c8a477"/>
+      <g>
+        <polygon points="159.9,121.6 181.6,121.6 189.1,103 167.5,103" fill="url(#panel)"/>
+        <line x1="167.1" y1="121.6" x2="174.7" y2="103" stroke="#c9d7e2" stroke-width="0.5"/>
+        <line x1="174.4" y1="121.6" x2="181.9" y2="103" stroke="#c9d7e2" stroke-width="0.5"/>
+        <line x1="163.7" y1="112.3" x2="185.3" y2="112.3" stroke="#c9d7e2" stroke-width="0.5"/>
+        <polygon points="167.1,104.1 176.8,104.1 167.7,113.2 163.3,113.2" fill="#ffffff" opacity="0.14"/>
+        <polygon points="168.4,100.9 189.9,100.9 197.3,82.4 176,82.4" fill="url(#panel)"/>
+        <line x1="175.6" y1="100.9" x2="183.1" y2="82.4" stroke="#c9d7e2" stroke-width="0.5"/>
+        <line x1="182.7" y1="100.9" x2="190.2" y2="82.4" stroke="#c9d7e2" stroke-width="0.5"/>
+        <line x1="172.2" y1="91.6" x2="193.6" y2="91.6" stroke="#c9d7e2" stroke-width="0.5"/>
+        <polygon points="175.6,83.4 185.2,83.4 176.1,92.6 171.8,92.6" fill="#ffffff" opacity="0.14"/>
+        <polygon points="183.5,121.6 205.2,121.6 212.5,103 190.9,103" fill="url(#panel)"/>
+        <line x1="190.8" y1="121.6" x2="198.1" y2="103" stroke="#c9d7e2" stroke-width="0.5"/>
+        <line x1="198" y1="121.6" x2="205.3" y2="103" stroke="#c9d7e2" stroke-width="0.5"/>
+        <line x1="187.2" y1="112.3" x2="208.8" y2="112.3" stroke="#c9d7e2" stroke-width="0.5"/>
+        <polygon points="190.5,104.1 200.2,104.1 191.2,113.2 186.8,113.2" fill="#ffffff" opacity="0.14"/>
+        <polygon points="191.8,100.9 213.3,100.9 220.5,82.4 199.2,82.4" fill="url(#panel)"/>
+        <line x1="198.9" y1="100.9" x2="206.3" y2="82.4" stroke="#c9d7e2" stroke-width="0.5"/>
+        <line x1="206.1" y1="100.9" x2="213.4" y2="82.4" stroke="#c9d7e2" stroke-width="0.5"/>
+        <line x1="195.5" y1="91.6" x2="216.9" y2="91.6" stroke="#c9d7e2" stroke-width="0.5"/>
+        <polygon points="198.8,83.4 208.4,83.4 199.4,92.6 195.1,92.6" fill="#ffffff" opacity="0.14"/>
+        <polygon points="207.1,121.6 228.9,121.6 235.9,103 214.3,103" fill="url(#panel)"/>
+        <line x1="214.4" y1="121.6" x2="221.5" y2="103" stroke="#c9d7e2" stroke-width="0.5"/>
+        <line x1="221.6" y1="121.6" x2="228.7" y2="103" stroke="#c9d7e2" stroke-width="0.5"/>
+        <line x1="210.7" y1="112.3" x2="232.4" y2="112.3" stroke="#c9d7e2" stroke-width="0.5"/>
+        <polygon points="213.9,104.1 223.6,104.1 214.7,113.2 210.4,113.2" fill="#ffffff" opacity="0.14"/>
+        <polygon points="215.2,100.9 236.7,100.9 243.7,82.4 222.4,82.4" fill="url(#panel)"/>
+        <line x1="222.3" y1="100.9" x2="229.5" y2="82.4" stroke="#c9d7e2" stroke-width="0.5"/>
+        <line x1="229.5" y1="100.9" x2="236.6" y2="82.4" stroke="#c9d7e2" stroke-width="0.5"/>
+        <line x1="218.8" y1="91.6" x2="240.2" y2="91.6" stroke="#c9d7e2" stroke-width="0.5"/>
+        <polygon points="221.9,83.4 231.5,83.4 222.7,92.6 218.4,92.6" fill="#ffffff" opacity="0.14"/>
+      </g>
+      <polygon points="231.7,129 306,129 323.3,78.1 324.2,75.5 317.3,77.9 310.7,79.6 305.6,76.7 300,75.8 292.8,78.9 286.7,79.1 281.8,75.9 275.5,76.5 268.4,79.6 262.9,78.1 257.8,75.5 251,77.6" fill="url(#green)"/>
+      <g>
+        <ellipse cx="274.5" cy="108.5" rx="2.9" ry="2.3" fill="#86b468"/>
+        <ellipse cx="267.8" cy="104.6" rx="2.7" ry="2.2" fill="#9ec67e"/>
+        <ellipse cx="279.5" cy="123" rx="2.9" ry="2.5" fill="#b8d698"/>
+        <ellipse cx="307.4" cy="106.4" rx="3" ry="1.7" fill="#86b468"/>
+        <ellipse cx="285.9" cy="84.6" rx="2.7" ry="2.3" fill="#9ec67e"/>
+        <ellipse cx="303.8" cy="86.2" rx="3" ry="1.8" fill="#b8d698"/>
+        <ellipse cx="304" cy="86.1" rx="4.2" ry="2" fill="#b8d698"/>
+        <ellipse cx="261.4" cy="122.9" rx="4.2" ry="2.5" fill="#9ec67e"/>
+        <ellipse cx="247.8" cy="108.3" rx="2.9" ry="1.8" fill="#b8d698"/>
+        <ellipse cx="299.7" cy="87.8" rx="2.6" ry="2.4" fill="#9ec67e"/>
+        <ellipse cx="264.7" cy="87.7" rx="2.6" ry="1.7" fill="#b8d698"/>
+        <ellipse cx="274.1" cy="124" rx="3.6" ry="2.1" fill="#86b468"/>
+        <ellipse cx="252.3" cy="121.8" rx="3.7" ry="1.7" fill="#86b468"/>
+        <ellipse cx="279.1" cy="117.3" rx="3.9" ry="1.6" fill="#9ec67e"/>
+        <ellipse cx="266.8" cy="95.1" rx="3.9" ry="2.3" fill="#86b468"/>
+        <ellipse cx="276.7" cy="123.3" rx="3.3" ry="2.5" fill="#9ec67e"/>
+        <ellipse cx="256.8" cy="102.8" rx="3.3" ry="2.3" fill="#9ec67e"/>
+        <ellipse cx="289.1" cy="91.1" rx="4.2" ry="1.7" fill="#86b468"/>
+        <ellipse cx="301.9" cy="108.9" rx="3.3" ry="2.6" fill="#86b468"/>
+        <ellipse cx="276.4" cy="124" rx="3.2" ry="2" fill="#9ec67e"/>
+        <ellipse cx="259.3" cy="105.5" rx="4.1" ry="1.9" fill="#b8d698"/>
+        <ellipse cx="265.1" cy="102.3" rx="2.6" ry="2.4" fill="#86b468"/>
+        <ellipse cx="299" cy="103.1" rx="4" ry="2.2" fill="#9ec67e"/>
+        <ellipse cx="252.9" cy="96.6" rx="4.3" ry="2" fill="#86b468"/>
+        <ellipse cx="276.3" cy="87.4" rx="2.9" ry="1.9" fill="#b8d698"/>
+        <ellipse cx="297.3" cy="86.7" rx="2.7" ry="2.6" fill="#86b468"/>
+        <circle cx="264.7" cy="86.1" r="0.9" fill="#f2cd66"/>
+        <circle cx="278.4" cy="123.2" r="0.9" fill="#f2cd66"/>
+        <circle cx="279.6" cy="92.4" r="0.9" fill="#f3f0e6"/>
+        <circle cx="292.2" cy="85.3" r="0.9" fill="#f3f0e6"/>
+        <circle cx="264.9" cy="104.6" r="0.9" fill="#f3f0e6"/>
+        <circle cx="250" cy="120.3" r="0.9" fill="#ef9fa6"/>
+        <circle cx="260.4" cy="119" r="0.9" fill="#f3f0e6"/>
+        <circle cx="278.5" cy="95.7" r="0.9" fill="#f3f0e6"/>
+        <circle cx="288.4" cy="91.8" r="0.9" fill="#ef9fa6"/>
+        <circle cx="295.9" cy="93" r="0.9" fill="#ef9fa6"/>
+        <circle cx="272.6" cy="119.8" r="0.9" fill="#f2cd66"/>
+        <circle cx="259.3" cy="118.6" r="0.9" fill="#ef9fa6"/>
+      </g>
+      <polyline points="148,129 306,129" stroke="#b78b5f" stroke-width="2.4" fill="none"/>
+      <polyline points="170,76 324,76" stroke="#b78b5f" stroke-width="2" fill="none"/>
+      <polyline points="306,129 324,76 346,109" stroke="#b78b5f" stroke-width="2.6" fill="none" stroke-linejoin="round"/>
+      <polyline points="148,129 170,76" stroke="#b78b5f" stroke-width="2.4" fill="none"/>
+      <!-- 二楼阳台和满满的花盆 -->
+      <polygon points="150,168 306,168 312,165 156,165" fill="#d6b48a"/>
+      <rect x="150" y="168" width="156" height="4.5" fill="#b98d5e"/>
+      <path d="M153.5,159.1 L162.5,159.1 L161.4,168 L154.6,168 Z" fill="#d98b62"/>
+      <rect x="152.9" y="157.5" width="10.3" height="2.2" rx="0.8" fill="#e29a70"/>
+      <ellipse cx="155.4" cy="156.1" rx="3.6" ry="2.8" fill="#86b76a"/><ellipse cx="160.8" cy="155.5" rx="3.4" ry="3" fill="#7aae60"/><ellipse cx="158" cy="153.2" rx="3" ry="2.6" fill="#94c276"/>
+      <circle cx="155.6" cy="151.8" r="1.5" fill="#e6806c"/>
+      <circle cx="159.8" cy="150.6" r="1.5" fill="#e6806c"/>
+      <circle cx="161.4" cy="154" r="1.5" fill="#e6806c"/>
+      <path d="M171.7,159 L180.9,159 L179.7,168 L172.9,168 Z" fill="#d98b62"/>
+      <rect x="171.1" y="157.4" width="10.4" height="2.2" rx="0.8" fill="#e29a70"/>
+      <ellipse cx="173.7" cy="156" rx="3.6" ry="2.8" fill="#86b76a"/><ellipse cx="179.1" cy="155.4" rx="3.4" ry="3" fill="#7aae60"/><ellipse cx="176.3" cy="153" rx="3" ry="2.6" fill="#94c276"/>
+      <circle cx="173.9" cy="151.6" r="1.5" fill="#ef9fa6"/>
+      <circle cx="178.1" cy="150.4" r="1.5" fill="#ef9fa6"/>
+      <circle cx="179.7" cy="153.8" r="1.5" fill="#ef9fa6"/>
+      <path d="M187.7,159.8 L196.1,159.8 L195,168 L188.8,168 Z" fill="#d98b62"/>
+      <rect x="187.2" y="158.2" width="9.5" height="2.2" rx="0.8" fill="#e29a70"/>
+      <ellipse cx="189.5" cy="156.8" rx="3.3" ry="2.6" fill="#86b76a"/><ellipse cx="194.5" cy="156.2" rx="3.1" ry="2.7" fill="#7aae60"/><ellipse cx="191.9" cy="154.1" rx="2.7" ry="2.4" fill="#94c276"/>
+      <path d="M189.2,155.8 C186.4,161.8 186.4,165.8 187.4,168.8" stroke="#7aae60" stroke-width="1.4" fill="none"/>
+      <path d="M206.1,160.2 L214.1,160.2 L213,168 L207.1,168 Z" fill="#d98b62"/>
+      <rect x="205.6" y="158.6" width="9" height="2.2" rx="0.8" fill="#e29a70"/>
+      <ellipse cx="207.8" cy="157.2" rx="3.1" ry="2.4" fill="#86b76a"/><ellipse cx="212.5" cy="156.6" rx="2.9" ry="2.6" fill="#7aae60"/><ellipse cx="210.1" cy="154.7" rx="2.6" ry="2.3" fill="#94c276"/>
+      <circle cx="208" cy="153.5" r="1.3" fill="#f3f0e6"/>
+      <circle cx="211.6" cy="152.5" r="1.3" fill="#f3f0e6"/>
+      <circle cx="213" cy="155.4" r="1.3" fill="#f3f0e6"/>
+      <path d="M223.9,158.9 L233.2,158.9 L232,168 L225.1,168 Z" fill="#d98b62"/>
+      <rect x="223.3" y="157.3" width="10.5" height="2.2" rx="0.8" fill="#e29a70"/>
+      <ellipse cx="225.9" cy="155.9" rx="3.6" ry="2.8" fill="#86b76a"/><ellipse cx="231.4" cy="155.3" rx="3.4" ry="3" fill="#7aae60"/><ellipse cx="228.5" cy="152.8" rx="3" ry="2.6" fill="#94c276"/>
+      <circle cx="226.1" cy="151.4" r="1.5" fill="#d98bb0"/>
+      <circle cx="230.3" cy="150.2" r="1.5" fill="#d98bb0"/>
+      <circle cx="232" cy="153.6" r="1.5" fill="#d98bb0"/>
+      <path d="M239.8,159 L248.9,159 L247.7,168 L241,168 Z" fill="#d98b62"/>
+      <rect x="239.2" y="157.4" width="10.4" height="2.2" rx="0.8" fill="#e29a70"/>
+      <ellipse cx="241.7" cy="156" rx="3.6" ry="2.8" fill="#86b76a"/><ellipse cx="247.1" cy="155.4" rx="3.4" ry="3" fill="#7aae60"/><ellipse cx="244.3" cy="153.1" rx="3" ry="2.6" fill="#94c276"/>
+      <path d="M241.4,155 C238.4,161 238.4,165 239.4,168" stroke="#7aae60" stroke-width="1.4" fill="none"/>
+      <path d="M256.6,159 L265.8,159 L264.6,168 L257.8,168 Z" fill="#d98b62"/>
+      <rect x="256.1" y="157.4" width="10.4" height="2.2" rx="0.8" fill="#e29a70"/>
+      <ellipse cx="258.6" cy="156" rx="3.6" ry="2.8" fill="#86b76a"/><ellipse cx="264" cy="155.4" rx="3.4" ry="3" fill="#7aae60"/><ellipse cx="261.2" cy="153" rx="3" ry="2.6" fill="#94c276"/>
+      <circle cx="258.8" cy="151.7" r="1.5" fill="#e6806c"/>
+      <circle cx="263" cy="150.5" r="1.5" fill="#e6806c"/>
+      <circle cx="264.6" cy="153.8" r="1.5" fill="#e6806c"/>
+      <path d="M274.2,159.4 L283,159.4 L281.9,168 L275.3,168 Z" fill="#d98b62"/>
+      <rect x="273.6" y="157.8" width="10" height="2.2" rx="0.8" fill="#e29a70"/>
+      <ellipse cx="276.1" cy="156.4" rx="3.5" ry="2.7" fill="#86b76a"/><ellipse cx="281.3" cy="155.8" rx="3.3" ry="2.9" fill="#7aae60"/><ellipse cx="278.6" cy="153.5" rx="2.9" ry="2.5" fill="#94c276"/>
+      <circle cx="276.3" cy="152.2" r="1.4" fill="#ef9fa6"/>
+      <circle cx="280.3" cy="151" r="1.4" fill="#ef9fa6"/>
+      <circle cx="281.9" cy="154.3" r="1.4" fill="#ef9fa6"/>
+      <path d="M291.5,159.7 L300,159.7 L298.9,168 L292.6,168 Z" fill="#d98b62"/>
+      <rect x="291" y="158.1" width="9.6" height="2.2" rx="0.8" fill="#e29a70"/>
+      <ellipse cx="293.4" cy="156.7" rx="3.3" ry="2.6" fill="#86b76a"/><ellipse cx="298.4" cy="156.1" rx="3.2" ry="2.8" fill="#7aae60"/><ellipse cx="295.8" cy="153.9" rx="2.8" ry="2.4" fill="#94c276"/>
+      <path d="M293,155.7 C290.2,161.7 290.2,165.7 291.1,168.7" stroke="#7aae60" stroke-width="1.4" fill="none"/>
+      <g stroke="#a97f55" stroke-linecap="round">
+        <line x1="150" y1="154" x2="306" y2="154" stroke-width="2"/>
+        <line x1="150" y1="154" x2="150" y2="168" stroke-width="1.1"/>
+        <line x1="162" y1="154" x2="162" y2="168" stroke-width="1.1"/>
+        <line x1="174" y1="154" x2="174" y2="168" stroke-width="1.1"/>
+        <line x1="186" y1="154" x2="186" y2="168" stroke-width="1.1"/>
+        <line x1="198" y1="154" x2="198" y2="168" stroke-width="1.1"/>
+        <line x1="210" y1="154" x2="210" y2="168" stroke-width="1.1"/>
+        <line x1="222" y1="154" x2="222" y2="168" stroke-width="1.1"/>
+        <line x1="234" y1="154" x2="234" y2="168" stroke-width="1.1"/>
+        <line x1="246" y1="154" x2="246" y2="168" stroke-width="1.1"/>
+        <line x1="258" y1="154" x2="258" y2="168" stroke-width="1.1"/>
+        <line x1="270" y1="154" x2="270" y2="168" stroke-width="1.1"/>
+        <line x1="282" y1="154" x2="282" y2="168" stroke-width="1.1"/>
+        <line x1="294" y1="154" x2="294" y2="168" stroke-width="1.1"/>
+        <line x1="306" y1="154" x2="306" y2="168" stroke-width="1.1"/>
+      </g>
+      <path d="M154,172.5 L158,180 M302,172.5 L298,180" stroke="#a97f55" stroke-width="2"/>
+      <path d="M218,212 L238,212 C246,228 262,244 280,260 L196,260 C206,244 214,228 218,212 Z" fill="#ece2cc"/>
+      <g fill="#dcceb2"><ellipse cx="222" cy="226" rx="4" ry="1.6"/><ellipse cx="236" cy="238" rx="5" ry="1.8"/><ellipse cx="218" cy="248" rx="5" ry="1.8"/><ellipse cx="246" cy="252" rx="5" ry="1.8"/></g>
+
+      <!-- 左边的大树 -->
+      <path d="M100,226 C103,200 102,170 100,136 L114,136 C112,170 112,200 118,226 Z" fill="url(#bark)"/>
+      <path d="M104,154 C94,140 86,132 78,128 M110,146 C118,134 126,128 134,124" stroke="#a5866a" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+      <ellipse cx="106" cy="104" rx="44" ry="36" fill="url(#crown)"/>
+      <ellipse cx="76" cy="118" rx="26" ry="20" fill="#8db471"/><ellipse cx="138" cy="116" rx="24" ry="20" fill="#86ad6b"/>
+      <ellipse cx="100" cy="80" rx="26" ry="16" fill="#a2c785"/><ellipse cx="108" cy="130" rx="34" ry="12" fill="#7fa866" opacity="0.8"/>
+      <g fill="#c2dca5" opacity="0.75"><ellipse cx="94" cy="76" rx="13" ry="6"/><ellipse cx="72" cy="106" rx="9" ry="5"/><ellipse cx="128" cy="100" rx="10" ry="5"/></g>
+      <!-- 右边的大树 -->
+      <path d="M362,230 C364,204 363,176 361,148 L374,148 C372,176 372,204 378,230 Z" fill="url(#bark)"/>
+      <ellipse cx="368" cy="116" rx="38" ry="38" fill="url(#crown2)"/>
+      <ellipse cx="344" cy="134" rx="22" ry="16" fill="#86ad6b"/><ellipse cx="390" cy="132" rx="20" ry="18" fill="#7fa866"/>
+      <ellipse cx="362" cy="92" rx="20" ry="12" fill="#a9c98a"/><g fill="#c2dca5" opacity="0.7"><ellipse cx="356" cy="88" rx="10" ry="5"/><ellipse cx="380" cy="108" rx="8" ry="4"/></g>
+      <!-- 房子旁的灌木和小花 -->
+      <ellipse cx="148" cy="210" rx="16" ry="10" fill="#9cc07e"/><ellipse cx="160" cy="214" rx="12" ry="7" fill="#8db471"/>
+      <ellipse cx="320" cy="198" rx="16" ry="9" fill="#9cc07e"/><ellipse cx="336" cy="194" rx="12" ry="8" fill="#8db471"/>
+      <g fill="#f2cd66"><circle cx="144" cy="204" r="1.3"/><circle cx="152" cy="208" r="1.3"/><circle cx="324" cy="193" r="1.3"/></g>
+      <g fill="#ef9fa6"><circle cx="140" cy="210" r="1.2"/><circle cx="330" cy="198" r="1.2"/></g>
+    </g>
+    <!-- 地面阴影 -->
+    <g filter="url(#soft2)" opacity="0.2" fill="#6f7d52">
+      <ellipse cx="236" cy="214" rx="96" ry="5"/><ellipse cx="110" cy="228" rx="40" ry="5"/><ellipse cx="372" cy="232" rx="34" ry="4.5"/>
+    </g>
+    <!-- 纸纹 -->
+    <rect width="400" height="260" filter="url(#grain)"/>
+  </g>
+</svg>

@@ -1,0 +1,72 @@
+[
+ {
+  "text": "我喜欢我的学校。",
+  "ok": true,
+  "asr": "我喜欢我的学校",
+  "seed": 1234,
+  "same_seed_as_before": false,
+  "asr_same_as_before": null,
+  "len_now": 1.76,
+  "len_before": null
+ },
+ {
+  "text": "我很喜欢我的学校。",
+  "ok": true,
+  "asr": "我很喜欢我的学校",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.871,
+  "len_before": 1.871
+ },
+ {
+  "text": "学校里有很多老师和学生。",
+  "ok": true,
+  "asr": "学校里有很多老师和学生",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 2.65,
+  "len_before": 2.65
+ },
+ {
+  "text": "我的朋友也在这里学习。",
+  "ok": true,
+  "asr": "我的朋友也在这里学习",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 2.35,
+  "len_before": 2.35
+ },
+ {
+  "text": "我们每天一起上课、",
+  "ok": true,
+  "asr": "我们每天一起上课",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.819,
+  "len_before": 1.819
+ },
+ {
+  "text": "吃饭。",
+  "ok": true,
+  "asr": "吃饭",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 0.76,
+  "len_before": 0.76
+ },
+ {
+  "text": "我在学校认识了很多朋友。",
+  "ok": true,
+  "asr": "我在学校认识了很多朋友",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 2.64,
+  "len_before": 2.64
+ }
+]

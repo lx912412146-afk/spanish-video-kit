@@ -1,0 +1,133 @@
+{
+ "id": "daily_c1_22",
+ "level": "C1",
+ "no": 22,
+ "title_es": "El valor de lo efímero",
+ "title_zh": "转瞬即逝之美",
+ "slogan": "每日一读 积少成多",
+ "voice": "qwen3_M1F5_25",
+ "_说明": "西班牙语每日一读 C1 第 22 篇。原创短文。主要语法：简单过去时与过去未完成时交替叙述，al + 原形（al ponerse el sol），ir + 副动词表渐进（fueron deshaciendo），echarse a + 原形，lo + 形容词的名词化（lo efímero），过去虚拟式假设句（no nos conmovería más si durara…），lejos de + 原形，介词 + 关系代词（con que lo contemplamos），过去完成时（había cumplido）。8 句，137 词。第一人称叙述者是男性（和侄子一起堆沙堡），没有用到需要变性的形容词；desconsolado 指侄子。特别判断：第 2 句 torres, almenas y un foso 是名词列举，torres 后的逗号不停顿，已登记；foso 后的逗号隔开两个分句，照常停顿。第 3 句结尾用单数 la muralla，不用句末复数 los muros。第 6 句是反向假设：日落若持续一整夜，并不会更动人。第 7 句 lejos de empobrecerlo 的 lo 指 algo，译作“非但不会让它减色”；aguzar la atención 译作“更加专注”。第 8 句 aquella tarde 指昨天下午。efímero 第二批 c1_15 已收过，但它是本篇标题的核心词，仍收在最前；valor 太基础，没有收。sobrino 译作“侄子”。插图里的沙堡、漫上来的浪花、旁边的红色小桶和远处的落日对应第 1—3 句。审校改动（译文）：第 8 句译文“也许侄子比我更早领悟到这一点”改为“也许侄子比我更能领悟这一点”，mejor que yo 是“比我领悟得更好”，原文没有“更早”的意思。西语未改，词数不变。",
+ "no_pause_commas": {
+  "2": [
+   {
+    "after": "torres,",
+    "why": "列举：torres, almenas y un foso（A, B y C）"
+   }
+  ]
+ },
+ "vocab": [
+  [
+   "efímero",
+   "转瞬即逝的",
+   "efímero"
+  ],
+  [
+   "castillo de arena",
+   "沙堡",
+   "castillo de arena"
+  ],
+  [
+   "orilla",
+   "岸边",
+   "orilla"
+  ],
+  [
+   "cubo",
+   "桶",
+   "cubo"
+  ],
+  [
+   "almena",
+   "城垛",
+   "almenas"
+  ],
+  [
+   "foso",
+   "护城河",
+   "foso"
+  ],
+  [
+   "fortaleza",
+   "堡垒",
+   "fortaleza"
+  ],
+  [
+   "marea",
+   "潮水",
+   "marea"
+  ],
+  [
+   "desconsolado",
+   "伤心不已的",
+   "desconsolado"
+  ],
+  [
+   "echarse a reír",
+   "笑起来",
+   "echó a reír"
+  ],
+  [
+   "conmover",
+   "打动",
+   "conmovería"
+  ],
+  [
+   "certeza",
+   "确信",
+   "certeza"
+  ],
+  [
+   "empobrecer",
+   "使减色",
+   "empobrecerlo"
+  ],
+  [
+   "aguzar",
+   "使敏锐",
+   "aguza"
+  ],
+  [
+   "intuir",
+   "领悟",
+   "intuía"
+  ]
+ ],
+ "paras": [
+  [
+   {
+    "es": "Ayer, mi sobrino y yo construimos un castillo de arena junto a la orilla con un pequeño cubo rojo.",
+    "zh": "昨天，我和侄子用一只红色的小桶，在海边堆了一座沙堡。"
+   },
+   {
+    "es": "Le añadimos torres, almenas y un foso, y durante un rato nos pareció una fortaleza invencible.",
+    "zh": "我们给它加上了塔楼、城垛和护城河，有那么一阵子，它看上去就像一座坚不可摧的堡垒。"
+   },
+   {
+    "es": "Pero, al ponerse el sol, la marea empezó a subir y las olas fueron deshaciendo la muralla.",
+    "zh": "可是，太阳落山时，潮水开始上涨，海浪一点点冲垮了城墙。"
+   },
+   {
+    "es": "Yo esperaba ver a mi sobrino desconsolado, pero él se echó a reír y aplaudió cada ola.",
+    "zh": "我原以为侄子会伤心不已，没想到他却笑了起来，还为每一道浪花鼓掌。"
+   }
+  ],
+  [
+   {
+    "es": "Casi siempre medimos el valor de las cosas por su duración, y desconfiamos de lo efímero.",
+    "zh": "我们几乎总是以存续的长短来衡量事物的价值，对转瞬即逝的东西心存疑虑。"
+   },
+   {
+    "es": "Sin embargo, un atardecer no nos conmovería más si durara toda la noche; probablemente nos conmovería menos.",
+    "zh": "然而，一次日落即便能持续整整一夜，也不会更加打动我们；多半反而不那么动人了。"
+   },
+   {
+    "es": "La certeza de que algo terminará, lejos de empobrecerlo, aguza la atención con que lo contemplamos.",
+    "zh": "确信某样东西终将结束，非但不会让它减色，反而让我们凝望它时更加专注。"
+   },
+   {
+    "es": "Quizá mi sobrino lo intuía mejor que yo: el castillo había cumplido su función, que era regalarnos aquella tarde.",
+    "zh": "也许侄子比我更能领悟这一点：沙堡已经完成了它的使命，那就是送给我们那样一个下午。"
+   }
+  ]
+ ]
+}

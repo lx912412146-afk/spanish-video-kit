@@ -1,0 +1,130 @@
+{
+ "id": "daily_b2_25",
+ "level": "B2",
+ "no": 25,
+ "title_es": "La protección de los océanos",
+ "title_zh": "保护海洋",
+ "slogan": "每日一读 积少成多",
+ "voice": "qwen3_M1F5_25",
+ "_说明": "西班牙语每日一读 B2 第 25 篇。原创短文。语法：简单过去时与过去未完成时叙述（me asomé、brillaba、entraban y salían、contuve）、现在进行时（está dañando）、urge que + 自复被动的现在虚拟式（se creen）、关系从句里的现在虚拟式（donde la pesca esté limitada）、过去虚拟式 + 条件式的假设句（Si … usara …, … podría）、名词化（el calentamiento del agua）；连接语 sin embargo、además、por lo tanto。9 句，126 词。第一人称叙述者为男性（Fascinado）。gafas y tubo 指浮潜用的潜水镜和呼吸管；asomarse 本义是“探出身子看”，me asomé al fondo del mar 译作“探看了海底的世界”；arrecife de coral 译作“珊瑚礁”；ella 指上一句的 tortuga；不写具体统计数字，只说 gran parte del oxígeno、toneladas de plástico；el que yo vi 指作者见到的那片珊瑚礁。第 2 句阳光下的珊瑚礁、第 3 句的彩色小鱼和海龟和插图对应。为避开动词词尾和下一个元音连读，第 2 句写成 brillaba con la luz del sol，第 3 句写成 una tortuga se acercó（动词放到句末），第 4 句不用 me quedé inmóvil，改用 contuve la respiración。标题词 océanos 在第 5 句原样出现，排在词汇表最前。第 1 句 con unas gafas y un tubo 两边是插入语，第 3 句 y 前的逗号隔开两个分句，都照常停顿。全篇没有名词列举，no_pause_commas 为空。",
+ "no_pause_commas": {},
+ "vocab": [
+  [
+   "océano",
+   "海洋",
+   "océanos"
+  ],
+  [
+   "asomarse",
+   "探看",
+   "asomé"
+  ],
+  [
+   "fondo del mar",
+   "海底",
+   "fondo del mar"
+  ],
+  [
+   "superficie",
+   "水面",
+   "superficie"
+  ],
+  [
+   "arrecife de coral",
+   "珊瑚礁",
+   "arrecife de coral"
+  ],
+  [
+   "lleno de vida",
+   "生机勃勃",
+   "lleno de vida"
+  ],
+  [
+   "pececillo",
+   "小鱼",
+   "pececillos"
+  ],
+  [
+   "de pronto",
+   "忽然",
+   "de pronto"
+  ],
+  [
+   "tortuga",
+   "海龟",
+   "tortuga"
+  ],
+  [
+   "fascinado",
+   "着迷的",
+   "Fascinado"
+  ],
+  [
+   "contener",
+   "屏住",
+   "contuve"
+  ],
+  [
+   "regular",
+   "调节",
+   "regulan"
+  ],
+  [
+   "pesca excesiva",
+   "过度捕捞",
+   "pesca excesiva"
+  ],
+  [
+   "calentamiento",
+   "变暖",
+   "calentamiento"
+  ],
+  [
+   "zona protegida",
+   "保护区",
+   "zonas protegidas"
+  ]
+ ],
+ "paras": [
+  [
+   {
+    "es": "Este verano, con unas gafas y un tubo, me asomé por primera vez al fondo del mar.",
+    "zh": "今年夏天，我戴上潜水镜、咬着呼吸管，第一次探看了海底的世界。"
+   },
+   {
+    "es": "Bajo la superficie, un arrecife de coral lleno de vida brillaba con la luz del sol.",
+    "zh": "水面之下，一片生机勃勃的珊瑚礁在阳光下闪闪发亮。"
+   },
+   {
+    "es": "Unos pececillos de colores entraban y salían del coral, y de pronto una tortuga se acercó.",
+    "zh": "几条彩色的小鱼在珊瑚间游进游出，忽然，一只海龟游了过来。"
+   },
+   {
+    "es": "Fascinado, contuve la respiración mientras ella nadaba despacio a mi lado.",
+    "zh": "我看得入了迷，屏住呼吸，看着它在我身边慢慢地游过。"
+   }
+  ],
+  [
+   {
+    "es": "Los océanos regulan el clima y producen gran parte del oxígeno que respiramos.",
+    "zh": "海洋调节着气候，我们呼吸的氧气也有很大一部分来自海洋。"
+   },
+   {
+    "es": "Sin embargo, reciben cada año toneladas de plástico y sufren una pesca excesiva.",
+    "zh": "然而，海洋每年都要接纳成吨的塑料，还遭受着过度捕捞。"
+   },
+   {
+    "es": "Además, el calentamiento del agua está dañando arrecifes como el que yo vi.",
+    "zh": "此外，海水变暖正在破坏像我见到的那样的珊瑚礁。"
+   },
+   {
+    "es": "Por lo tanto, urge que se creen más zonas protegidas donde la pesca esté limitada.",
+    "zh": "因此，当务之急是设立更多限制捕捞的保护区。"
+   },
+   {
+    "es": "Si cada uno usara menos plástico, aquella tortuga podría vivir más tranquila.",
+    "zh": "如果每个人都少用一些塑料，那只海龟就能生活得更安宁。"
+   }
+  ]
+ ]
+}

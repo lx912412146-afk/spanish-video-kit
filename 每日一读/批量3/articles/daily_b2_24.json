@@ -1,0 +1,126 @@
+{
+ "id": "daily_b2_24",
+ "level": "B2",
+ "no": 24,
+ "title_es": "El estrés de los estudiantes",
+ "title_zh": "学生的压力",
+ "slogan": "每日一读 积少成多",
+ "voice": "qwen3_M1F5_25",
+ "_说明": "西班牙语每日一读 B2 第 24 篇。原创短文。语法：过去未完成时叙述（me esperaba、se apagaba、me agobiaba）、过去的条件式（dormiría、se sentiría）、lo poco que、自复被动的过去虚拟式（se trabajara）、条件完成式 + 过去虚拟式（me habría venido bien que alguien me recordara）、名词化（la gestión del tiempo）；连接语 no obstante、por eso、de hecho。8 句，130 词。第一人称叙述者为男性（Estaba convencido）。instituto 在西班牙指中学，último año de instituto 译作“高中最后一年”；sacar buena nota 译作“考出好成绩”；resentirse 是“受到损害”；trabajar la gestión del tiempo 的 trabajar 是“培养、训练”；no lo es todo 是固定说法“不是一切”。第 1 句 una montaña de libros、第 2 句的台灯和凉掉的咖啡、第 3 句的闹钟和插图里夜里的书桌对应，文中只说 antes de medianoche，不写钟点。第 1 句原为 estudiaba cada noche frente a una montaña de libros，句末是复数 libros，改为 cada noche me esperaba una montaña de libros sobre el escritorio。为避开动词词尾和下一个元音连读，第 2 句写成 una taza de café se enfriaba（动词放到句末），第 4 句写成 mi familia se sentiría defraudada，第 6 句写成 el sueño y la salud se resienten。第 2 句 y 前、第 4 句 si 从句两边、第 6 句 cuando 从句两边、第 8 句 De hecho 后的逗号都照常停顿。全篇没有名词列举，no_pause_commas 为空。合成后改：第 7 句原为 Por eso, sería conveniente que en las aulas también se trabajara la gestión del tiempo.，成品核查时 aulas 后面的 también 被吞，改成 Por eso, sería conveniente que la gestión del tiempo también se trabajara en clase.，译文不变；正文 130 词。",
+ "no_pause_commas": {},
+ "vocab": [
+  [
+   "instituto",
+   "高中",
+   "instituto"
+  ],
+  [
+   "una montaña de",
+   "一大堆",
+   "una montaña de"
+  ],
+  [
+   "apagarse",
+   "熄灭",
+   "apagaba"
+  ],
+  [
+   "medianoche",
+   "午夜",
+   "medianoche"
+  ],
+  [
+   "enfriarse",
+   "变凉",
+   "enfriaba"
+  ],
+  [
+   "despertador",
+   "闹钟",
+   "despertador"
+  ],
+  [
+   "agobiar",
+   "使焦虑",
+   "agobiaba"
+  ],
+  [
+   "convencido",
+   "深信的",
+   "convencido"
+  ],
+  [
+   "sacar buena nota",
+   "考出好成绩",
+   "sacaba buena nota"
+  ],
+  [
+   "defraudado",
+   "失望的",
+   "defraudada"
+  ],
+  [
+   "prolongarse",
+   "持续",
+   "prolonga"
+  ],
+  [
+   "resentirse",
+   "受损",
+   "resienten"
+  ],
+  [
+   "conveniente",
+   "适宜的",
+   "conveniente"
+  ],
+  [
+   "gestión",
+   "管理",
+   "gestión"
+  ],
+  [
+   "venir bien",
+   "有好处",
+   "venido bien"
+  ]
+ ],
+ "paras": [
+  [
+   {
+    "es": "En mi último año de instituto, cada noche me esperaba una montaña de libros sobre el escritorio.",
+    "zh": "高中最后一年，每天晚上，书桌上都有一大堆书在等着我。"
+   },
+   {
+    "es": "Mi lámpara no se apagaba nunca antes de medianoche, y a mi lado una taza de café se enfriaba.",
+    "zh": "我的台灯不到午夜从不熄灭，身旁的一杯咖啡渐渐凉了。"
+   },
+   {
+    "es": "Cada vez que miraba el despertador, me agobiaba pensar en lo poco que dormiría.",
+    "zh": "每次看闹钟，一想到自己能睡的时间那么少，我就焦虑不已。"
+   },
+   {
+    "es": "Estaba convencido de que, si no sacaba buena nota, mi familia se sentiría defraudada.",
+    "zh": "我当时深信，如果考不出好成绩，家人就会对我失望。"
+   }
+  ],
+  [
+   {
+    "es": "Hoy sé que mi caso era bastante común: muchos estudiantes viven bajo una presión constante.",
+    "zh": "如今我知道，我的情况相当普遍：许多学生都长期承受着压力。"
+   },
+   {
+    "es": "Un poco de estrés puede ayudar a concentrarse; no obstante, cuando se prolonga, el sueño y la salud se resienten.",
+    "zh": "适度的压力有助于集中注意力；然而，压力一旦持续太久，睡眠和健康都会受到损害。"
+   },
+   {
+    "es": "Por eso, sería conveniente que la gestión del tiempo también se trabajara en clase.",
+    "zh": "所以，课堂上最好也能培养学生管理时间的能力。"
+   },
+   {
+    "es": "De hecho, me habría venido bien que alguien me recordara que una nota no lo es todo.",
+    "zh": "事实上，要是当时有人提醒我，分数并不代表一切，那对我会很有好处。"
+   }
+  ]
+ ]
+}

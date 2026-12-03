@@ -1,0 +1,57 @@
+✓  1 El viejo álbum.
+     识别：El viejo álbum
+✓  2 El sábado fui a ver a mi abuela Julia.
+     识别：El sábado fui a ver a mi abuela Julia.
+✓  3 Se preparó un té y sacó un álbum de fotos muy viejo.
+     识别：Se preparó un té y sacó un álbum de fotos muy viejo.
+✓  4 Lo abrió sobre la mesa, junto a una caja con fotos de la familia.
+     识别：Lo abrió sobre la mesa, junto a una caja con fotos de la familia.
+✓  5 Dejó las gafas al lado de la taza, porque no las necesitaba.
+     识别：Dejó las gafas al lado de la taza, porque no las necesitaba.
+✓  6 Se sabía cada foto de memoria.
+     识别：Se sabía cada foto de memoria.
+✓  7 En la primera foto, mi abuela era muy joven.
+     识别：En la primera foto, mi abuela era muy joven.
+✓  8 Estaba en la playa con mi abuelo el día que se conocieron.
+     识别：Estaba en la playa con mi abuelo el día que se conocieron.
+✓  9 En otra página vi a mi padre de pequeño.
+     识别：En otra página vi a mi padre de pequeño.
+✓ 10 Yo la escuchaba con atención y su té se enfriaba.
+     识别：Yo la escuchaba con atención, y su té se enfriaba.
+✓ 11 Aquel día conocí a mi familia un poco mejor.
+     识别：Aquel día conocí a mi familia un poco mejor.
+✓ 12 La semana que viene voy a volver para ver el resto.
+     识别：La semana que viene voy a volver para ver el resto.
+✓ 高亮版   0.19 秒 应为 page_static.png：和其余 12 张逐对比，最接近混淆的是 page_hl_09.png（差值比 0.07，要求 < 0.35）；整页差 1.52
+✓ 高亮版   1.56 秒 应为 page_hl_01.png：和其余 12 张逐对比，最接近混淆的是 page_static.png（差值比 0.15，要求 < 0.35）；整页差 1.53
+✓ 高亮版   4.60 秒 应为 page_hl_02.png：和其余 12 张逐对比，最接近混淆的是 page_static.png（差值比 0.16，要求 < 0.35）；整页差 1.55
+✓ 高亮版   9.15 秒 应为 page_hl_03.png：和其余 12 张逐对比，最接近混淆的是 page_static.png（差值比 0.14，要求 < 0.35）；整页差 1.56
+✓ 高亮版  14.83 秒 应为 page_hl_04.png：和其余 12 张逐对比，最接近混淆的是 page_static.png（差值比 0.15，要求 < 0.35）；整页差 1.54
+✓ 高亮版  20.50 秒 应为 page_hl_05.png：和其余 12 张逐对比，最接近混淆的是 page_static.png（差值比 0.17，要求 < 0.35）；整页差 1.55
+✓ 高亮版  24.90 秒 应为 page_hl_06.png：和其余 12 张逐对比，最接近混淆的是 page_static.png（差值比 0.18，要求 < 0.35）；整页差 1.53
+✓ 高亮版  29.08 秒 应为 page_hl_07.png：和其余 12 张逐对比，最接近混淆的是 page_static.png（差值比 0.16，要求 < 0.35）；整页差 1.54
+✓ 高亮版  34.04 秒 应为 page_hl_08.png：和其余 12 张逐对比，最接近混淆的是 page_static.png（差值比 0.16，要求 < 0.35）；整页差 1.55
+✓ 高亮版  38.44 秒 应为 page_hl_09.png：和其余 12 张逐对比，最接近混淆的是 page_static.png（差值比 0.15，要求 < 0.35）；整页差 1.54
+✓ 高亮版  42.83 秒 应为 page_hl_10.png：和其余 12 张逐对比，最接近混淆的是 page_static.png（差值比 0.14，要求 < 0.35）；整页差 1.53
+✓ 高亮版  47.48 秒 应为 page_hl_11.png：和其余 12 张逐对比，最接近混淆的是 page_static.png（差值比 0.12，要求 < 0.35）；整页差 1.52
+✓ 高亮版  51.58 秒 应为 page_hl_12.png：和其余 12 张逐对比，最接近混淆的是 page_static.png（差值比 0.16，要求 < 0.35）；整页差 1.54
+✓ 高亮版  54.02 秒 应为 page_static.png：和其余 12 张逐对比，最接近混淆的是 page_hl_12.png（差值比 0.08，要求 < 0.35）；整页差 1.50
+✓ daily_a2_29.mp4：h264 1080×1920 24/1 yuv420p，aac 48000 Hz
+✓ daily_a2_29.mp4：视频 54.500 秒，音频 54.480 秒，帧数 1308
+✓ 总时长 54.5 秒（53—67）
+✓ MP4 音轨整体响度 -16.45 LUFS，峰值 -1.79 dBFS
+✓ 逐句识别：12 句，0 句有出入
+✓ 画面：高亮版 14 段，0 处不对
+✓ 每句从开口到读完都高亮这一句（12 句）
+✓ 源图 13 张＝静态页＋12 张高亮页
+✓ 页面不滚动、没有截断（scroll [720, 1280]，overflow 0）
+✓ 全部区块在 TikTok 安全区 [52, 84, 640, 996] 内（最下 901 px，放大 1.1）
+✓ 西语两端对齐最大词间空白 7.3 px（上限 8.25）（字号 [14.41, -0.05]）
+✓ 插图、西语、译文、词汇栏互不重叠
+✓ 标题栏左右留空 275 px
+✓ 插图上的标题在插图内（右端 176，插图右端 479）
+✓ 词汇栏每条都在栏内（换行的 0 条）
+✓ 词汇 15 条，正文里找不到的：无
+✓ 中文半角字符：无
+✓ 朗读文字＝标题＋正文（逐句一致）
+全部通过

@@ -1,0 +1,267 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 400 260" width="400" height="260">
+  <!-- 原创插图：八月正午的城市小街——行道树的树荫、商店的遮阳篷、一个小喷泉、热浪里仿佛在颤动的远处楼房（水彩风格，纯 SVG 手绘，无外部素材） -->
+  <defs>
+    <filter id="wc" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="7" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="3.2" xChannelSelector="R" yChannelSelector="G" result="d"/>
+      <feGaussianBlur in="d" stdDeviation="0.35"/>
+    </filter>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="5"/></filter>
+    <filter id="soft2" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="2"/></filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3" result="g"/>
+      <feColorMatrix in="g" type="matrix" values="0 0 0 0 0.45  0 0 0 0 0.38  0 0 0 0 0.3  0 0 0 0.09 0"/>
+    </filter>
+    <filter id="edge" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="5"/></filter>
+    <mask id="fade" maskUnits="userSpaceOnUse" x="0" y="0" width="400" height="260">
+      <rect x="7" y="7" width="386" height="246" rx="4" fill="#fff" filter="url(#edge)"/>
+    </mask>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3f1e8"/><stop offset="0.6" stop-color="#f7eedc"/><stop offset="1" stop-color="#f6e4c8"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#fffdf2" stop-opacity="1"/><stop offset="0.4" stop-color="#fff6dc" stop-opacity="0.7"/><stop offset="1" stop-color="#fbeccc" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="road" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d9d0c3"/><stop offset="0.35" stop-color="#cdc2b4"/><stop offset="1" stop-color="#bfb3a5"/>
+    </linearGradient>
+    <linearGradient id="walk" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#efe2cc"/><stop offset="1" stop-color="#e8d5ba"/>
+    </linearGradient>
+    <linearGradient id="facade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f3dcc0"/><stop offset="1" stop-color="#ecc9a6"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b9c3c2"/><stop offset="1" stop-color="#cfd6d2"/>
+    </linearGradient>
+    <radialGradient id="crown" cx="0.4" cy="0.35" r="0.7">
+      <stop offset="0" stop-color="#b9d596"/><stop offset="0.6" stop-color="#98bf78"/><stop offset="1" stop-color="#82ab68"/>
+    </radialGradient>
+    <linearGradient id="stone" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#d9cdb8"/><stop offset="0.5" stop-color="#e9dfcc"/><stop offset="1" stop-color="#cbbda6"/>
+    </linearGradient>
+    <filter id="heat" x="-10%" y="-20%" width="120%" height="140%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.012 0.16" numOctaves="2" seed="11" result="h"/>
+      <feDisplacementMap in="SourceGraphic" in2="h" scale="6" xChannelSelector="R" yChannelSelector="G" result="d"/>
+      <feGaussianBlur in="d" stdDeviation="0.6"/>
+    </filter>
+  </defs>
+
+  <g mask="url(#fade)">
+    <!-- 白晃晃的正午天空 -->
+    <rect width="400" height="260" fill="url(#sky)"/>
+    <circle cx="250" cy="6" r="70" fill="url(#sun)"/>
+
+    <!-- 远处的楼房：热浪里仿佛在颤动 -->
+    <g filter="url(#heat)" opacity="0.9">
+      <rect x="0" y="104" width="44" height="40" fill="#ead6cc"/><rect x="40" y="94" width="34" height="50" fill="#e4d0cc"/>
+      <rect x="72" y="108" width="40" height="36" fill="#eddcd0"/><rect x="108" y="88" width="30" height="56" fill="#e2cfcf"/>
+      <rect x="136" y="100" width="36" height="44" fill="#ebd9cf"/><rect x="168" y="92" width="30" height="52" fill="#e0cdcd"/>
+      <rect x="196" y="104" width="34" height="40" fill="#e8d6cd"/><rect x="226" y="96" width="36" height="48" fill="#e3d0cc"/>
+      <g fill="#f2e6de"><rect x="8" y="112" width="4" height="5"/><rect x="20" y="112" width="4" height="5"/><rect x="32" y="112" width="4" height="5"/><rect x="8" y="124" width="4" height="5"/><rect x="20" y="124" width="4" height="5"/>
+        <rect x="46" y="102" width="4" height="5"/><rect x="58" y="102" width="4" height="5"/><rect x="46" y="114" width="4" height="5"/><rect x="58" y="114" width="4" height="5"/><rect x="46" y="126" width="4" height="5"/>
+        <rect x="80" y="116" width="4" height="5"/><rect x="92" y="116" width="4" height="5"/><rect x="80" y="128" width="4" height="5"/>
+        <rect x="114" y="96" width="4" height="5"/><rect x="126" y="96" width="4" height="5"/><rect x="114" y="108" width="4" height="5"/><rect x="126" y="108" width="4" height="5"/><rect x="114" y="120" width="4" height="5"/>
+        <rect x="142" y="108" width="4" height="5"/><rect x="154" y="108" width="4" height="5"/><rect x="142" y="120" width="4" height="5"/>
+        <rect x="174" y="100" width="4" height="5"/><rect x="186" y="100" width="4" height="5"/><rect x="174" y="112" width="4" height="5"/><rect x="186" y="124" width="4" height="5"/>
+        <rect x="202" y="112" width="4" height="5"/><rect x="214" y="112" width="4" height="5"/><rect x="232" y="104" width="4" height="5"/><rect x="244" y="104" width="4" height="5"/><rect x="232" y="116" width="4" height="5"/></g>
+    </g>
+    <!-- 热浪的波纹 -->
+    <g fill="none" stroke="#fffaf0" stroke-width="1.2" opacity="0.7" filter="url(#soft2)">
+      <path d="M20,98 C40,94 60,102 80,98 C100,94 120,102 140,98"/><path d="M130,86 C150,82 170,90 190,86 C210,82 230,90 250,86"/>
+      <path d="M10,122 C30,118 50,126 70,122 C90,118 110,126 130,122"/><path d="M150,112 C170,108 190,116 210,112 C230,108 250,116 262,112"/>
+    </g>
+
+    <g filter="url(#wc)">
+      <!-- 左边的人行道和马路 -->
+      <polygon points="0,144 190,140 190,142 70,260 0,260" fill="url(#walk)"/>
+      <rect x="0" y="140" width="262" height="6" fill="#e9ddc8"/>
+      <polygon points="186,142 196,142 300,260 70,260" fill="url(#road)"/>
+      <polygon points="188.9,156.2 189.9,156.2 189.7,162.1 188.6,162.1" fill="#efe6d6" opacity="0.85"/>
+      <polygon points="188.1,171.5 189.4,171.5 189.1,180.9 187.6,180.9" fill="#efe6d6" opacity="0.85"/>
+      <polygon points="186.8,195.1 188.7,195.1 188.3,210.4 185.9,210.4" fill="#efe6d6" opacity="0.85"/>
+      <polygon points="184.8,230.5 187.7,230.5 186.9,256.5 183.4,256.5" fill="#efe6d6" opacity="0.85"/>
+      <polygon points="186,142 188,142 75,260 70,260" fill="#f1e6d4"/>
+      <polygon points="196,142 198,142 306,260 300,260" fill="#f1e6d4"/>
+      <polygon points="198,142 262,170.3 400,240 400,260 306,260" fill="url(#walk)"/>
+      <g stroke="#dcc9ac" stroke-width="0.8" opacity="0.8">
+        <line x1="0" y1="152" x2="178.8" y2="152"/>
+        <line x1="0" y1="162" x2="168.7" y2="162"/>
+        <line x1="0" y1="176" x2="154.4" y2="176"/>
+        <line x1="0" y1="196" x2="134.1" y2="196"/>
+        <line x1="0" y1="224" x2="105.6" y2="224"/>
+        <line x1="0" y1="256" x2="73.1" y2="256"/>
+        <line x1="206.3" y1="150" x2="221.7" y2="150"/>
+        <line x1="211.8" y1="156" x2="233.7" y2="156"/>
+        <line x1="221" y1="166" x2="253.5" y2="166"/>
+        <line x1="233.8" y1="180" x2="281.3" y2="180"/>
+        <line x1="253.9" y1="202" x2="324.9" y2="202"/>
+        <line x1="281.4" y1="232" x2="384.4" y2="232"/>
+        <line x1="0" y1="260" x2="160" y2="146"/>
+        <line x1="40" y1="260" x2="160" y2="146"/>
+      </g>
+      <!-- 右边一排小店的楼 -->
+      <polygon points="262,81.2 400,-20 400,240 262,170.3" fill="url(#facade)"/>
+      <polygon points="262,81.2 400,-20 400,-8 262,85.3" fill="#e2bd98"/>
+      <polygon points="268,95.4 280,89.4 280,121.1 268,122.9" fill="url(#glass)" stroke="#f6e8d6" stroke-width="1.2"/>
+      <polygon points="263,95.1 268,95.4 268,122.9 263,123.2" fill="#a9c2a6"/>
+      <polyline points="266,116.6 282,113" stroke="#b99a80" stroke-width="1" fill="none"/>
+      <line x1="266" y1="116.6" x2="266" y2="124.6" stroke="#b99a80" stroke-width="0.7"/>
+      <line x1="270" y1="115.7" x2="270" y2="124.1" stroke="#b99a80" stroke-width="0.7"/>
+      <line x1="274" y1="114.8" x2="274" y2="123.6" stroke="#b99a80" stroke-width="0.7"/>
+      <line x1="278" y1="113.9" x2="278" y2="123.1" stroke="#b99a80" stroke-width="0.7"/>
+      <line x1="282" y1="113" x2="282" y2="122.6" stroke="#b99a80" stroke-width="0.7"/>
+      <polygon points="265,124.7 283,122.5 283,125.1 265,126.9" fill="#dfbe9e"/>
+      <polygon points="298,80.5 316,71.6 316,116 298,118.6" fill="url(#glass)" stroke="#f6e8d6" stroke-width="1.2"/>
+      <polygon points="290.4,80.2 298,80.5 298,118.6 290.4,118.9" fill="#a9c2a6"/>
+      <polyline points="296,109.8 318,104.7" stroke="#b99a80" stroke-width="1" fill="none"/>
+      <line x1="296" y1="109.8" x2="296" y2="120.9" stroke="#b99a80" stroke-width="0.7"/>
+      <line x1="301.5" y1="108.5" x2="301.5" y2="120.2" stroke="#b99a80" stroke-width="0.7"/>
+      <line x1="307" y1="107.3" x2="307" y2="119.5" stroke="#b99a80" stroke-width="0.7"/>
+      <line x1="312.5" y1="106" x2="312.5" y2="118.8" stroke="#b99a80" stroke-width="0.7"/>
+      <line x1="318" y1="104.7" x2="318" y2="118.2" stroke="#b99a80" stroke-width="0.7"/>
+      <polygon points="295,121 319,118 319,121.7 295,124" fill="#dfbe9e"/>
+      <polygon points="338,60.7 362,48.8 362,109.4 338,112.9" fill="url(#glass)" stroke="#f6e8d6" stroke-width="1.2"/>
+      <polygon points="327.9,60.4 338,60.7 338,112.9 327.9,113.2" fill="#a9c2a6"/>
+      <polyline points="336,100.6 364,94.2" stroke="#b99a80" stroke-width="1" fill="none"/>
+      <line x1="336" y1="100.6" x2="336" y2="115.9" stroke="#b99a80" stroke-width="0.7"/>
+      <line x1="343" y1="99" x2="343" y2="115.1" stroke="#b99a80" stroke-width="0.7"/>
+      <line x1="350" y1="97.4" x2="350" y2="114.2" stroke="#b99a80" stroke-width="0.7"/>
+      <line x1="357" y1="95.8" x2="357" y2="113.3" stroke="#b99a80" stroke-width="0.7"/>
+      <line x1="364" y1="94.2" x2="364" y2="112.5" stroke="#b99a80" stroke-width="0.7"/>
+      <polygon points="335,116 365,112.3 365,117.3 335,120.2" fill="#dfbe9e"/>
+      <polygon points="386,36.9 404,28 404,103.4 386,106" fill="url(#glass)" stroke="#f6e8d6" stroke-width="1.2"/>
+      <polygon points="378.4,36.6 386,36.9 386,106 378.4,106.3" fill="#a9c2a6"/>
+      <polyline points="384,89.7 406,84.6" stroke="#b99a80" stroke-width="1" fill="none"/>
+      <line x1="384" y1="89.7" x2="384" y2="110" stroke="#b99a80" stroke-width="0.7"/>
+      <line x1="389.5" y1="88.4" x2="389.5" y2="109.3" stroke="#b99a80" stroke-width="0.7"/>
+      <line x1="395" y1="87.1" x2="395" y2="108.6" stroke="#b99a80" stroke-width="0.7"/>
+      <line x1="400.5" y1="85.9" x2="400.5" y2="107.9" stroke="#b99a80" stroke-width="0.7"/>
+      <line x1="406" y1="84.6" x2="406" y2="107.3" stroke="#b99a80" stroke-width="0.7"/>
+      <polygon points="383,110.1 407,107.1 407,113.3 383,115.6" fill="#dfbe9e"/>
+      <polygon points="266,144.1 290,147.3 290,181.6 266,170.2" fill="url(#glass)"/>
+      <line x1="280.9" y1="146.1" x2="280.9" y2="177.3" stroke="#e8dccb" stroke-width="1.4"/>
+      <polygon points="266,167.3 280.9,173.8 280.9,177.3 266,170.2" fill="#ddd2c0" opacity="0.8"/>
+      <polygon points="298,148.4 338,153.7 338,204.5 298,185.4" fill="url(#glass)"/>
+      <line x1="322.8" y1="151.7" x2="322.8" y2="197.2" stroke="#e8dccb" stroke-width="1.4"/>
+      <polygon points="298,181.3 322.8,192.2 322.8,197.2 298,185.4" fill="#ddd2c0" opacity="0.8"/>
+      <polygon points="348,155.1 400,162 400,234 348,209.2" fill="url(#glass)"/>
+      <line x1="380.2" y1="159.4" x2="380.2" y2="224.6" stroke="#e8dccb" stroke-width="1.4"/>
+      <polygon points="348,203.2 380.2,217.3 380.2,224.6 348,209.2" fill="#ddd2c0" opacity="0.8"/>
+      <polygon points="266,172.4 290,184.5 270,191.5 250.8,177.7" fill="#c6ad8c" opacity="0.35"/>
+      <polygon points="298,188.5 338,208.7 308.4,219.1 276.4,196.1" fill="#c6ad8c" opacity="0.35"/>
+      <polygon points="348,213.8 400,240 358,254.7 316.4,224.8" fill="#c6ad8c" opacity="0.35"/>
+      <polygon points="264,139.6 268.7,140 256.1,151.8 252.2,150.7" fill="#a9c4a2"/>
+      <polygon points="268.7,140 273.3,140.3 260,152.8 256.1,151.8" fill="#f6efe2"/>
+      <polygon points="273.3,140.3 278,140.7 263.9,153.9 260,152.8" fill="#a9c4a2"/>
+      <polygon points="278,140.7 282.7,141.1 267.8,155 263.9,153.9" fill="#f6efe2"/>
+      <polygon points="282.7,141.1 287.3,141.4 271.8,156 267.8,155" fill="#a9c4a2"/>
+      <polygon points="287.3,141.4 292,141.8 275.7,157.1 271.8,156" fill="#f6efe2"/>
+      <path d="M252.2,150.7 L256.1,151.8 L256.1,155.7 Q254.1,156.4 252.2,154.4 Z" fill="#a9c4a2"/>
+      <path d="M256.1,151.8 L260,152.8 L260,157 Q258,157.7 256.1,155.7 Z" fill="#f6efe2"/>
+      <path d="M260,152.8 L263.9,153.9 L263.9,158.3 Q262,159.1 260,157 Z" fill="#a9c4a2"/>
+      <path d="M263.9,153.9 L267.8,155 L267.8,159.6 Q265.9,160.5 263.9,158.3 Z" fill="#f6efe2"/>
+      <path d="M267.8,155 L271.8,156 L271.8,160.9 Q269.8,161.8 267.8,159.6 Z" fill="#a9c4a2"/>
+      <path d="M271.8,156 L275.7,157.1 L275.7,162.2 Q273.7,163.2 271.8,160.9 Z" fill="#f6efe2"/>
+      <polyline points="264,139.6 292,141.8" stroke="#c9a684" stroke-width="1" fill="none" opacity="0.7"/>
+      <polygon points="296,142.1 303.3,142.6 285.2,159.6 279,158" fill="#e0937a"/>
+      <polygon points="303.3,142.6 310.7,143.2 291.4,161.3 285.2,159.6" fill="#f8efe2"/>
+      <polygon points="310.7,143.2 318,143.8 297.5,163 291.4,161.3" fill="#e0937a"/>
+      <polygon points="318,143.8 325.3,144.3 303.7,164.6 297.5,163" fill="#f8efe2"/>
+      <polygon points="325.3,144.3 332.7,144.9 309.8,166.3 303.7,164.6" fill="#e0937a"/>
+      <polygon points="332.7,144.9 340,145.4 316,167.9 309.8,166.3" fill="#f8efe2"/>
+      <path d="M279,158 L285.2,159.6 L285.2,165.3 Q282.1,166.1 279,163.3 Z" fill="#e0937a"/>
+      <path d="M285.2,159.6 L291.4,161.3 L291.4,167.3 Q288.3,168.3 285.2,165.3 Z" fill="#f8efe2"/>
+      <path d="M291.4,161.3 L297.5,163 L297.5,169.4 Q294.4,170.4 291.4,167.3 Z" fill="#e0937a"/>
+      <path d="M297.5,163 L303.7,164.6 L303.7,171.4 Q300.6,172.6 297.5,169.4 Z" fill="#f8efe2"/>
+      <path d="M303.7,164.6 L309.8,166.3 L309.8,173.4 Q306.8,174.7 303.7,171.4 Z" fill="#e0937a"/>
+      <path d="M309.8,166.3 L316,167.9 L316,175.4 Q312.9,176.9 309.8,173.4 Z" fill="#f8efe2"/>
+      <polyline points="296,142.1 340,145.4" stroke="#c9a684" stroke-width="1" fill="none" opacity="0.7"/>
+      <polygon points="346,145.9 355.3,146.6 328.9,171.4 321,169.3" fill="#e8c072"/>
+      <polygon points="355.3,146.6 364.7,147.3 336.7,173.5 328.9,171.4" fill="#f8f0e0"/>
+      <polygon points="364.7,147.3 374,148 344.6,175.6 336.7,173.5" fill="#e8c072"/>
+      <polygon points="374,148 383.3,148.7 352.4,177.7 344.6,175.6" fill="#f8f0e0"/>
+      <polygon points="383.3,148.7 392.7,149.4 360.2,179.8 352.4,177.7" fill="#e8c072"/>
+      <polygon points="392.7,149.4 402,150.2 368.1,182 360.2,179.8" fill="#f8f0e0"/>
+      <path d="M321,169.3 L328.9,171.4 L328.9,179.7 Q325,181.1 321,177.1 Z" fill="#e8c072"/>
+      <path d="M328.9,171.4 L336.7,173.5 L336.7,182.2 Q332.8,183.8 328.9,179.7 Z" fill="#f8f0e0"/>
+      <path d="M336.7,173.5 L344.6,175.6 L344.6,184.8 Q340.6,186.5 336.7,182.2 Z" fill="#e8c072"/>
+      <path d="M344.6,175.6 L352.4,177.7 L352.4,187.4 Q348.5,189.3 344.6,184.8 Z" fill="#f8f0e0"/>
+      <path d="M352.4,177.7 L360.2,179.8 L360.2,190 Q356.3,192 352.4,187.4 Z" fill="#e8c072"/>
+      <path d="M360.2,179.8 L368.1,182 L368.1,192.6 Q364.2,194.7 360.2,190 Z" fill="#f8f0e0"/>
+      <polyline points="346,145.9 402,150.2" stroke="#c9a684" stroke-width="1" fill="none" opacity="0.7"/>
+    </g>
+    <!-- 路的尽头发亮的浅色带 -->
+    <g filter="url(#soft2)">
+      <ellipse cx="190" cy="144" rx="30" ry="3.4" fill="#fffaf0" opacity="0.85"/>
+      <ellipse cx="190" cy="143.6" rx="16" ry="1.6" fill="#ffffff" opacity="0.9"/>
+    </g>
+    <!-- 远处路面和楼房之间升起的热气（很淡的暖色竖向波纹） -->
+    <g fill="none" stroke-width="10" stroke-linecap="round" filter="url(#soft)">
+      <path d="M150,150 C144,138 156,128 150,116 C144,106 154,98 150,90" stroke="#f3e2b2" opacity="0.5"/>
+      <path d="M178,148 C172,136 184,126 178,114 C172,104 182,96 178,86" stroke="#e6c08c" opacity="0.45"/>
+      <path d="M206,148 C200,136 212,126 206,114 C200,104 210,96 206,86" stroke="#f3e2b2" opacity="0.5"/>
+      <path d="M234,150 C228,138 240,128 234,116 C228,106 238,98 234,90" stroke="#e6c08c" opacity="0.45"/>
+    </g>
+
+    <!-- 行道树下的树荫（正午，影子在树的正下方） -->
+    <g filter="url(#soft2)" fill="#8c7a5e" opacity="0.32">
+      <ellipse cx="308" cy="260" rx="40" ry="8"/>
+      <ellipse cx="248.2" cy="200.1" rx="22" ry="4.4"/>
+      <ellipse cx="222.3" cy="174.2" rx="12.8" ry="2.6"/>
+    </g>
+    <g filter="url(#wc)">
+      <path d="M218.8,173.5 C219.7,160.7 220.1,147.9 219.9,145.4 L222.1,145.4 C221.9,147.9 222.3,160.7 223.2,173.5 Z" fill="#ac8e70"/>
+      <rect x="217.2" y="172.9" width="7.7" height="1.3" rx="0.5" fill="#cdb08c"/>
+      <ellipse cx="221" cy="137.7" rx="12.2" ry="9.6" fill="url(#crown)"/>
+      <ellipse cx="212.7" cy="142.2" rx="7" ry="5.4" fill="#97bd77"/>
+      <ellipse cx="230" cy="141.5" rx="7" ry="5.8" fill="#8db46f"/>
+      <ellipse cx="219.1" cy="131.9" rx="7.7" ry="5.1" fill="#a6c986"/>
+      <ellipse cx="221.6" cy="144.7" rx="9.6" ry="3.2" fill="#86ad6b" opacity="0.8"/>
+      <ellipse cx="217.2" cy="133.9" rx="3.8" ry="1.9" fill="#cde3b0" opacity="0.8"/>
+      <path d="M242.2,199 C243.7,177 244.5,155 244.1,150.6 L247.9,150.6 C247.5,155 248.3,177 249.8,199 Z" fill="#ac8e70"/>
+      <rect x="239.4" y="197.9" width="13.2" height="2.2" rx="0.8" fill="#cdb08c"/>
+      <ellipse cx="246" cy="137.4" rx="20.9" ry="16.5" fill="url(#crown)"/>
+      <ellipse cx="231.7" cy="145.1" rx="12.1" ry="9.4" fill="#97bd77"/>
+      <ellipse cx="261.4" cy="144" rx="12.1" ry="9.9" fill="#8db46f"/>
+      <ellipse cx="242.7" cy="127.5" rx="13.2" ry="8.8" fill="#a6c986"/>
+      <ellipse cx="247.1" cy="149.5" rx="16.5" ry="5.5" fill="#86ad6b" opacity="0.8"/>
+      <ellipse cx="239.4" cy="130.8" rx="6.6" ry="3.3" fill="#cde3b0" opacity="0.8"/>
+      <path d="M297,258 C299.8,218 301.2,178 300.5,130 L307.5,130 C306.8,178 308.2,218 311,258 Z" fill="#ac8e70"/>
+      <rect x="292" y="256" width="24" height="4" rx="1.5" fill="#cdb08c"/>
+      <ellipse cx="304" cy="106" rx="38" ry="30" fill="url(#crown)"/>
+      <ellipse cx="278" cy="120" rx="22" ry="17" fill="#97bd77"/>
+      <ellipse cx="332" cy="118" rx="22" ry="18" fill="#8db46f"/>
+      <ellipse cx="298" cy="88" rx="24" ry="16" fill="#a6c986"/>
+      <ellipse cx="306" cy="128" rx="30" ry="10" fill="#86ad6b" opacity="0.8"/>
+      <ellipse cx="292" cy="94" rx="12" ry="6" fill="#cde3b0" opacity="0.8"/>
+    </g>
+    <!-- 左边人行道的小树荫 -->
+    <g filter="url(#soft2)" fill="#8c7a5e" opacity="0.3"><ellipse cx="104" cy="168" rx="26" ry="5"/></g>
+    <g filter="url(#wc)">
+      <path d="M100,168 C101,152 101,138 100,124 L106,124 C105,138 105,152 107,168 Z" fill="#ac8e70"/>
+      <ellipse cx="103" cy="114" rx="26" ry="20" fill="url(#crown)"/><ellipse cx="86" cy="122" rx="15" ry="11" fill="#97bd77"/><ellipse cx="121" cy="121" rx="15" ry="11" fill="#8db46f"/>
+      <ellipse cx="99" cy="104" rx="14" ry="8" fill="#a6c986"/><ellipse cx="94" cy="106" rx="7" ry="3.5" fill="#cde3b0" opacity="0.8"/>
+
+      <!-- 小喷泉 -->
+      <g transform="translate(58,236) scale(1.22) translate(-58,-236)">
+      <ellipse cx="58" cy="236" rx="30" ry="6" fill="#ddd0ba"/>
+      <path d="M44,234 L48,214 L68,214 L72,234 Z" fill="url(#stone)"/>
+      <path d="M28,200 C28,214 40,220 58,220 C76,220 88,214 88,200 Z" fill="url(#stone)"/>
+      <ellipse cx="58" cy="200" rx="30" ry="7" fill="#e4dac8"/>
+      <ellipse cx="58" cy="200.6" rx="26" ry="5.2" fill="#b6d6d8"/>
+      <ellipse cx="52" cy="199.6" rx="10" ry="1.6" fill="#e6f3f2" opacity="0.8"/>
+      <rect x="54.5" y="176" width="7" height="25" rx="2" fill="#d4c7b0"/>
+      <ellipse cx="58" cy="176" rx="6" ry="2.2" fill="#e2d7c4"/>
+      <path d="M61,181 L67,181" stroke="#b9ab94" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M67.5,181 C72,182 74,188 75,198" stroke="#cfe7ea" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+      <g fill="#e8f4f4"><circle cx="76" cy="199" r="1.2"/><circle cx="73" cy="198.6" r="0.9"/><circle cx="78.6" cy="198.4" r="0.8"/></g>
+      <path d="M36,206 C44,212 72,212 80,206" stroke="#cbbca3" stroke-width="0.9" fill="none"/>
+      </g>
+    </g>
+    <!-- 喷泉的影子 -->
+    <g filter="url(#soft2)" opacity="0.22" fill="#8a6a4a"><ellipse cx="62" cy="239" rx="36" ry="3.4"/></g>
+    <!-- 纸纹 -->
+    <rect width="400" height="260" filter="url(#grain)"/>
+  </g>
+</svg>

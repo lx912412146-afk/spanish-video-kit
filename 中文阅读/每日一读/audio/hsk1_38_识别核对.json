@@ -1,0 +1,92 @@
+[
+ {
+  "text": "我们去公园。",
+  "ok": true,
+  "asr": "我们去公园",
+  "seed": 1234,
+  "same_seed_as_before": false,
+  "asr_same_as_before": null,
+  "len_now": 1.23,
+  "len_before": null
+ },
+ {
+  "text": "星期天，",
+  "ok": true,
+  "asr": "星期天",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 0.94,
+  "len_before": 0.94
+ },
+ {
+  "text": "我和妹妹去公园。",
+  "ok": true,
+  "asr": "我和妹妹去公园",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.977,
+  "len_before": 1.977
+ },
+ {
+  "text": "公园里有很多人。",
+  "ok": true,
+  "asr": "公园里有很多人",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.875,
+  "len_before": 1.875
+ },
+ {
+  "text": "有的人在走路，",
+  "ok": true,
+  "asr": "有的人在走路",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.48,
+  "len_before": 1.48
+ },
+ {
+  "text": "有的人在看书。",
+  "ok": true,
+  "asr": "有的人在看书",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.501,
+  "len_before": 1.501
+ },
+ {
+  "text": "妹妹想喝水，",
+  "ok": true,
+  "asr": "妹妹想喝水",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.45,
+  "len_before": 1.45
+ },
+ {
+  "text": "我给她一瓶水。",
+  "ok": true,
+  "asr": "我给他一瓶水",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.4,
+  "len_before": 1.4
+ },
+ {
+  "text": "下午我们一起回家。",
+  "ok": true,
+  "asr": "下午我们一起回家",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 2.01,
+  "len_before": 2.01
+ }
+]

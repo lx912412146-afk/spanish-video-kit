@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 400 260" width="400" height="260">
+  <!-- 原创插图：学校在哪里（近处中间是学校，正面朝观众；学校旁边紧挨着小商店；马路对面、学校后方偏左是我家，家门正对学校；学校后方偏右是公园的树；水彩风格，纯 SVG 手绘，无外部素材） -->
+  <defs>
+    <filter id="wc" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="7" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="3.2" xChannelSelector="R" yChannelSelector="G" result="d"/>
+      <feGaussianBlur in="d" stdDeviation="0.35"/>
+    </filter>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="5"/></filter>
+    <filter id="soft2" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="2"/></filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3" result="g"/>
+      <feColorMatrix in="g" type="matrix" values="0 0 0 0 0.45  0 0 0 0 0.38  0 0 0 0 0.3  0 0 0 0.09 0"/>
+    </filter>
+    <filter id="edge" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="5"/></filter>
+    <mask id="fade" maskUnits="userSpaceOnUse" x="0" y="0" width="400" height="260">
+      <rect x="7" y="7" width="386" height="246" rx="4" fill="#fff" filter="url(#edge)"/>
+    </mask>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d6e8ef"/><stop offset="0.6" stop-color="#eaf2ee"/><stop offset="1" stop-color="#f6f1e2"/>
+    </linearGradient>
+    <linearGradient id="road" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e3ded4"/><stop offset="1" stop-color="#d9d2c5"/>
+    </linearGradient>
+    <linearGradient id="yard" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#efe3cc"/><stop offset="1" stop-color="#e5d0b0"/>
+    </linearGradient>
+    <linearGradient id="far" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d9e7c0"/><stop offset="1" stop-color="#cfe0b2"/>
+    </linearGradient>
+    <linearGradient id="swall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f6e9d6"/><stop offset="1" stop-color="#ecd7bb"/>
+    </linearGradient>
+    <linearGradient id="twall" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ead2b4"/><stop offset="0.5" stop-color="#f1dec4"/><stop offset="1" stop-color="#e4caa9"/>
+    </linearGradient>
+    <linearGradient id="hwall" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f8ecdb"/><stop offset="1" stop-color="#efdbc0"/>
+    </linearGradient>
+    <linearGradient id="roof" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e3a07c"/><stop offset="1" stop-color="#cf825d"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e2eef0"/><stop offset="0.6" stop-color="#c9dfe4"/><stop offset="1" stop-color="#b6d0d8"/>
+    </linearGradient>
+    <linearGradient id="trunk" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a5805e"/><stop offset="0.45" stop-color="#bf9a74"/><stop offset="1" stop-color="#94704f"/>
+    </linearGradient>
+    <linearGradient id="path" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f4eadb"/><stop offset="1" stop-color="#ecdcc4"/>
+    </linearGradient>
+    <g id="win"><rect width="16" height="20" fill="url(#glass)"/><rect x="7.2" width="1.6" height="20" fill="#f3e6d2"/><path d="M2,17 L9,3" stroke="#fff" stroke-width="1.4" opacity="0.4"/><rect x="-1.5" y="19.5" width="19" height="2.4" fill="#dfc7a6"/></g>
+    <g id="orange"><circle r="3.2" fill="#f0a24f"/><circle cx="-1" cy="-1" r="1" fill="#f8c98a"/></g>
+    <g id="apple"><circle r="3.2" fill="#df6a55"/><circle cx="-1" cy="-1" r="0.9" fill="#f2a593"/></g>
+    <g id="bush"><ellipse rx="13" ry="6.5" fill="#a9cb8e"/><ellipse cx="-5" cy="-3" rx="6.5" ry="4.2" fill="#bcd8a2"/><ellipse cx="5.6" cy="-2" rx="5.6" ry="3.8" fill="#b4d39a"/></g>
+  </defs>
+
+  <g mask="url(#fade)">
+    <!-- 天空 -->
+    <rect width="400" height="260" fill="url(#sky)"/>
+    <g filter="url(#soft2)" fill="#ffffff" opacity="0.8">
+      <ellipse cx="322" cy="28" rx="24" ry="6"/><ellipse cx="337" cy="24" rx="13" ry="6"/>
+    </g>
+    <!-- 马路对面的草地 -->
+    <rect x="0" y="128" width="400" height="26" fill="url(#far)"/>
+
+    <g filter="url(#wc)">
+      <!-- 学校后方偏右：公园的树 -->
+      <g fill="#b9d6a0">
+        <circle cx="236" cy="88" r="20"/><circle cx="272" cy="72" r="24"/><circle cx="312" cy="70" r="24"/><circle cx="350" cy="80" r="22"/><circle cx="386" cy="88" r="22"/>
+      </g>
+      <g fill="#a6c98b">
+        <circle cx="254" cy="90" r="15"/><circle cx="292" cy="84" r="17"/><circle cx="332" cy="88" r="16"/><circle cx="370" cy="96" r="16"/>
+      </g>
+      <g fill="#cfe3b8" opacity="0.8" filter="url(#soft2)"><circle cx="268" cy="64" r="9"/><circle cx="308" cy="62" r="10"/><circle cx="350" cy="72" r="8"/></g>
+      <path d="M322,110 C316,96 318,78 325,62 C332,78 334,96 328,110 Z" fill="#94bd84"/>
+
+      <!-- 马路对面、学校后方偏左：我家（门朝着学校和观众） -->
+      <rect x="30" y="112" width="64" height="38" fill="url(#hwall)"/>
+      <rect x="42" y="90" width="7" height="14" fill="#d29373"/><rect x="40.6" y="88" width="9.8" height="3" fill="#c98463"/>
+      <path d="M22,114 L62,88 L102,114 Z" fill="url(#roof)"/>
+      <path d="M22,114 L102,114 L102,117 L22,117 Z" fill="#bf7653"/>
+      <circle cx="62" cy="104" r="3.6" fill="url(#glass)" stroke="#f3e6d2" stroke-width="1.1"/>
+      <rect x="55" y="127" width="15" height="23" fill="#ead2b2"/>
+      <rect x="57" y="129" width="11" height="21" rx="0.8" fill="#8fb3a8"/>
+      <rect x="59" y="131.5" width="7" height="5" fill="#cfe1e0"/>
+      <circle cx="66" cy="141" r="0.9" fill="#e9d29a"/>
+      <rect x="36" y="124" width="14" height="12" fill="url(#glass)"/><rect x="42.4" y="124" width="1.2" height="12" fill="#f3e6d2"/>
+      <rect x="75" y="124" width="14" height="12" fill="url(#glass)"/><rect x="81.4" y="124" width="1.2" height="12" fill="#f3e6d2"/>
+      <path d="M35,136 L51,136 L50,140 L36,140 Z" fill="#c98b62"/><g fill="#f2a59c"><circle cx="39" cy="135" r="1.2"/><circle cx="46" cy="135" r="1.2"/></g>
+      <path d="M74,136 L90,136 L89,140 L75,140 Z" fill="#c98b62"/><g fill="#f4cf6e"><circle cx="78" cy="135" r="1.2"/><circle cx="85" cy="135" r="1.2"/></g>
+      <rect x="28" y="148" width="68" height="3" fill="#dcc3a2"/>
+      <!-- 家旁边的小树 -->
+      <path d="M108,152 C110,140 109,132 110,124 L114,124 C114,132 113,140 116,152 Z" fill="url(#trunk)"/>
+      <g fill="#9fc483"><circle cx="112" cy="112" r="13"/><circle cx="102" cy="120" r="8"/><circle cx="122" cy="120" r="8"/></g>
+      <circle cx="108" cy="108" r="6" fill="#b4d598"/>
+      <!-- 家门口的小路接到斑马线 -->
+      <path d="M58,150 L67,150 L70,155 L55,155 Z" fill="#f1e6d4"/>
+
+      <!-- 马路 -->
+      <rect x="0" y="154" width="400" height="2" fill="#d7c8b1"/>
+      <rect x="0" y="156" width="400" height="22" fill="url(#road)"/>
+      <g fill="#f8f5ef" opacity="0.95">
+        <path d="M48,157 L53,157 L52,177 L46.6,177 Z"/><path d="M57,157 L62,157 L61.6,177 L56,177 Z"/><path d="M66,157 L71,157 L71,177 L65.4,177 Z"/><path d="M75,157 L80,157 L80.6,177 L74.8,177 Z"/>
+      </g>
+      <g stroke="#ebe6dc" stroke-width="1.4" stroke-dasharray="10 9"><line x1="0" y1="167" x2="40" y2="167"/><line x1="88" y1="167" x2="140" y2="167"/></g>
+      <rect x="0" y="178" width="400" height="2.4" fill="#d7c8b1"/>
+      <!-- 近处：学校前的人行道和院子 -->
+      <rect x="0" y="180" width="400" height="80" fill="url(#yard)"/>
+      <g stroke="#dcc7a8" stroke-width="0.8" opacity="0.6"><line x1="0" y1="190" x2="400" y2="190"/><line x1="40" y1="180" x2="38" y2="190"/><line x1="100" y1="180" x2="98" y2="190"/></g>
+
+      <!-- 学校（近处中间，正面朝观众） -->
+      <rect x="120" y="96" width="62" height="112" fill="url(#swall)"/>
+      <rect x="238" y="96" width="62" height="112" fill="url(#swall)"/>
+      <rect x="116" y="90" width="70" height="7" rx="1" fill="#e3c9a8"/>
+      <rect x="234" y="90" width="70" height="7" rx="1" fill="#e3c9a8"/>
+      <g fill="#e6cfb0"><rect x="120" y="150" width="62" height="2.4"/><rect x="238" y="150" width="62" height="2.4"/></g>
+      <rect x="182" y="74" width="56" height="134" fill="url(#twall)"/>
+      <path d="M176,76 L210,56 L244,76 Z" fill="url(#roof)"/>
+      <rect x="176" y="74" width="68" height="5" rx="1" fill="#cf825d"/>
+      <!-- 钟（不画数字） -->
+      <circle cx="210" cy="94" r="10" fill="#fbf6ec" stroke="#cfae86" stroke-width="2"/>
+      <g fill="#cdb69a"><circle cx="210" cy="86.4" r="0.8"/><circle cx="217.6" cy="94" r="0.8"/><circle cx="210" cy="101.6" r="0.8"/><circle cx="202.4" cy="94" r="0.8"/></g>
+      <g stroke="#8a7562" stroke-linecap="round"><line x1="210" y1="94" x2="210" y2="87.6" stroke-width="1"/><line x1="210" y1="94" x2="214.2" y2="96.4" stroke-width="1.6"/></g>
+      <g>
+        <use href="#win" x="128" y="108"/><use href="#win" x="156" y="108"/><use href="#win" x="128" y="160"/><use href="#win" x="156" y="160"/>
+        <use href="#win" x="246" y="108"/><use href="#win" x="274" y="108"/><use href="#win" x="246" y="160"/><use href="#win" x="274" y="160"/>
+        <rect x="194" y="114" width="32" height="20" fill="url(#glass)"/><rect x="209.2" y="114" width="1.6" height="20" fill="#f3e6d2"/><rect x="192" y="133.5" width="36" height="2.4" fill="#d9bf9c"/>
+      </g>
+      <!-- 大门 -->
+      <rect x="192" y="170" width="36" height="38" fill="#bcd3d8"/>
+      <rect x="209.2" y="170" width="1.6" height="38" fill="#eadbc4"/>
+      <path d="M196,204 L204,178" stroke="#fff" stroke-width="1.4" opacity="0.4"/>
+      <rect x="184" y="164" width="52" height="6" rx="1.5" fill="#cf8a63"/>
+      <rect x="116" y="204" width="188" height="6" fill="#dcc3a2"/>
+      <rect x="186" y="208" width="48" height="4" fill="#e9dccb"/><rect x="180" y="212" width="60" height="4" fill="#e2d2bd"/>
+      <!-- 校门口的灌木 -->
+      <use href="#bush" x="138" y="212"/><use href="#bush" x="166" y="213"/><use href="#bush" x="256" y="213"/><use href="#bush" x="284" y="212"/>
+      <!-- 通往校门的路 -->
+      <path d="M182,216 L238,216 L270,262 L150,262 Z" fill="url(#path)"/>
+      <g stroke="#e2d0b4" stroke-width="0.8" opacity="0.8"><line x1="176" y1="228" x2="246" y2="228"/><line x1="166" y1="244" x2="256" y2="244"/></g>
+
+      <!-- 学校旁边紧挨着的小商店 -->
+      <rect x="302" y="128" width="104" height="80" fill="#f3e3cb"/>
+      <rect x="300" y="124" width="106" height="6" rx="1" fill="#dcc0a0"/>
+      <rect x="308" y="133" width="98" height="11" rx="1.5" fill="#9cbfae"/>
+      <path d="M304,146 L406,146 L406,157 L304,157 Z" fill="#f6ecdc"/>
+      <path d="M304,146 L314,146 L314,157 L304,157 Z M324,146 L334,146 L334,157 L324,157 Z M344,146 L354,146 L354,157 L344,157 Z M364,146 L374,146 L374,157 L364,157 Z M384,146 L394,146 L394,157 L384,157 Z" fill="#df8f6c"/>
+      <path d="M304,157 C307,160 311,160 314,157 C317,160 321,160 324,157 C327,160 331,160 334,157 C337,160 341,160 344,157 C347,160 351,160 354,157 C357,160 361,160 364,157 C367,160 371,160 374,157 C377,160 381,160 384,157 C387,160 391,160 394,157 C397,160 401,160 404,157 Z" fill="#e9b394"/>
+      <rect x="310" y="164" width="44" height="26" fill="url(#glass)"/>
+      <rect x="364" y="164" width="22" height="44" fill="#c9dde0"/><rect x="374.4" y="164" width="1.2" height="44" fill="#efe2cf"/>
+      <rect x="300" y="204" width="106" height="6" fill="#dcc3a2"/>
+      <!-- 店门口的水果筐 -->
+      <path d="M308,196 L336,196 L334,208 L310,208 Z" fill="#c99d74"/>
+      <g><use href="#orange" x="313.5" y="194"/><use href="#orange" x="320" y="193.4"/><use href="#orange" x="326.5" y="194"/><use href="#orange" x="333" y="194"/><use href="#orange" x="317" y="190.4"/><use href="#orange" x="323.4" y="189.8"/><use href="#orange" x="329.8" y="190.4"/></g>
+      <path d="M338,198 L358,198 L356.5,208 L339.5,208 Z" fill="#c99d74"/>
+      <g><use href="#apple" x="343" y="196"/><use href="#apple" x="348.5" y="195.4"/><use href="#apple" x="354" y="196"/><use href="#apple" x="345.8" y="192.4"/><use href="#apple" x="351.4" y="192.4"/></g>
+
+      <!-- 近处左边：人行道上的花坛 -->
+      <ellipse cx="62" cy="222" rx="36" ry="8" fill="#d8c3a3"/>
+      <ellipse cx="62" cy="220" rx="32" ry="6.4" fill="#a9cb8c"/>
+      <g fill="#f2a59c"><circle cx="42" cy="218" r="2"/><circle cx="58" cy="216" r="2"/><circle cx="76" cy="218" r="2"/></g>
+      <g fill="#f4cf6e"><circle cx="50" cy="220" r="2"/><circle cx="68" cy="219" r="2"/><circle cx="84" cy="221" r="1.8"/></g>
+      <g fill="#ffffff"><circle cx="36" cy="221" r="1.7"/><circle cx="62" cy="221" r="1.7"/><circle cx="88" cy="218" r="1.6"/></g>
+    </g>
+
+    <!-- 地面阴影 -->
+    <g filter="url(#soft2)" opacity="0.18" fill="#8a6a4a">
+      <ellipse cx="62" cy="151" rx="38" ry="2.4"/><ellipse cx="112" cy="152.5" rx="9" ry="1.6"/>
+      <ellipse cx="210" cy="217" rx="98" ry="3.4"/><ellipse cx="354" cy="211" rx="54" ry="2.6"/><ellipse cx="62" cy="229" rx="36" ry="3"/>
+    </g>
+    <!-- 纸纹 -->
+    <rect width="400" height="260" filter="url(#grain)"/>
+  </g>
+</svg>

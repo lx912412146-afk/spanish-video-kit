@@ -1,0 +1,137 @@
+{
+ "id": "daily_b2_21",
+ "level": "B2",
+ "no": 21,
+ "title_es": "Los huertos urbanos",
+ "title_zh": "城市菜园",
+ "slogan": "每日一读 积少成多",
+ "voice": "qwen3_M1F5_25",
+ "_说明": "西班牙语每日一读 B2 第 21 篇。原创短文。语法：过去未完成时（había、se conocían）、简单过去时（propusimos）、被动态（fue aprobada）、关系从句里的现在虚拟式（quien esté por allí）、现在完成时（han aprendido）、过去虚拟式 + 条件式的假设句（Si … se transformara …, … ganarían，自复被动）；连接语 no obstante、de hecho、además。9 句，132 词。第一人称叙述者为男性（Vuelvo a casa cansado）。solar 在这里是名词“（城市里的）空地”，不是形容词“太阳的”；bancales de madera 是用木框围起来的菜畦，cuatro bancales、la regadera verde 和插图里的木框菜畦、浇水壶对应，第 1 句 Entre los edificios 对应菜园四周的楼房；de nada 用在否定句里是“根本（不）”，no se conocían de nada 译作“素不相识”；ganar en 是“在……方面有所增益”，译文拆成“更加健康”“更加和睦”。词汇表收第 2 句的 propuesta（提议）；标题词 huertos urbanos 在第 6 句原样出现，排在词汇表最前。第 2 句写成 varios vecinos y yo propusimos，避免名词后面紧跟第一人称动词被识别成第三人称；第 4 句 quien esté por allí 加了 por，避免 esté 和 allí 元音连读。第 3 句 lechuga, habas y perejil 是名词列举，lechuga 后的逗号不停顿，habas 放在 y 前，避开逗号前和句末的复数词尾；第 2 句 y 前的逗号隔开两个分句，第 6 句分号后的 no obstante 是连接语，都照常停顿。",
+ "no_pause_commas": {
+  "3": [
+   {
+    "after": "lechuga,",
+    "why": "列举：lechuga, habas y perejil（A, B y C）"
+   }
+  ]
+ },
+ "vocab": [
+  [
+   "huerto urbano",
+   "城市菜园",
+   "huertos urbanos"
+  ],
+  [
+   "solar",
+   "空地",
+   "solar"
+  ],
+  [
+   "propuesta",
+   "提议",
+   "propuesta"
+  ],
+  [
+   "bancal",
+   "菜畦",
+   "bancales"
+  ],
+  [
+   "haba",
+   "蚕豆",
+   "habas"
+  ],
+  [
+   "perejil",
+   "欧芹",
+   "perejil"
+  ],
+  [
+   "parcela",
+   "小块地",
+   "parcela"
+  ],
+  [
+   "regadera",
+   "浇水壶",
+   "regadera"
+  ],
+  [
+   "charlar",
+   "闲聊",
+   "charlo"
+  ],
+  [
+   "a primera vista",
+   "乍一看",
+   "A primera vista"
+  ],
+  [
+   "pasatiempo",
+   "消遣",
+   "pasatiempo"
+  ],
+  [
+   "ir más allá de",
+   "超出",
+   "va más allá de"
+  ],
+  [
+   "cosecha",
+   "收成",
+   "cosecha"
+  ],
+  [
+   "repartirse",
+   "分担",
+   "repartirse"
+  ],
+  [
+   "convivencia",
+   "邻里和睦",
+   "convivencia"
+  ]
+ ],
+ "paras": [
+  [
+   {
+    "es": "Entre los edificios de mi barrio había un solar abandonado y lleno de basura.",
+    "zh": "我们街区的几栋楼之间，曾经有一块废弃的空地，上面堆满了垃圾。"
+   },
+   {
+    "es": "La primavera pasada, varios vecinos y yo propusimos convertirlo en un huerto, y la propuesta fue aprobada.",
+    "zh": "去年春天，我和几位邻居提议把它改造成一个菜园，这个提议获得了批准。"
+   },
+   {
+    "es": "Hoy hay cuatro bancales de madera donde crecen lechuga, habas y perejil.",
+    "zh": "如今，这里有四个木框菜畦，种着生菜、蚕豆和欧芹。"
+   },
+   {
+    "es": "Cada tarde riego mi parcela con la regadera verde y charlo con quien esté por allí.",
+    "zh": "每天下午，我都用那只绿色的浇水壶给自己的那一小块地浇水，再和在场的人聊聊天。"
+   },
+   {
+    "es": "Vuelvo a casa cansado, pero con la sensación de formar parte del barrio.",
+    "zh": "回家时我虽然很累，却觉得自己真正成了街区的一员。"
+   }
+  ],
+  [
+   {
+    "es": "A primera vista, los huertos urbanos parecen un pasatiempo; no obstante, su valor va más allá de la cosecha.",
+    "zh": "乍一看，城市菜园似乎只是一种消遣；然而，它们的价值远不止于收成。"
+   },
+   {
+    "es": "De hecho, vecinos que no se conocían de nada han aprendido a repartirse el trabajo.",
+    "zh": "事实上，原本素不相识的邻居们已经学会了分担活计。"
+   },
+   {
+    "es": "Además, los niños descubren de dónde viene lo que comen.",
+    "zh": "此外，孩子们也能知道自己吃的东西是从哪里来的。"
+   },
+   {
+    "es": "Si cada solar abandonado se transformara en un huerto, las ciudades ganarían en salud y convivencia.",
+    "zh": "如果每一块废弃的空地都能变成菜园，城市就会更加健康，邻里也会更加和睦。"
+   }
+  ]
+ ]
+}

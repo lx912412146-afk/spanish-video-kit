@@ -1,0 +1,141 @@
+{
+ "id": "daily_b2_22",
+ "level": "B2",
+ "no": 22,
+ "title_es": "Comer productos de temporada",
+ "title_zh": "吃应季的食物",
+ "slogan": "每日一读 积少成多",
+ "voice": "qwen3_M1F5_25",
+ "_说明": "西班牙语每日一读 B2 第 22 篇。原创短文。语法：过去未完成时（había）、简单过去时（pedí、me miró、me sentí）、como si + 过去完成虚拟式（como si le hubiera pedido）、自复被动（se recogen）、现在完成时（nos hemos acostumbrado）、soler + 原形（suelen ser）、名词化（el placer de esperar）；连接语 sin embargo、además、no obstante、por lo tanto。9 句，131 词。第一人称叙述者为男性（me sentí decepcionado）。人名只有曼努埃尔（Manuel），是水果蔬菜摊的摊主（dueño），不用 dependiente 一类的词。hacer la compra 译作“买菜”；lo que da la tierra 的 dar 是“出产”；第 3 句的番茄、青椒、橙子、南瓜装在一个个箱子里，第 4 句 una pequeña pizarra, todavía en blanco 对应插图里那块空白的小黑板（只说还没写字，不写价格）；recién traídas 和最近的 calabazas 配合，用阴性复数；medio mundo 是夸张说法“大半个世界”，译作“绕过大半个地球”；la época del año 译作“一年四季”；en su punto 是“恰到火候、正当成熟”，se recogen en su punto 译作“在最成熟的时候采摘”。标题词 de temporada 在第 6 句 productos de temporada 里原样出现，排在词汇表最前。第 6 句原想用 me quedé algo decepcionado，quedé 和 algo 元音连读，改为 me sentí decepcionado；句末原为 se recogen maduros，为避开句末的复数词尾，改为 se recogen en su punto。第 3 句 tomates, pimientos verdes, naranjas y calabazas 是名词列举（A, B, C y D），tomates、verdes 后的两个逗号不停顿；第 4 句 todavía en blanco 前的逗号隔开补充成分，第 5 句 y 前的逗号隔开两个分句，都照常停顿。审校改动：第 6 句译文“起初我有点失望”改为“起初我感到失望”，原文 me sentí decepcionado 没有“有点”的意思（这是 me quedé algo decepcionado 那一稿留下的），西语没改。",
+ "no_pause_commas": {
+  "3": [
+   {
+    "after": "tomates,",
+    "why": "列举：tomates, pimientos verdes, naranjas y calabazas（A, B, C y D）"
+   },
+   {
+    "after": "verdes,",
+    "why": "同一个列举：pimientos verdes, naranjas y calabazas"
+   }
+  ]
+ },
+ "vocab": [
+  [
+   "de temporada",
+   "应季的",
+   "de temporada"
+  ],
+  [
+   "hacer la compra",
+   "买菜",
+   "hago la compra"
+  ],
+  [
+   "puesto",
+   "摊位",
+   "puesto"
+  ],
+  [
+   "dar",
+   "出产",
+   "da"
+  ],
+  [
+   "pimiento",
+   "青椒",
+   "pimientos"
+  ],
+  [
+   "calabaza",
+   "南瓜",
+   "calabazas"
+  ],
+  [
+   "recién",
+   "刚刚",
+   "recién"
+  ],
+  [
+   "pizarra",
+   "小黑板",
+   "pizarra"
+  ],
+  [
+   "en blanco",
+   "空白的",
+   "en blanco"
+  ],
+  [
+   "decepcionado",
+   "失望的",
+   "decepcionado"
+  ],
+  [
+   "recoger",
+   "采摘",
+   "recogen"
+  ],
+  [
+   "medio mundo",
+   "大半个世界",
+   "medio mundo"
+  ],
+  [
+   "acostumbrarse",
+   "习惯",
+   "acostumbrado"
+  ],
+  [
+   "época",
+   "时节",
+   "época"
+  ],
+  [
+   "devolver",
+   "找回，归还",
+   "devuelve"
+  ]
+ ],
+ "paras": [
+  [
+   {
+    "es": "Los sábados hago la compra en un puesto del mercado.",
+    "zh": "每个星期六，我都在市场上的一个摊位买菜。"
+   },
+   {
+    "es": "Su dueño, Manuel, solo vende lo que da la tierra en cada estación.",
+    "zh": "摊主曼努埃尔只卖每个季节地里出产的东西。"
+   },
+   {
+    "es": "Esta mañana había cajas de tomates, pimientos verdes, naranjas y calabazas recién traídas del campo.",
+    "zh": "今天早上，摊位上摆着一箱箱刚从地里运来的番茄、青椒、橙子和南瓜。"
+   },
+   {
+    "es": "Junto a las cajas había una pequeña pizarra, todavía en blanco.",
+    "zh": "箱子旁边立着一块小黑板，上面还什么都没写。"
+   },
+   {
+    "es": "Una vez le pedí fresas en invierno, y me miró como si le hubiera pedido algo imposible.",
+    "zh": "有一次，我冬天向他买草莓，他看着我，好像我提了什么不可能的要求。"
+   }
+  ],
+  [
+   {
+    "es": "Al principio me sentí decepcionado; sin embargo, los productos de temporada saben mejor porque se recogen en su punto.",
+    "zh": "起初我感到失望；然而，应季的食物是在最成熟的时候采摘的，味道更好。"
+   },
+   {
+    "es": "Además, suelen ser más baratos y no recorren medio mundo para llegar a nuestra mesa.",
+    "zh": "此外，它们通常更便宜，也不必绕过大半个地球才来到我们的餐桌上。"
+   },
+   {
+    "es": "No obstante, nos hemos acostumbrado a encontrarlo todo en cualquier época del año.",
+    "zh": "不过，我们已经习惯了一年四季什么都能买到。"
+   },
+   {
+    "es": "Por lo tanto, seguir el calendario de la tierra exige paciencia, pero nos devuelve el placer de esperar.",
+    "zh": "因此，顺应土地的时令需要耐心，但它会让我们重新找回等待的乐趣。"
+   }
+  ]
+ ]
+}

@@ -1,0 +1,62 @@
+[
+ {
+  "text": "我去买东西。",
+  "ok": true,
+  "asr": "我去买东西",
+  "seed": 1234,
+  "same_seed_as_before": false,
+  "asr_same_as_before": null,
+  "len_now": 1.26,
+  "len_before": null
+ },
+ {
+  "text": "下午我去商店买东西。",
+  "ok": true,
+  "asr": "下午我去商店买东西",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 2.3,
+  "len_before": 2.3
+ },
+ {
+  "text": "我想买水和水果。",
+  "ok": true,
+  "asr": "我想买水和水果",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 2.0,
+  "len_before": 2.0
+ },
+ {
+  "text": "商店里有很多人。",
+  "ok": true,
+  "asr": "商店里有很多人",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.9,
+  "len_before": 1.9
+ },
+ {
+  "text": "我买了两瓶水。",
+  "ok": true,
+  "asr": "我买了两瓶水",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.52,
+  "len_before": 1.52
+ },
+ {
+  "text": "然后我回家看书。",
+  "ok": true,
+  "asr": "然后我回家看书",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 2.119,
+  "len_before": 2.119
+ }
+]

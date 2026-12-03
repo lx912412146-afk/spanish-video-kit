@@ -1,0 +1,137 @@
+{
+ "id": "daily_c1_29",
+ "level": "C1",
+ "no": 29,
+ "title_es": "El patrimonio inmaterial",
+ "title_zh": "非物质文化遗产",
+ "slogan": "每日一读 积少成多",
+ "voice": "qwen3_M1F5_25",
+ "_说明": "西班牙语每日一读 C1 第 29 篇。原创短文。主要语法：简单过去时 bailó 与现在时对照，宾语前置加复指代词（ese gesto no lo enseña ningún libro），caber 的对照（caben…no cabe），carecer de，过去虚拟式条件句（si una generación dejara de…, se perdería…），a medida que，将来时（quedará），lo importante es que + 现在虚拟式（sepan）。8 句，141 词。第一人称叙述者是男性，没有用到需要变性的形容词。特别判断：第 1 句 una guitarra, unas castañuelas, un abanico abierto y un mantón bordado 是名词列举，guitarra、castañuelas 后的逗号不停顿，已登记；tía 和 madera 后的逗号隔开地点状语，照常停顿。全篇不点名具体的艺术形式和机构，也不写名录和年份。第 2 句 media vida 是“大半辈子”，不是数字。第 3 句在 comprendo 前加主语 yo，免得前面的 abre（主语是姑姑）让识别按第三人称补全。第 7 句不写 se renueva a medida que，renueva 的词尾 a 和介词 a 会并成一个音，改为 la tradición, a medida que se hereda, se renueva。第 4 句 ninguna 指 vitrina。第 5 句 el cuerpo 指践行者的手势、嗓音和舞步，译作“身体”。patrimonio 第一批 c1_06 已收过，但它是本篇标题的核心词，仍收在最前；inmaterial 是同源词，没有收。tía 译作“姑姑”。插图里木桌上的吉他、响板、打开的折扇和绣花披肩对应第 1、3 句。",
+ "no_pause_commas": {
+  "1": [
+   {
+    "after": "guitarra,",
+    "why": "列举：una guitarra, unas castañuelas, un abanico abierto y un mantón bordado（A, B, C y D）"
+   },
+   {
+    "after": "castañuelas,",
+    "why": "列举：una guitarra, unas castañuelas, un abanico abierto y un mantón bordado（A, B, C y D）"
+   }
+  ]
+ },
+ "vocab": [
+  [
+   "patrimonio",
+   "遗产",
+   "patrimonio"
+  ],
+  [
+   "castañuela",
+   "响板",
+   "castañuelas"
+  ],
+  [
+   "abanico",
+   "扇子",
+   "abanico"
+  ],
+  [
+   "mantón",
+   "披肩",
+   "mantón"
+  ],
+  [
+   "bordado",
+   "绣花的",
+   "bordado"
+  ],
+  [
+   "golpe de muñeca",
+   "手腕一抖",
+   "golpe de muñeca"
+  ],
+  [
+   "caber",
+   "容得下",
+   "caben"
+  ],
+  [
+   "vitrina",
+   "玻璃柜",
+   "vitrina"
+  ],
+  [
+   "carecer de",
+   "缺乏",
+   "carece de"
+  ],
+  [
+   "soporte",
+   "载体",
+   "soporte"
+  ],
+  [
+   "sin remedio",
+   "无可挽回",
+   "sin remedio"
+  ],
+  [
+   "intérprete",
+   "表演者",
+   "intérprete"
+  ],
+  [
+   "sello",
+   "印记",
+   "sello"
+  ],
+  [
+   "a medida que",
+   "随着",
+   "a medida que"
+  ],
+  [
+   "para entonces",
+   "到那时",
+   "para entonces"
+  ]
+ ],
+ "paras": [
+  [
+   {
+    "es": "En casa de mi tía, sobre una mesa de madera, hay una guitarra, unas castañuelas, un abanico abierto y un mantón bordado.",
+    "zh": "姑姑家的一张木桌上，放着一把吉他、一副响板、一把打开的折扇和一条绣花披肩。"
+   },
+   {
+    "es": "Ella bailó media vida en las fiestas del pueblo, y hoy transmite su saber a las niñas del barrio.",
+    "zh": "大半辈子里，镇上每逢节庆她都去跳舞；如今，她把这门技艺传授给街坊的女孩们。"
+   },
+   {
+    "es": "Cuando abre el abanico con un golpe de muñeca, yo comprendo que ese gesto no lo enseña ningún libro.",
+    "zh": "看她手腕一抖便把折扇打开，我明白，这样的动作是任何书本都教不会的。"
+   }
+  ],
+  [
+   {
+    "es": "Estos objetos caben en una vitrina, pero lo que les da sentido no cabe en ninguna.",
+    "zh": "这些物件放得进玻璃柜，可赋予它们意义的东西，却没有哪个玻璃柜装得下。"
+   },
+   {
+    "es": "El patrimonio inmaterial carece de soporte físico: su único archivo es el cuerpo de quien lo practica.",
+    "zh": "非物质文化遗产没有实物载体：它唯一的档案，就是践行者的身体。"
+   },
+   {
+    "es": "Por eso es tan frágil: si una generación dejara de transmitirlo, se perdería sin remedio.",
+    "zh": "正因如此，它才如此脆弱：倘若有一代人不再传承，它便会无可挽回地失传。"
+   },
+   {
+    "es": "Además, cada intérprete deja su propio sello, y la tradición, a medida que se hereda, se renueva.",
+    "zh": "此外，每一位表演者都会留下自己的印记，传统就这样在代代相承中不断更新。"
+   },
+   {
+    "es": "Algún día el abanico quedará quieto; lo importante es que, para entonces, otras manos sepan abrirlo.",
+    "zh": "总有一天，这把折扇会静静地搁在那里；重要的是，到那时，有另一双手懂得把它打开。"
+   }
+  ]
+ ]
+}

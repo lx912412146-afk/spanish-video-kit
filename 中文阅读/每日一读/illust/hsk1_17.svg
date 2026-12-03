@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 400 260" width="400" height="260">
+  <!-- 原创插图：门口长凳上打开的书包，里面两本书、三个本子、一支笔，侧袋里一瓶水（水彩风格，纯 SVG 手绘，无外部素材） -->
+  <defs>
+    <filter id="wc" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="7" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="3.2" xChannelSelector="R" yChannelSelector="G" result="d"/>
+      <feGaussianBlur in="d" stdDeviation="0.35"/>
+    </filter>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="5"/></filter>
+    <filter id="soft2" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="2"/></filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3" result="g"/>
+      <feColorMatrix in="g" type="matrix" values="0 0 0 0 0.45  0 0 0 0 0.38  0 0 0 0 0.3  0 0 0 0.09 0"/>
+    </filter>
+    <filter id="edge" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="5"/></filter>
+    <mask id="fade" maskUnits="userSpaceOnUse" x="0" y="0" width="400" height="260">
+      <rect x="7" y="7" width="386" height="246" rx="4" fill="#fff" filter="url(#edge)"/>
+    </mask>
+    <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbf3e6"/><stop offset="0.6" stop-color="#f8e9d6"/><stop offset="1" stop-color="#f4dfc8"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ead2b4"/><stop offset="1" stop-color="#e2c4a2"/>
+    </linearGradient>
+    <linearGradient id="door" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#d9b68c"/><stop offset="0.5" stop-color="#e3c39c"/><stop offset="1" stop-color="#d2ad82"/>
+    </linearGradient>
+    <linearGradient id="bag" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#d9826a"/><stop offset="0.42" stop-color="#eaa088"/><stop offset="1" stop-color="#cf785f"/>
+    </linearGradient>
+    <linearGradient id="pocket" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f2b9a3"/><stop offset="1" stop-color="#e9a68d"/>
+    </linearGradient>
+    <linearGradient id="bottle" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#bcdde2"/><stop offset="0.45" stop-color="#e2f1f2"/><stop offset="1" stop-color="#acd1d7"/>
+    </linearGradient>
+    <linearGradient id="bench" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e2c29c"/><stop offset="1" stop-color="#d0aa80"/>
+    </linearGradient>
+    <linearGradient id="pot" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#d4835c"/><stop offset="0.45" stop-color="#e59b74"/><stop offset="1" stop-color="#c8734d"/>
+    </linearGradient>
+    <path id="bleaf" d="M0,0 C3,-6 10,-7 13,0 C10,6 3,6 0,0 Z"/>
+  </defs>
+
+  <g mask="url(#fade)">
+    <!-- 墙面和地板 -->
+    <rect width="400" height="260" fill="url(#wall)"/>
+    <rect x="0" y="214" width="400" height="46" fill="url(#floor)"/>
+    <g stroke="#d7b893" stroke-width="0.8" opacity="0.7">
+      <line x1="0" y1="230" x2="400" y2="230"/><line x1="0" y1="246" x2="400" y2="246"/>
+      <line x1="50" y1="214" x2="47" y2="230"/><line x1="250" y1="230" x2="247" y2="246"/><line x1="130" y1="246" x2="128" y2="260"/>
+    </g>
+    <rect x="0" y="211" width="400" height="4" fill="#e7cfb0"/>
+
+    <g filter="url(#wc)">
+      <!-- 右边的大门 -->
+      <rect x="296" y="46" width="84" height="168" fill="#ead2b2"/>
+      <rect x="302" y="52" width="72" height="162" fill="url(#door)"/>
+      <g fill="none" stroke="#c49a70" stroke-width="1.3"><rect x="310" y="62" width="56" height="58" rx="2"/><rect x="310" y="130" width="56" height="74" rx="2"/></g>
+      <circle cx="312" cy="138" r="3.2" fill="#e8c46e"/><rect x="309" y="140" width="6" height="2" rx="1" fill="#d6ae58"/>
+      <!-- 门边墙上的挂钩 -->
+      <rect x="236" y="70" width="44" height="5" rx="2" fill="#d6b48c"/>
+      <g fill="#c9a57c"><circle cx="246" cy="78" r="2"/><circle cx="258" cy="78" r="2"/><circle cx="270" cy="78" r="2"/></g>
+
+      <!-- 左墙小搁板和绿植 -->
+      <rect x="30" y="104" width="64" height="5" rx="1.5" fill="#d6b48c"/>
+      <path d="M38,109 L43,117 M86,109 L81,117" stroke="#c9a57c" stroke-width="2"/>
+      <path d="M52,88 L68,88 L65,104 L55,104 Z" fill="url(#pot)"/><rect x="50" y="85" width="20" height="4" rx="1" fill="#e09a70"/>
+      <g fill="#79b062">
+        <use href="#bleaf" transform="translate(60,85) rotate(-90) scale(0.95)"/><use href="#bleaf" transform="translate(59,84) rotate(-130) scale(0.9)"/>
+        <use href="#bleaf" transform="translate(61,84) rotate(-50) scale(0.9)"/><use href="#bleaf" transform="translate(57,86) rotate(-165) scale(0.8)"/><use href="#bleaf" transform="translate(63,86) rotate(-15) scale(0.8)"/>
+      </g>
+
+      <!-- 长凳 -->
+      <rect x="70" y="186" width="7" height="28" fill="#c49a70"/><rect x="274" y="186" width="7" height="28" fill="#c49a70"/>
+      <rect x="62" y="178" width="226" height="9" rx="2" fill="url(#bench)"/>
+      <path d="M63,179 L287,179" stroke="#efd8b8" stroke-width="1.4"/>
+      <rect x="70" y="187" width="211" height="4" fill="#bd936a" opacity="0.7"/>
+
+      <!-- 书包：背板（里面露出来） -->
+      <path d="M150,90 C150,80 180,80 180,90" stroke="#b9664e" stroke-width="4" fill="none" stroke-linecap="round"/>
+      <path d="M112,180 L113,106 C113,96 124,90 140,90 L190,90 C206,90 217,96 217,106 L218,180 Z" fill="#c9715a"/>
+      <path d="M118,120 C130,108 200,108 212,120 L212,128 L118,128 Z" fill="#a8604c"/>
+
+      <!-- 两本书（厚）：蓝色、绿色 -->
+      <rect x="124" y="74" width="16" height="50" rx="1" fill="#7fa6c4"/>
+      <rect x="124" y="74" width="16" height="3" fill="#f4eee2"/><rect x="124" y="74" width="16" height="3" fill="none" stroke="#6f94b2" stroke-width="0.6"/>
+      <rect x="124" y="84" width="16" height="2.4" fill="#e8c46e"/><rect x="124" y="104" width="16" height="2.4" fill="#e8c46e"/>
+      <rect x="142" y="80" width="15" height="44" rx="1" fill="#8fb98a"/>
+      <rect x="142" y="80" width="15" height="3" fill="#f4eee2"/><rect x="142" y="80" width="15" height="3" fill="none" stroke="#7aa576" stroke-width="0.6"/>
+      <rect x="142" y="90" width="15" height="2.4" fill="#f4eee2" opacity="0.8"/>
+      <!-- 三个本子（薄）：黄、粉、浅蓝 -->
+      <rect x="160" y="88" width="6" height="36" rx="0.8" fill="#f0d28a"/><rect x="160" y="88" width="6" height="1.8" fill="#fbf4e4"/>
+      <rect x="168" y="85" width="6" height="39" rx="0.8" fill="#eeb1a6"/><rect x="168" y="85" width="6" height="1.8" fill="#fbf4e4"/>
+      <rect x="176" y="90" width="6" height="34" rx="0.8" fill="#a9cbe0"/><rect x="176" y="90" width="6" height="1.8" fill="#fbf4e4"/>
+      <!-- 一支笔 -->
+      <rect x="190" y="74" width="4" height="50" rx="2" fill="#6f8fb0"/>
+      <rect x="190" y="74" width="4" height="12" rx="2" fill="#5d7c9c"/>
+      <rect x="194" y="76" width="1.4" height="10" rx="0.7" fill="#c9c1b4"/>
+      <ellipse cx="192" cy="75" rx="2.2" ry="1.3" fill="#86a6c4"/>
+      <rect x="190" y="88" width="4" height="1.6" fill="#c9d6e2"/>
+
+      <!-- 书包正面：开口的布边和拉链 -->
+      <path d="M112,180 L113,122 C126,114 146,111 165,111 C184,111 204,114 217,122 L218,180 C218,183 216,184 213,184 L117,184 C114,184 112,183 112,180 Z" fill="url(#bag)"/>
+      <path d="M113,122 C126,114 146,111 165,111 C184,111 204,114 217,122" stroke="#f3c7b5" stroke-width="1.4" stroke-dasharray="2.4 1.6" fill="none"/>
+      <path d="M210,118 L214,128" stroke="#f0d08a" stroke-width="2" stroke-linecap="round"/>
+      <rect x="212" y="127" width="4" height="7" rx="1.5" fill="#f0d08a"/>
+      <!-- 前袋 -->
+      <path d="M128,182 L128,150 C128,142 140,138 165,138 C190,138 202,142 202,150 L202,182 Z" fill="url(#pocket)"/>
+      <path d="M132,150 C134,144 146,141 165,141 C184,141 196,144 198,150" stroke="#fbe1d6" stroke-width="1.3" stroke-dasharray="2.4 1.6" fill="none"/>
+      <path d="M165,141 L165,150" stroke="#f0d08a" stroke-width="2.2" stroke-linecap="round"/>
+      <rect x="163" y="149" width="4" height="7" rx="1.5" fill="#f0d08a"/>
+      <rect x="140" y="164" width="50" height="3" rx="1.5" fill="#fbe7de" opacity="0.8"/>
+      <ellipse cx="122" cy="140" rx="3.5" ry="14" fill="#fff" opacity="0.18"/>
+      <rect x="112" y="176" width="106" height="8" rx="2" fill="#c06a52"/>
+
+      <!-- 左侧袋 -->
+      <path d="M113,138 C106,138 103,142 103,148 L103,172 C103,177 106,180 111,180 L114,180 Z" fill="#c9715a"/>
+      <!-- 右侧袋里的一瓶水 -->
+      <rect x="219" y="100" width="15" height="50" rx="4" fill="url(#bottle)"/>
+      <rect x="221.5" y="93" width="10" height="8" rx="2" fill="#7fb3b4"/>
+      <rect x="219" y="116" width="15" height="10" fill="#9fcfd3" opacity="0.7"/>
+      <rect x="221.5" y="104" width="2.2" height="40" rx="1.1" fill="#fff" opacity="0.6"/>
+      <path d="M216,136 L230,136 C235,136 237,140 237,146 L237,172 C237,177 234,180 229,180 L216,180 Z" fill="#d27b62"/>
+      <path d="M218,140 L235,140" stroke="#efb9a4" stroke-width="1.2"/>
+    </g>
+
+    <!-- 阴影 -->
+    <g filter="url(#soft2)" opacity="0.18" fill="#8a6a4a">
+      <ellipse cx="170" cy="180" rx="66" ry="3"/><ellipse cx="176" cy="215" rx="118" ry="4"/>
+    </g>
+    <!-- 纸纹 -->
+    <rect width="400" height="260" filter="url(#grain)"/>
+  </g>
+</svg>

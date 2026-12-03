@@ -1,0 +1,290 @@
+{
+ "voice": "qwen3_M1F5_25_slow",
+ "file": "daily_a2_28.mp3",
+ "duration": 60.877,
+ "sentence_pause": 1.0,
+ "loudness": {
+  "integrated_lufs": -16.44,
+  "sentence_max_dev_lu": 0.33,
+  "short_term_std_lu": 0.96,
+  "short_term_std_full_lu": 0.96,
+  "peak_dbfs": -1.87,
+  "buzz_hz": 8121.1,
+  "buzz_db": 6.5,
+  "comb_db": -0.53
+ },
+ "voice_cfg": {
+  "label": "Qwen3-TTS 1.7B 克隆音色 M1F5_25，0.8 倍速、音高 +1 半音（2026-10-18 用户要求：语速慢到 0.8 倍、声音稍微高一些；合成后用 soxr 重采样 + ffmpeg atempo 处理，原始合成和 qwen3_M1F5_25 共用缓存；逗号停顿保持 0.28 秒、慢速电平改为 0.75 秒窗 ±6 dB：放慢后短时响度波动在 es02 上从 1.06 降到 0.95 LU（上限 1.0））。2026-11-10 分级阅读第二批：leveler_ladder 末尾加 0.4 秒 ±10 dB、0.3 秒 ±12 dB 两档（a2_18 加了一句以后，前三档的短时响度波动是 1.01–1.06 LU，0.4 秒 ±10 dB 降到 0.96 LU）；只有前面各档都不过才会用到，已通过的篇目结果不变",
+  "engine": "worker",
+  "python": "self",
+  "script": "qwen3tts.py",
+  "mode": "clone",
+  "model_dir": "西班牙语/models/qwen3-base",
+  "language": "spanish",
+  "seed": 1234,
+  "num_threads": 4,
+  "dtype": "float32",
+  "ref_audio": "西班牙语/配音选型/参考音色/M1F5_25.wav",
+  "lead_in": 0.5,
+  "sentence_pause": 1.0,
+  "tail": 1.2,
+  "clause_pause": 0.28,
+  "lufs": -16.0,
+  "kbps": 128,
+  "debuzz": [],
+  "tempo": 0.8,
+  "pitch_cents": 100,
+  "leveler_win": 0.5,
+  "leveler_rng": 8.0,
+  "safe_short_term": 0.97,
+  "leveler_ladder": [
+   [
+    0.75,
+    8.0
+   ],
+   [
+    0.5,
+    8.0
+   ],
+   [
+    0.4,
+    10.0
+   ],
+   [
+    0.3,
+    12.0
+   ]
+  ]
+ },
+ "sentences": [
+  {
+   "k": 1,
+   "para": 1,
+   "start": 0.5,
+   "end": 2.136,
+   "parts": [
+    [
+     0.5,
+     2.136
+    ]
+   ],
+   "segments": [
+    "Una visita al castillo."
+   ],
+   "text": "Una visita al castillo.",
+   "read": "Una visita al castillo."
+  },
+  {
+   "k": 2,
+   "para": 2,
+   "start": 3.136,
+   "end": 7.696,
+   "parts": [
+    [
+     3.136,
+     7.696
+    ]
+   ],
+   "segments": [
+    "El domingo pasado visité un castillo antiguo con mi primo Daniel."
+   ],
+   "text": "El domingo pasado visité un castillo antiguo con mi primo Daniel.",
+   "read": "El domingo pasado visité un castillo antiguo con mi primo Daniel."
+  },
+  {
+   "k": 3,
+   "para": 2,
+   "start": 8.696,
+   "end": 11.176,
+   "parts": [
+    [
+     8.696,
+     11.176
+    ]
+   ],
+   "segments": [
+    "Está en lo alto de una colina verde."
+   ],
+   "text": "Está en lo alto de una colina verde.",
+   "read": "Está en lo alto de una colina verde."
+  },
+  {
+   "k": 4,
+   "para": 2,
+   "start": 12.176,
+   "end": 17.027,
+   "parts": [
+    [
+     12.176,
+     13.387
+    ],
+    [
+     13.667,
+     17.027
+    ]
+   ],
+   "segments": [
+    "Para llegar,",
+    "subimos a pie por un camino estrecho de tierra."
+   ],
+   "text": "Para llegar, subimos a pie por un camino estrecho de tierra.",
+   "read": "Para llegar, subimos a pie por un camino estrecho de tierra."
+  },
+  {
+   "k": 5,
+   "para": 2,
+   "start": 18.027,
+   "end": 22.881,
+   "parts": [
+    [
+     18.027,
+     20.873
+    ],
+    [
+     21.153,
+     22.881
+    ]
+   ],
+   "segments": [
+    "Desde abajo el castillo parecía pequeño,",
+    "pero de cerca era enorme."
+   ],
+   "text": "Desde abajo el castillo parecía pequeño, pero de cerca era enorme.",
+   "read": "Desde abajo el castillo parecía pequeño, pero de cerca era enorme."
+  },
+  {
+   "k": 6,
+   "para": 2,
+   "start": 23.881,
+   "end": 28.371,
+   "parts": [
+    [
+     23.881,
+     28.371
+    ]
+   ],
+   "segments": [
+    "Tenía murallas de piedra muy gruesas y una torre redonda."
+   ],
+   "text": "Tenía murallas de piedra muy gruesas y una torre redonda.",
+   "read": "Tenía murallas de piedra muy gruesas y una torre redonda."
+  },
+  {
+   "k": 7,
+   "para": 3,
+   "start": 29.371,
+   "end": 34.065,
+   "parts": [
+    [
+     29.371,
+     34.065
+    ]
+   ],
+   "segments": [
+    "Dentro, una guía muy simpática nos contó la historia del castillo."
+   ],
+   "text": "Dentro, una guía muy simpática nos contó la historia del castillo.",
+   "read": "Dentro, una guía muy simpática nos contó la historia del castillo."
+  },
+  {
+   "k": 8,
+   "para": 3,
+   "start": 35.065,
+   "end": 39.915,
+   "parts": [
+    [
+     35.065,
+     36.515
+    ],
+    [
+     36.795,
+     39.915
+    ]
+   ],
+   "segments": [
+    "Hace mucho tiempo,",
+    "allí vivían un rey y su familia."
+   ],
+   "text": "Hace mucho tiempo, allí vivían un rey y su familia.",
+   "read": "Hace mucho tiempo, allí vivían un rey y su familia."
+  },
+  {
+   "k": 9,
+   "para": 3,
+   "start": 40.915,
+   "end": 44.662,
+   "parts": [
+    [
+     40.915,
+     44.662
+    ]
+   ],
+   "segments": [
+    "Después subimos a la torre por una escalera de caracol."
+   ],
+   "text": "Después subimos a la torre por una escalera de caracol.",
+   "read": "Después subimos a la torre por una escalera de caracol."
+  },
+  {
+   "k": 10,
+   "para": 3,
+   "start": 45.662,
+   "end": 50.832,
+   "parts": [
+    [
+     45.662,
+     47.832
+    ],
+    [
+     48.112,
+     50.832
+    ]
+   ],
+   "segments": [
+    "Arriba hacía mucho viento,",
+    "pero la vista del valle era preciosa."
+   ],
+   "text": "Arriba hacía mucho viento, pero la vista del valle era preciosa.",
+   "read": "Arriba hacía mucho viento, pero la vista del valle era preciosa."
+  },
+  {
+   "k": 11,
+   "para": 3,
+   "start": 51.832,
+   "end": 54.832,
+   "parts": [
+    [
+     51.832,
+     54.832
+    ]
+   ],
+   "segments": [
+    "Mi primo dijo que se sentía como un rey."
+   ],
+   "text": "Mi primo dijo que se sentía como un rey.",
+   "read": "Mi primo dijo que se sentía como un rey."
+  },
+  {
+   "k": 12,
+   "para": 3,
+   "start": 55.832,
+   "end": 59.677,
+   "parts": [
+    [
+     55.832,
+     57.07
+    ],
+    [
+     57.35,
+     59.677
+    ]
+   ],
+   "segments": [
+    "Yo no dije nada,",
+    "pero en ese momento pensé lo mismo."
+   ],
+   "text": "Yo no dije nada, pero en ese momento pensé lo mismo.",
+   "read": "Yo no dije nada, pero en ese momento pensé lo mismo."
+  }
+ ]
+}

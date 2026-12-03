@@ -1,0 +1,302 @@
+{
+ "voice": "qwen3_M1F5_25_slow",
+ "file": "daily_a1_26.mp3",
+ "duration": 61.34,
+ "sentence_pause": 1.0,
+ "loudness": {
+  "integrated_lufs": -16.5,
+  "sentence_max_dev_lu": 0.48,
+  "short_term_std_lu": 0.94,
+  "short_term_std_full_lu": 0.95,
+  "peak_dbfs": -1.76,
+  "buzz_hz": 5318.8,
+  "buzz_db": 5.0,
+  "comb_db": -0.38
+ },
+ "voice_cfg": {
+  "label": "Qwen3-TTS 1.7B 克隆音色 M1F5_25，0.8 倍速、音高 +1 半音（2026-10-18 用户要求：语速慢到 0.8 倍、声音稍微高一些；合成后用 soxr 重采样 + ffmpeg atempo 处理，原始合成和 qwen3_M1F5_25 共用缓存；逗号停顿保持 0.28 秒、慢速电平改为 0.75 秒窗 ±6 dB：放慢后短时响度波动在 es02 上从 1.06 降到 0.95 LU（上限 1.0））。2026-11-10 分级阅读第二批：leveler_ladder 末尾加 0.4 秒 ±10 dB、0.3 秒 ±12 dB 两档（a2_18 加了一句以后，前三档的短时响度波动是 1.01–1.06 LU，0.4 秒 ±10 dB 降到 0.96 LU）；只有前面各档都不过才会用到，已通过的篇目结果不变",
+  "engine": "worker",
+  "python": "self",
+  "script": "qwen3tts.py",
+  "mode": "clone",
+  "model_dir": "西班牙语/models/qwen3-base",
+  "language": "spanish",
+  "seed": 1234,
+  "num_threads": 4,
+  "dtype": "float32",
+  "ref_audio": "西班牙语/配音选型/参考音色/M1F5_25.wav",
+  "lead_in": 0.5,
+  "sentence_pause": 1.0,
+  "tail": 1.2,
+  "clause_pause": 0.28,
+  "lufs": -16.0,
+  "kbps": 128,
+  "debuzz": [],
+  "tempo": 0.8,
+  "pitch_cents": 100,
+  "leveler_win": 0.3,
+  "leveler_rng": 12.0,
+  "safe_short_term": 0.97,
+  "leveler_ladder": [
+   [
+    0.75,
+    8.0
+   ],
+   [
+    0.5,
+    8.0
+   ],
+   [
+    0.4,
+    10.0
+   ],
+   [
+    0.3,
+    12.0
+   ]
+  ]
+ },
+ "sentences": [
+  {
+   "k": 1,
+   "para": 1,
+   "start": 0.5,
+   "end": 2.229,
+   "parts": [
+    [
+     0.5,
+     2.229
+    ]
+   ],
+   "segments": [
+    "Mi deporte favorito."
+   ],
+   "text": "Mi deporte favorito.",
+   "read": "Mi deporte favorito."
+  },
+  {
+   "k": 2,
+   "para": 2,
+   "start": 3.229,
+   "end": 6.359,
+   "parts": [
+    [
+     3.229,
+     6.359
+    ]
+   ],
+   "segments": [
+    "Mi deporte favorito es el baloncesto."
+   ],
+   "text": "Mi deporte favorito es el baloncesto.",
+   "read": "Mi deporte favorito es el baloncesto."
+  },
+  {
+   "k": 3,
+   "para": 2,
+   "start": 7.359,
+   "end": 10.789,
+   "parts": [
+    [
+     7.359,
+     10.789
+    ]
+   ],
+   "segments": [
+    "Juego cada tarde en una pista cerca de mi casa."
+   ],
+   "text": "Juego cada tarde en una pista cerca de mi casa.",
+   "read": "Juego cada tarde en una pista cerca de mi casa."
+  },
+  {
+   "k": 4,
+   "para": 2,
+   "start": 11.789,
+   "end": 15.149,
+   "parts": [
+    [
+     11.789,
+     15.149
+    ]
+   ],
+   "segments": [
+    "La pista es pequeña y solo tiene una canasta."
+   ],
+   "text": "La pista es pequeña y solo tiene una canasta.",
+   "read": "La pista es pequeña y solo tiene una canasta."
+  },
+  {
+   "k": 5,
+   "para": 2,
+   "start": 16.149,
+   "end": 19.459,
+   "parts": [
+    [
+     16.149,
+     19.459
+    ]
+   ],
+   "segments": [
+    "Al lado de la pista hay un árbol muy grande."
+   ],
+   "text": "Al lado de la pista hay un árbol muy grande.",
+   "read": "Al lado de la pista hay un árbol muy grande."
+  },
+  {
+   "k": 6,
+   "para": 2,
+   "start": 20.459,
+   "end": 25.949,
+   "parts": [
+    [
+     20.459,
+     25.949
+    ]
+   ],
+   "segments": [
+    "Siempre llevo el balón, una botella de agua y mis zapatillas de baloncesto."
+   ],
+   "text": "Siempre llevo el balón, una botella de agua y mis zapatillas de baloncesto.",
+   "read": "Siempre llevo el balón, una botella de agua y mis zapatillas de baloncesto."
+  },
+  {
+   "k": 7,
+   "para": 3,
+   "start": 26.949,
+   "end": 29.919,
+   "parts": [
+    [
+     26.949,
+     29.919
+    ]
+   ],
+   "segments": [
+    "Normalmente juego con mi amigo Álvaro."
+   ],
+   "text": "Normalmente juego con mi amigo Álvaro.",
+   "read": "Normalmente juego con mi amigo Álvaro."
+  },
+  {
+   "k": 8,
+   "para": 3,
+   "start": 30.919,
+   "end": 33.729,
+   "parts": [
+    [
+     30.919,
+     33.729
+    ]
+   ],
+   "segments": [
+    "Álvaro es muy alto y salta mucho."
+   ],
+   "text": "Álvaro es muy alto y salta mucho.",
+   "read": "Álvaro es muy alto y salta mucho."
+  },
+  {
+   "k": 9,
+   "para": 3,
+   "start": 34.729,
+   "end": 38.729,
+   "parts": [
+    [
+     34.729,
+     36.609
+    ],
+    [
+     36.889,
+     38.729
+    ]
+   ],
+   "segments": [
+    "Yo soy más bajo que él,",
+    "pero corro muy rápido."
+   ],
+   "text": "Yo soy más bajo que él, pero corro muy rápido.",
+   "read": "Yo soy más bajo que él, pero corro muy rápido."
+  },
+  {
+   "k": 10,
+   "para": 3,
+   "start": 39.729,
+   "end": 42.879,
+   "parts": [
+    [
+     39.729,
+     42.879
+    ]
+   ],
+   "segments": [
+    "Él me enseña a tirar a canasta desde lejos."
+   ],
+   "text": "Él me enseña a tirar a canasta desde lejos.",
+   "read": "Él me enseña a tirar a canasta desde lejos."
+  },
+  {
+   "k": 11,
+   "para": 3,
+   "start": 43.879,
+   "end": 48.282,
+   "parts": [
+    [
+     43.879,
+     45.122
+    ],
+    [
+     45.402,
+     48.282
+    ]
+   ],
+   "segments": [
+    "Cuando encesto,",
+    "Álvaro me aplaude con una gran sonrisa."
+   ],
+   "text": "Cuando encesto, Álvaro me aplaude con una gran sonrisa.",
+   "read": "Cuando encesto, Álvaro me aplaude con una gran sonrisa."
+  },
+  {
+   "k": 12,
+   "para": 3,
+   "start": 49.282,
+   "end": 54.38,
+   "parts": [
+    [
+     49.282,
+     50.5
+    ],
+    [
+     50.78,
+     54.38
+    ]
+   ],
+   "segments": [
+    "Al final,",
+    "bebo agua y me quito las zapatillas debajo del árbol."
+   ],
+   "text": "Al final, bebo agua y me quito las zapatillas debajo del árbol.",
+   "read": "Al final, bebo agua y me quito las zapatillas debajo del árbol."
+  },
+  {
+   "k": 13,
+   "para": 3,
+   "start": 55.38,
+   "end": 60.14,
+   "parts": [
+    [
+     55.38,
+     56.12
+    ],
+    [
+     56.4,
+     60.14
+    ]
+   ],
+   "segments": [
+    "Para mí,",
+    "el baloncesto es la mejor manera de terminar el día."
+   ],
+   "text": "Para mí, el baloncesto es la mejor manera de terminar el día.",
+   "read": "Para mí, el baloncesto es la mejor manera de terminar el día."
+  }
+ ]
+}

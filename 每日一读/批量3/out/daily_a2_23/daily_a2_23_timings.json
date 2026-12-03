@@ -1,0 +1,300 @@
+{
+ "voice": "qwen3_M1F5_25_slow",
+ "file": "daily_a2_23.mp3",
+ "duration": 61.969,
+ "sentence_pause": 1.0,
+ "loudness": {
+  "integrated_lufs": -16.5,
+  "sentence_max_dev_lu": 0.5,
+  "short_term_std_lu": 0.91,
+  "short_term_std_full_lu": 0.91,
+  "peak_dbfs": -1.72,
+  "buzz_hz": 13500.0,
+  "buzz_db": 3.7,
+  "comb_db": 0.13
+ },
+ "voice_cfg": {
+  "label": "Qwen3-TTS 1.7B 克隆音色 M1F5_25，0.8 倍速、音高 +1 半音（2026-10-18 用户要求：语速慢到 0.8 倍、声音稍微高一些；合成后用 soxr 重采样 + ffmpeg atempo 处理，原始合成和 qwen3_M1F5_25 共用缓存；逗号停顿保持 0.28 秒、慢速电平改为 0.75 秒窗 ±6 dB：放慢后短时响度波动在 es02 上从 1.06 降到 0.95 LU（上限 1.0））。2026-11-10 分级阅读第二批：leveler_ladder 末尾加 0.4 秒 ±10 dB、0.3 秒 ±12 dB 两档（a2_18 加了一句以后，前三档的短时响度波动是 1.01–1.06 LU，0.4 秒 ±10 dB 降到 0.96 LU）；只有前面各档都不过才会用到，已通过的篇目结果不变",
+  "engine": "worker",
+  "python": "self",
+  "script": "qwen3tts.py",
+  "mode": "clone",
+  "model_dir": "西班牙语/models/qwen3-base",
+  "language": "spanish",
+  "seed": 1234,
+  "num_threads": 4,
+  "dtype": "float32",
+  "ref_audio": "西班牙语/配音选型/参考音色/M1F5_25.wav",
+  "lead_in": 0.5,
+  "sentence_pause": 1.0,
+  "tail": 1.2,
+  "clause_pause": 0.28,
+  "lufs": -16.0,
+  "kbps": 128,
+  "debuzz": [],
+  "tempo": 0.8,
+  "pitch_cents": 100,
+  "leveler_win": 0.3,
+  "leveler_rng": 12.0,
+  "safe_short_term": 0.97,
+  "leveler_ladder": [
+   [
+    0.75,
+    8.0
+   ],
+   [
+    0.5,
+    8.0
+   ],
+   [
+    0.4,
+    10.0
+   ],
+   [
+    0.3,
+    12.0
+   ]
+  ]
+ },
+ "sentences": [
+  {
+   "k": 1,
+   "para": 1,
+   "start": 0.5,
+   "end": 2.39,
+   "parts": [
+    [
+     0.5,
+     2.39
+    ]
+   ],
+   "segments": [
+    "Una tarde en la feria."
+   ],
+   "text": "Una tarde en la feria.",
+   "read": "Una tarde en la feria."
+  },
+  {
+   "k": 2,
+   "para": 2,
+   "start": 3.39,
+   "end": 8.103,
+   "parts": [
+    [
+     3.39,
+     6.096
+    ],
+    [
+     6.376,
+     8.103
+    ]
+   ],
+   "segments": [
+    "El domingo fui a la feria con Martín,",
+    "mi hermano pequeño."
+   ],
+   "text": "El domingo fui a la feria con Martín, mi hermano pequeño.",
+   "read": "El domingo fui a la feria con Martín, mi hermano pequeño."
+  },
+  {
+   "k": 3,
+   "para": 2,
+   "start": 9.103,
+   "end": 12.001,
+   "parts": [
+    [
+     9.103,
+     12.001
+    ]
+   ],
+   "segments": [
+    "Tiene ocho años y estaba muy emocionado."
+   ],
+   "text": "Tiene ocho años y estaba muy emocionado.",
+   "read": "Tiene ocho años y estaba muy emocionado."
+  },
+  {
+   "k": 4,
+   "para": 2,
+   "start": 13.001,
+   "end": 19.61,
+   "parts": [
+    [
+     13.001,
+     16.301
+    ],
+    [
+     16.581,
+     17.779
+    ],
+    [
+     18.059,
+     19.61
+    ]
+   ],
+   "segments": [
+    "Al entrar vimos una noria enorme y,",
+    "a su lado,",
+    "un tiovivo."
+   ],
+   "text": "Al entrar vimos una noria enorme y, a su lado, un tiovivo.",
+   "read": "Al entrar vimos una noria enorme y, a su lado, un tiovivo."
+  },
+  {
+   "k": 5,
+   "para": 2,
+   "start": 20.61,
+   "end": 24.834,
+   "parts": [
+    [
+     20.61,
+     24.834
+    ]
+   ],
+   "segments": [
+    "Primero Martín se subió a un caballo blanco del tiovivo."
+   ],
+   "text": "Primero Martín se subió a un caballo blanco del tiovivo.",
+   "read": "Primero Martín se subió a un caballo blanco del tiovivo."
+  },
+  {
+   "k": 6,
+   "para": 2,
+   "start": 25.834,
+   "end": 30.584,
+   "parts": [
+    [
+     25.834,
+     28.274
+    ],
+    [
+     28.554,
+     30.584
+    ]
+   ],
+   "segments": [
+    "Cada vez que pasaba delante de mí,",
+    "me saludaba con la mano."
+   ],
+   "text": "Cada vez que pasaba delante de mí, me saludaba con la mano.",
+   "read": "Cada vez que pasaba delante de mí, me saludaba con la mano."
+  },
+  {
+   "k": 7,
+   "para": 3,
+   "start": 31.584,
+   "end": 34.184,
+   "parts": [
+    [
+     31.584,
+     34.184
+    ]
+   ],
+   "segments": [
+    "Después subimos juntos a la noria."
+   ],
+   "text": "Después subimos juntos a la noria.",
+   "read": "Después subimos juntos a la noria."
+  },
+  {
+   "k": 8,
+   "para": 3,
+   "start": 35.184,
+   "end": 39.772,
+   "parts": [
+    [
+     35.184,
+     38.264
+    ],
+    [
+     38.544,
+     39.772
+    ]
+   ],
+   "segments": [
+    "Arriba del todo buscamos nuestra casa,",
+    "pero no se veía."
+   ],
+   "text": "Arriba del todo buscamos nuestra casa, pero no se veía.",
+   "read": "Arriba del todo buscamos nuestra casa, pero no se veía."
+  },
+  {
+   "k": 9,
+   "para": 3,
+   "start": 40.772,
+   "end": 46.561,
+   "parts": [
+    [
+     40.772,
+     42.001
+    ],
+    [
+     42.281,
+     46.561
+    ]
+   ],
+   "segments": [
+    "Al bajar,",
+    "compramos un algodón de azúcar rosa en un puesto pequeño."
+   ],
+   "text": "Al bajar, compramos un algodón de azúcar rosa en un puesto pequeño.",
+   "read": "Al bajar, compramos un algodón de azúcar rosa en un puesto pequeño."
+  },
+  {
+   "k": 10,
+   "para": 3,
+   "start": 47.561,
+   "end": 50.678,
+   "parts": [
+    [
+     47.561,
+     50.678
+    ]
+   ],
+   "segments": [
+    "Mi hermano acabó con la cara llena de azúcar."
+   ],
+   "text": "Mi hermano acabó con la cara llena de azúcar.",
+   "read": "Mi hermano acabó con la cara llena de azúcar."
+  },
+  {
+   "k": 11,
+   "para": 3,
+   "start": 51.678,
+   "end": 56.809,
+   "parts": [
+    [
+     51.678,
+     53.419
+    ],
+    [
+     53.699,
+     56.809
+    ]
+   ],
+   "segments": [
+    "Cuando se hizo de noche,",
+    "muchas luces de colores iluminaron la feria."
+   ],
+   "text": "Cuando se hizo de noche, muchas luces de colores iluminaron la feria.",
+   "read": "Cuando se hizo de noche, muchas luces de colores iluminaron la feria."
+  },
+  {
+   "k": 12,
+   "para": 3,
+   "start": 57.809,
+   "end": 60.769,
+   "parts": [
+    [
+     57.809,
+     60.769
+    ]
+   ],
+   "segments": [
+    "Lo mejor de la tarde fue verlo tan feliz."
+   ],
+   "text": "Lo mejor de la tarde fue verlo tan feliz.",
+   "read": "Lo mejor de la tarde fue verlo tan feliz."
+  }
+ ]
+}

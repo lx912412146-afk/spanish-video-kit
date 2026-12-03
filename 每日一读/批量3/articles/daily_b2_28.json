@@ -1,0 +1,130 @@
+{
+ "id": "daily_b2_28",
+ "level": "B2",
+ "no": 28,
+ "title_es": "La reforestación",
+ "title_zh": "植树造林",
+ "slogan": "每日一读 积少成多",
+ "voice": "qwen3_M1F5_25",
+ "_说明": "西班牙语每日一读 B2 第 28 篇。原创短文。语法：过去完成时（había calcinado）、过去未完成时表示反复的动作（cavábamos、colocábamos、echábamos）、al + 原形（Al caer la tarde）、自复被动（deben cuidarse）、recomendar que + 过去虚拟式（plantáramos）、比较结构作主语的倒装句（más importante que plantar es proteger …）；连接语 sin embargo、además、por lo tanto。9 句，128 词。第一人称叙述者为男性（convencido）。人名只有塞尔希奥（Sergio）；la responsable del proyecto 是女性负责人，第 8 句译作“她”。jornada de reforestación 译作“植树造林活动”；calcinar 是“烧焦、烧毁”；plantón 是可以移栽的树苗；hileras de arbolitos 译作“一排排小树苗”；第 3 句的铁锹和浇水壶、第 4 句山坡上的一排排小树苗和后面的老树林和插图对应；especies autóctonas 译作“本地树种”。第 2 句原想用 había arrasado，había 和 arrasado 元音连读，改用 había calcinado，unos años antes 放到动词后面，避开逗号前的 antes 词尾 s；第 8 句用 nos recomendó que solo plantáramos，不用 insistió en que se eligieran，避开 insistió en、eligieran especies 的元音连读。第 3 句 cavábamos un hoyo, colocábamos el plantón y le echábamos agua 是带宾语的并列谓语，照常停顿；第 7 句 y 前的逗号隔开两个分句，也照常停顿。全篇没有名词列举，no_pause_commas 为空。",
+ "no_pause_commas": {},
+ "vocab": [
+  [
+   "reforestación",
+   "植树造林",
+   "reforestación"
+  ],
+  [
+   "jornada",
+   "一日活动",
+   "jornada"
+  ],
+  [
+   "incendio",
+   "火灾",
+   "incendio"
+  ],
+  [
+   "calcinar",
+   "烧毁",
+   "calcinado"
+  ],
+  [
+   "ladera",
+   "山坡",
+   "ladera"
+  ],
+  [
+   "monte",
+   "山",
+   "monte"
+  ],
+  [
+   "pala",
+   "铁锹",
+   "pala"
+  ],
+  [
+   "cavar",
+   "挖",
+   "cavábamos"
+  ],
+  [
+   "hoyo",
+   "坑",
+   "hoyo"
+  ],
+  [
+   "plantón",
+   "树苗",
+   "plantón"
+  ],
+  [
+   "hilera",
+   "排，行",
+   "hileras"
+  ],
+  [
+   "advertir",
+   "提醒",
+   "advirtió"
+  ],
+  [
+   "autóctono",
+   "本地的",
+   "autóctonas"
+  ],
+  [
+   "capaz de",
+   "能够",
+   "capaces de"
+  ],
+  [
+   "sequía",
+   "干旱",
+   "sequía"
+  ]
+ ],
+ "paras": [
+  [
+   {
+    "es": "El otoño pasado, mi amigo Sergio y yo participamos en una jornada de reforestación.",
+    "zh": "去年秋天，我和朋友塞尔希奥参加了一次植树造林活动。"
+   },
+   {
+    "es": "Un incendio había calcinado unos años antes la ladera de un monte cercano.",
+    "zh": "几年前，一场大火烧毁了附近一座山的山坡。"
+   },
+   {
+    "es": "Con una pala, cavábamos un hoyo, colocábamos el plantón y le echábamos agua con una regadera.",
+    "zh": "我们用铁锹挖坑，放进树苗，再用浇水壶给它浇水。"
+   },
+   {
+    "es": "Al caer la tarde, varias hileras de arbolitos cubrían la ladera, con el viejo bosque al fondo.",
+    "zh": "傍晚时分，一排排小树苗已经布满了山坡，后面是那片古老的森林。"
+   }
+  ],
+  [
+   {
+    "es": "Terminé la jornada convencido de que plantar árboles bastaba para salvar el planeta.",
+    "zh": "那天收工时，我深信只要种树就足以拯救地球。"
+   },
+   {
+    "es": "Sin embargo, la responsable del proyecto nos advirtió que plantar es solo el comienzo.",
+    "zh": "然而，项目负责人提醒我们，种下树苗只是第一步。"
+   },
+   {
+    "es": "Los plantones deben cuidarse durante mucho tiempo, y muchos mueren si nadie los riega.",
+    "zh": "树苗需要长期照料，如果没人浇水，很多都会死掉。"
+   },
+   {
+    "es": "Además, nos recomendó que solo plantáramos especies autóctonas capaces de resistir la sequía.",
+    "zh": "她还建议我们只种能够抵御干旱的本地树种。"
+   },
+   {
+    "es": "Por lo tanto, más importante que plantar es proteger los bosques que ya tenemos.",
+    "zh": "因此，比种树更重要的，是保护我们现有的森林。"
+   }
+  ]
+ ]
+}

@@ -1,0 +1,278 @@
+{
+ "voice": "qwen3_M1F5_25",
+ "file": "daily_b2_27.mp3",
+ "duration": 61.43,
+ "sentence_pause": 1.0,
+ "loudness": {
+  "integrated_lufs": -16.51,
+  "sentence_max_dev_lu": 0.36,
+  "short_term_std_lu": 0.99,
+  "short_term_std_full_lu": 1.0,
+  "peak_dbfs": -1.67,
+  "buzz_hz": 8779.5,
+  "buzz_db": 5.7,
+  "comb_db": -0.37
+ },
+ "voice_cfg": {
+  "label": "Qwen3-TTS 1.7B（克隆合成音色 Supertonic 3 M1+F5 0.25：更细、稍高的西语男声；真人感最强，2026-10-15 自然度机测 4.26，Supertonic 约 3.4）。2026-11-10 分级阅读第二批（原速）：加 safe_short_term 0.97 和 leveler_ladder，短时响度波动超过安全线时只对这一篇依次加强慢速电平再试（同 qwen3_M1F5_25_slow；默认一档 1.0 秒 ±4 dB 不变，已通过的篇目结果不变）。2026-11-24 每日一读第二批：leveler_ladder 末尾也加 0.4 秒 ±10 dB、0.3 秒 ±12 dB 两档（同 qwen3_M1F5_25_slow；B1-16 在句间 0.8 秒、前四档的短时响度波动是 1.11—1.00 LU）；只有前面各档都不过才会用到，已通过的篇目结果不变",
+  "engine": "worker",
+  "python": "self",
+  "script": "qwen3tts.py",
+  "mode": "clone",
+  "model_dir": "西班牙语/models/qwen3-base",
+  "language": "spanish",
+  "seed": 1234,
+  "num_threads": 4,
+  "dtype": "float32",
+  "ref_audio": "西班牙语/配音选型/参考音色/M1F5_25.wav",
+  "lead_in": 0.5,
+  "sentence_pause": 1.0,
+  "tail": 1.2,
+  "clause_pause": 0.28,
+  "lufs": -16.0,
+  "kbps": 128,
+  "debuzz": [],
+  "safe_short_term": 0.97,
+  "leveler_ladder": [
+   [
+    0.75,
+    6.0
+   ],
+   [
+    0.75,
+    8.0
+   ],
+   [
+    0.5,
+    8.0
+   ],
+   [
+    0.4,
+    10.0
+   ],
+   [
+    0.3,
+    12.0
+   ]
+  ],
+  "leveler_win": 0.3,
+  "leveler_rng": 12.0
+ },
+ "sentences": [
+  {
+   "k": 1,
+   "para": 1,
+   "start": 0.5,
+   "end": 1.8,
+   "parts": [
+    [
+     0.5,
+     1.8
+    ]
+   ],
+   "segments": [
+    "Aprender jugando."
+   ],
+   "text": "Aprender jugando.",
+   "read": "Aprender jugando."
+  },
+  {
+   "k": 2,
+   "para": 2,
+   "start": 2.8,
+   "end": 7.77,
+   "parts": [
+    [
+     2.8,
+     4.75
+    ],
+    [
+     5.03,
+     7.77
+    ]
+   ],
+   "segments": [
+    "En mis primeros años como maestro,",
+    "pensaba que jugar en clase era perder el tiempo."
+   ],
+   "text": "En mis primeros años como maestro, pensaba que jugar en clase era perder el tiempo.",
+   "read": "En mis primeros años como maestro, pensaba que jugar en clase era perder el tiempo."
+  },
+  {
+   "k": 3,
+   "para": 2,
+   "start": 8.77,
+   "end": 16.72,
+   "parts": [
+    [
+     8.77,
+     9.77
+    ],
+    [
+     10.05,
+     16.72
+    ]
+   ],
+   "segments": [
+    "Hoy, en cambio,",
+    "sobre la mesa del aula hay bloques de colores, un rompecabezas, varios rotuladores y un globo terráqueo."
+   ],
+   "text": "Hoy, en cambio, sobre la mesa del aula hay bloques de colores, un rompecabezas, varios rotuladores y un globo terráqueo.",
+   "read": "Hoy, en cambio, sobre la mesa del aula hay bloques de colores, un rompecabezas, varios rotuladores y un globo terráqueo."
+  },
+  {
+   "k": 4,
+   "para": 2,
+   "start": 17.72,
+   "end": 21.76,
+   "parts": [
+    [
+     17.72,
+     21.76
+    ]
+   ],
+   "segments": [
+    "Con los bloques los niños aprenden a sumar y medir sin darse cuenta."
+   ],
+   "text": "Con los bloques los niños aprenden a sumar y medir sin darse cuenta.",
+   "read": "Con los bloques los niños aprenden a sumar y medir sin darse cuenta."
+  },
+  {
+   "k": 5,
+   "para": 2,
+   "start": 22.76,
+   "end": 27.14,
+   "parts": [
+    [
+     22.76,
+     27.14
+    ]
+   ],
+   "segments": [
+    "Con el globo planean viajes imaginarios y descubren dónde está cada país."
+   ],
+   "text": "Con el globo planean viajes imaginarios y descubren dónde está cada país.",
+   "read": "Con el globo planean viajes imaginarios y descubren dónde está cada país."
+  },
+  {
+   "k": 6,
+   "para": 3,
+   "start": 28.14,
+   "end": 33.72,
+   "parts": [
+    [
+     28.14,
+     29.37
+    ],
+    [
+     29.65,
+     33.72
+    ]
+   ],
+   "segments": [
+    "Al principio,",
+    "algunas familias temían que tanto juego restara seriedad al aprendizaje."
+   ],
+   "text": "Al principio, algunas familias temían que tanto juego restara seriedad al aprendizaje.",
+   "read": "Al principio, algunas familias temían que tanto juego restara seriedad al aprendizaje."
+  },
+  {
+   "k": 7,
+   "para": 3,
+   "start": 34.72,
+   "end": 41.67,
+   "parts": [
+    [
+     34.72,
+     35.46
+    ],
+    [
+     35.74,
+     38.26
+    ],
+    [
+     38.54,
+     41.67
+    ]
+   ],
+   "segments": [
+    "Sin embargo,",
+    "jugar no es lo opuesto a esforzarse:",
+    "exige concentración, paciencia y cooperación."
+   ],
+   "text": "Sin embargo, jugar no es lo opuesto a esforzarse: exige concentración, paciencia y cooperación.",
+   "read": "Sin embargo, jugar no es lo opuesto a esforzarse: exige concentración, paciencia y cooperación."
+  },
+  {
+   "k": 8,
+   "para": 3,
+   "start": 42.67,
+   "end": 48.21,
+   "parts": [
+    [
+     42.67,
+     44.92
+    ],
+    [
+     45.2,
+     48.21
+    ]
+   ],
+   "segments": [
+    "Además, cuando un juego sale mal,",
+    "los niños vuelven a intentarlo sin miedo al fracaso."
+   ],
+   "text": "Además, cuando un juego sale mal, los niños vuelven a intentarlo sin miedo al fracaso.",
+   "read": "Además, cuando un juego sale mal, los niños vuelven a intentarlo sin miedo al fracaso."
+  },
+  {
+   "k": 9,
+   "para": 3,
+   "start": 49.21,
+   "end": 53.89,
+   "parts": [
+    [
+     49.21,
+     50.2
+    ],
+    [
+     50.48,
+     53.89
+    ]
+   ],
+   "segments": [
+    "De hecho,",
+    "he observado que lo que se aprende disfrutando se recuerda mejor."
+   ],
+   "text": "De hecho, he observado que lo que se aprende disfrutando se recuerda mejor.",
+   "read": "De hecho, he observado que lo que se aprende disfrutando se recuerda mejor."
+  },
+  {
+   "k": 10,
+   "para": 3,
+   "start": 54.89,
+   "end": 60.23,
+   "parts": [
+    [
+     54.89,
+     55.64
+    ],
+    [
+     55.92,
+     57.91
+    ],
+    [
+     58.19,
+     60.23
+    ]
+   ],
+   "segments": [
+    "Por lo tanto,",
+    "el juego no debería ser un premio,",
+    "sino una manera seria de aprender."
+   ],
+   "text": "Por lo tanto, el juego no debería ser un premio, sino una manera seria de aprender.",
+   "read": "Por lo tanto, el juego no debería ser un premio, sino una manera seria de aprender."
+  }
+ ]
+}

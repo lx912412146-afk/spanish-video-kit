@@ -1,0 +1,280 @@
+{
+ "voice": "qwen3_M1F5_25_slow",
+ "file": "daily_a2_29.mp3",
+ "duration": 54.438,
+ "sentence_pause": 1.0,
+ "loudness": {
+  "integrated_lufs": -16.44,
+  "sentence_max_dev_lu": 0.35,
+  "short_term_std_lu": 0.85,
+  "short_term_std_full_lu": 0.89,
+  "peak_dbfs": -1.79,
+  "buzz_hz": 15000.0,
+  "buzz_db": 5.5,
+  "comb_db": -0.43
+ },
+ "voice_cfg": {
+  "label": "Qwen3-TTS 1.7B 克隆音色 M1F5_25，0.8 倍速、音高 +1 半音（2026-10-18 用户要求：语速慢到 0.8 倍、声音稍微高一些；合成后用 soxr 重采样 + ffmpeg atempo 处理，原始合成和 qwen3_M1F5_25 共用缓存；逗号停顿保持 0.28 秒、慢速电平改为 0.75 秒窗 ±6 dB：放慢后短时响度波动在 es02 上从 1.06 降到 0.95 LU（上限 1.0））。2026-11-10 分级阅读第二批：leveler_ladder 末尾加 0.4 秒 ±10 dB、0.3 秒 ±12 dB 两档（a2_18 加了一句以后，前三档的短时响度波动是 1.01–1.06 LU，0.4 秒 ±10 dB 降到 0.96 LU）；只有前面各档都不过才会用到，已通过的篇目结果不变",
+  "engine": "worker",
+  "python": "self",
+  "script": "qwen3tts.py",
+  "mode": "clone",
+  "model_dir": "西班牙语/models/qwen3-base",
+  "language": "spanish",
+  "seed": 1234,
+  "num_threads": 4,
+  "dtype": "float32",
+  "ref_audio": "西班牙语/配音选型/参考音色/M1F5_25.wav",
+  "lead_in": 0.5,
+  "sentence_pause": 1.0,
+  "tail": 1.2,
+  "clause_pause": 0.28,
+  "lufs": -16.0,
+  "kbps": 128,
+  "debuzz": [],
+  "tempo": 0.8,
+  "pitch_cents": 100,
+  "leveler_win": 0.75,
+  "leveler_rng": 6.0,
+  "safe_short_term": 0.97,
+  "leveler_ladder": [
+   [
+    0.75,
+    8.0
+   ],
+   [
+    0.5,
+    8.0
+   ],
+   [
+    0.4,
+    10.0
+   ],
+   [
+    0.3,
+    12.0
+   ]
+  ]
+ },
+ "sentences": [
+  {
+   "k": 1,
+   "para": 1,
+   "start": 0.5,
+   "end": 1.879,
+   "parts": [
+    [
+     0.5,
+     1.879
+    ]
+   ],
+   "segments": [
+    "El viejo álbum."
+   ],
+   "text": "El viejo álbum.",
+   "read": "El viejo álbum."
+  },
+  {
+   "k": 2,
+   "para": 2,
+   "start": 2.879,
+   "end": 5.569,
+   "parts": [
+    [
+     2.879,
+     5.569
+    ]
+   ],
+   "segments": [
+    "El sábado fui a ver a mi abuela Julia."
+   ],
+   "text": "El sábado fui a ver a mi abuela Julia.",
+   "read": "El sábado fui a ver a mi abuela Julia."
+  },
+  {
+   "k": 3,
+   "para": 2,
+   "start": 6.569,
+   "end": 10.939,
+   "parts": [
+    [
+     6.569,
+     10.939
+    ]
+   ],
+   "segments": [
+    "Se preparó un té y sacó un álbum de fotos muy viejo."
+   ],
+   "text": "Se preparó un té y sacó un álbum de fotos muy viejo.",
+   "read": "Se preparó un té y sacó un álbum de fotos muy viejo."
+  },
+  {
+   "k": 4,
+   "para": 2,
+   "start": 11.939,
+   "end": 16.941,
+   "parts": [
+    [
+     11.939,
+     13.63
+    ],
+    [
+     13.91,
+     16.941
+    ]
+   ],
+   "segments": [
+    "Lo abrió sobre la mesa,",
+    "junto a una caja con fotos de la familia."
+   ],
+   "text": "Lo abrió sobre la mesa, junto a una caja con fotos de la familia.",
+   "read": "Lo abrió sobre la mesa, junto a una caja con fotos de la familia."
+  },
+  {
+   "k": 5,
+   "para": 2,
+   "start": 17.941,
+   "end": 22.273,
+   "parts": [
+    [
+     17.941,
+     20.271
+    ],
+    [
+     20.551,
+     22.273
+    ]
+   ],
+   "segments": [
+    "Dejó las gafas al lado de la taza,",
+    "porque no las necesitaba."
+   ],
+   "text": "Dejó las gafas al lado de la taza, porque no las necesitaba.",
+   "read": "Dejó las gafas al lado de la taza, porque no las necesitaba."
+  },
+  {
+   "k": 6,
+   "para": 2,
+   "start": 23.273,
+   "end": 25.733,
+   "parts": [
+    [
+     23.273,
+     25.733
+    ]
+   ],
+   "segments": [
+    "Se sabía cada foto de memoria."
+   ],
+   "text": "Se sabía cada foto de memoria.",
+   "read": "Se sabía cada foto de memoria."
+  },
+  {
+   "k": 7,
+   "para": 3,
+   "start": 26.733,
+   "end": 30.673,
+   "parts": [
+    [
+     26.733,
+     28.193
+    ],
+    [
+     28.473,
+     30.673
+    ]
+   ],
+   "segments": [
+    "En la primera foto,",
+    "mi abuela era muy joven."
+   ],
+   "text": "En la primera foto, mi abuela era muy joven.",
+   "read": "En la primera foto, mi abuela era muy joven."
+  },
+  {
+   "k": 8,
+   "para": 3,
+   "start": 31.673,
+   "end": 35.653,
+   "parts": [
+    [
+     31.673,
+     35.653
+    ]
+   ],
+   "segments": [
+    "Estaba en la playa con mi abuelo el día que se conocieron."
+   ],
+   "text": "Estaba en la playa con mi abuelo el día que se conocieron.",
+   "read": "Estaba en la playa con mi abuelo el día que se conocieron."
+  },
+  {
+   "k": 9,
+   "para": 3,
+   "start": 36.653,
+   "end": 39.463,
+   "parts": [
+    [
+     36.653,
+     39.463
+    ]
+   ],
+   "segments": [
+    "En otra página vi a mi padre de pequeño."
+   ],
+   "text": "En otra página vi a mi padre de pequeño.",
+   "read": "En otra página vi a mi padre de pequeño."
+  },
+  {
+   "k": 10,
+   "para": 3,
+   "start": 40.463,
+   "end": 44.463,
+   "parts": [
+    [
+     40.463,
+     44.463
+    ]
+   ],
+   "segments": [
+    "Yo la escuchaba con atención y su té se enfriaba."
+   ],
+   "text": "Yo la escuchaba con atención y su té se enfriaba.",
+   "read": "Yo la escuchaba con atención y su té se enfriaba."
+  },
+  {
+   "k": 11,
+   "para": 3,
+   "start": 45.463,
+   "end": 48.743,
+   "parts": [
+    [
+     45.463,
+     48.743
+    ]
+   ],
+   "segments": [
+    "Aquel día conocí a mi familia un poco mejor."
+   ],
+   "text": "Aquel día conocí a mi familia un poco mejor.",
+   "read": "Aquel día conocí a mi familia un poco mejor."
+  },
+  {
+   "k": 12,
+   "para": 3,
+   "start": 49.743,
+   "end": 53.238,
+   "parts": [
+    [
+     49.743,
+     53.238
+    ]
+   ],
+   "segments": [
+    "La semana que viene voy a volver para ver el resto."
+   ],
+   "text": "La semana que viene voy a volver para ver el resto.",
+   "read": "La semana que viene voy a volver para ver el resto."
+  }
+ ]
+}

@@ -1,0 +1,137 @@
+{
+ "id": "daily_b2_30",
+ "level": "B2",
+ "no": 30,
+ "title_es": "El juego libre de la infancia",
+ "title_zh": "童年的自由玩耍",
+ "slogan": "每日一读 积少成多",
+ "voice": "qwen3_M1F5_25",
+ "_说明": "西班牙语每日一读 B2 第 30 篇。原创短文。语法：现在时叙述、nada más + 原形、acabar + 过去分词（acaba sentado）、sin que + 过去虚拟式（sin que ningún adulto nos dijera）、tan … que 的结果句、dejar que + 现在虚拟式（dejar que se equivoquen）、条件式（deberíamos）、名词化（el juego libre）；连接语 por el contrario、sin embargo、por eso、después de todo。9 句，123 词。第一人称叙述者为男性（Cuando yo era pequeño）。人名只有乌戈（Hugo），sobrino 译作“侄子”。第 2、3 句的秋千、滑梯、沙坑、小桶、小铲子和皮球和插图里的儿童游乐场对应，castillos de arena 译作“沙堡”；ir detrás de un balón 译作“追着皮球跑”；agenda 指孩子的日程安排；superar la frustración 译作“面对挫折”。和第 27 篇《在游戏中学习》区分开：本篇写的是没有大人安排的自由玩耍，不是课堂上的游戏。为避开动词词尾和下一个元音连读，第 2 句写成 acaba sentado en el arenero，第 3 句用 hace castillos、va detrás de；第 8 句不写 los adultos deberíamos，避免名词后面紧跟第一人称动词被识别成第三人称。第 9 句句首原想用 A fin de cuentas，逗号前是复数 cuentas，改用 Después de todo。第 7 句 a inventar, negociar y superar la frustración 是原形动词的列举，inventar 后的逗号不停顿；第 6 句 por el contrario 两边、第 7 句冒号前后照常停顿。审校改动：第 7 句 a inventar, a negociar y a superar 改为 a inventar, negociar y superar。negociar y a 会连读成 negociaría，和第二批 a mar y a 被识别成 María 是同一类结构；aprender a 后面并列的几个原形动词共用一个 a，照样地道，译文不变。合成前改：同批 B1-23 成品核查时 libre 在元音前、在句末都被吞（同一个原速音色），所以标题 El juego libre en la infancia 改成 El juego libre de la infancia（中文标题不变，选题表同步），第 7 句 el juego libre es esencial 改成 el juego libre resulta esencial，让 libre 后面接辅音；译文不变，正文仍是 123 词。",
+ "no_pause_commas": {
+  "7": [
+   {
+    "after": "inventar,",
+    "why": "列举：inventar, negociar y superar la frustración（A, B y C）"
+   }
+  ]
+ },
+ "vocab": [
+  [
+   "juego libre",
+   "自由玩耍",
+   "juego libre"
+  ],
+  [
+   "sobrino",
+   "侄子",
+   "sobrino"
+  ],
+  [
+   "nada más",
+   "刚一",
+   "Nada más"
+  ],
+  [
+   "columpio",
+   "秋千",
+   "columpio"
+  ],
+  [
+   "tobogán",
+   "滑梯",
+   "tobogán"
+  ],
+  [
+   "arenero",
+   "沙坑",
+   "arenero"
+  ],
+  [
+   "cubo",
+   "小桶",
+   "cubo"
+  ],
+  [
+   "palita",
+   "小铲子",
+   "palita"
+  ],
+  [
+   "castillo de arena",
+   "沙堡",
+   "castillos de arena"
+  ],
+  [
+   "procurar",
+   "尽量",
+   "procuro"
+  ],
+  [
+   "intervenir",
+   "干预",
+   "intervenir"
+  ],
+  [
+   "por el contrario",
+   "相反",
+   "por el contrario"
+  ],
+  [
+   "agenda",
+   "日程",
+   "agenda"
+  ],
+  [
+   "confiar en",
+   "信任",
+   "confiar"
+  ],
+  [
+   "después de todo",
+   "说到底，毕竟",
+   "Después de todo"
+  ]
+ ],
+ "paras": [
+  [
+   {
+    "es": "Los domingos llevo a mi sobrino Hugo a un parque cercano.",
+    "zh": "每个星期天，我都带侄子乌戈去附近的公园。"
+   },
+   {
+    "es": "Nada más llegar, corre del columpio al tobogán y acaba sentado en el arenero.",
+    "zh": "一到那里，他就从秋千跑到滑梯，最后坐进沙坑里。"
+   },
+   {
+    "es": "Con su cubo y su palita hace castillos de arena o va detrás de un balón.",
+    "zh": "他用小桶和小铲子堆沙堡，或者追着一个皮球跑。"
+   },
+   {
+    "es": "Yo lo observo desde lejos y procuro no intervenir.",
+    "zh": "我远远地看着他，尽量不去干预。"
+   }
+  ],
+  [
+   {
+    "es": "Cuando yo era pequeño, jugaba en la calle sin que ningún adulto nos dijera qué hacer.",
+    "zh": "我小时候在街上玩，从来没有哪个大人告诉我们该做什么。"
+   },
+   {
+    "es": "Hoy, por el contrario, muchos niños tienen la agenda tan llena que apenas juegan.",
+    "zh": "如今则相反，许多孩子的日程排得满满的，几乎没有时间玩。"
+   },
+   {
+    "es": "Sin embargo, el juego libre resulta esencial: en él aprenden a inventar, negociar y superar la frustración.",
+    "zh": "然而，自由玩耍至关重要：孩子们在玩耍中学会创造、学会协商，也学会面对挫折。"
+   },
+   {
+    "es": "Por eso, deberíamos confiar más en los niños y dejar que se equivoquen.",
+    "zh": "因此，我们应该多信任孩子，让他们自己去犯错。"
+   },
+   {
+    "es": "Después de todo, una tarde sin planes también es una forma de aprender.",
+    "zh": "说到底，一个没有安排的下午，也是一种学习方式。"
+   }
+  ]
+ ]
+}

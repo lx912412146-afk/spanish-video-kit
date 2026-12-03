@@ -1,0 +1,62 @@
+[
+ {
+  "text": "我的房间。",
+  "ok": true,
+  "asr": "我的房间",
+  "seed": 1234,
+  "same_seed_as_before": false,
+  "asr_same_as_before": null,
+  "len_now": 1.059,
+  "len_before": null
+ },
+ {
+  "text": "我的房间不大。",
+  "ok": true,
+  "asr": "我的房间不大",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.325,
+  "len_before": 1.326
+ },
+ {
+  "text": "房间里有一张桌子和一把椅子。",
+  "ok": true,
+  "asr": "房间里有一张桌子和一把椅子",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 3.11,
+  "len_before": 3.11
+ },
+ {
+  "text": "桌子上有一本书。",
+  "ok": true,
+  "asr": "桌子上有一本书",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.75,
+  "len_before": 1.75
+ },
+ {
+  "text": "我的书在桌子上。",
+  "ok": true,
+  "asr": "我的书在桌子上",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.744,
+  "len_before": 1.743
+ },
+ {
+  "text": "我喜欢我的房间。",
+  "ok": true,
+  "asr": "我喜欢我的房间",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.682,
+  "len_before": 1.682
+ }
+]

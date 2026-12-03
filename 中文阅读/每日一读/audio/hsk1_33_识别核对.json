@@ -1,0 +1,62 @@
+[
+ {
+  "text": "学校在哪里？",
+  "ok": true,
+  "asr": "学校在哪里",
+  "seed": 1234,
+  "same_seed_as_before": false,
+  "asr_same_as_before": null,
+  "len_now": 1.35,
+  "len_before": null
+ },
+ {
+  "text": "我的学校在哪里？",
+  "ok": true,
+  "asr": "我的学校在哪里",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.56,
+  "len_before": 1.56
+ },
+ {
+  "text": "学校在我家前面。",
+  "ok": true,
+  "asr": "学校在我家前面",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.837,
+  "len_before": 1.837
+ },
+ {
+  "text": "学校旁边有一个商店。",
+  "ok": true,
+  "asr": "学校旁边有一个商店",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 2.142,
+  "len_before": 2.142
+ },
+ {
+  "text": "学校后面有一个公园。",
+  "ok": true,
+  "asr": "学校后面有一个公园",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 2.23,
+  "len_before": 2.23
+ },
+ {
+  "text": "从家到学校很近。",
+  "ok": true,
+  "asr": "从家到学校很近",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.988,
+  "len_before": 1.988
+ }
+]

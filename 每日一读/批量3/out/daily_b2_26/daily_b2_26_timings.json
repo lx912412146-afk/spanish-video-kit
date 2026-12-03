@@ -1,0 +1,278 @@
+{
+ "voice": "qwen3_M1F5_25",
+ "file": "daily_b2_26.mp3",
+ "duration": 57.38,
+ "sentence_pause": 1.0,
+ "loudness": {
+  "integrated_lufs": -16.52,
+  "sentence_max_dev_lu": 0.37,
+  "short_term_std_lu": 0.98,
+  "short_term_std_full_lu": 0.97,
+  "peak_dbfs": -1.71,
+  "buzz_hz": 7628.9,
+  "buzz_db": 5.6,
+  "comb_db": -0.09
+ },
+ "voice_cfg": {
+  "label": "Qwen3-TTS 1.7B（克隆合成音色 Supertonic 3 M1+F5 0.25：更细、稍高的西语男声；真人感最强，2026-10-15 自然度机测 4.26，Supertonic 约 3.4）。2026-11-10 分级阅读第二批（原速）：加 safe_short_term 0.97 和 leveler_ladder，短时响度波动超过安全线时只对这一篇依次加强慢速电平再试（同 qwen3_M1F5_25_slow；默认一档 1.0 秒 ±4 dB 不变，已通过的篇目结果不变）。2026-11-24 每日一读第二批：leveler_ladder 末尾也加 0.4 秒 ±10 dB、0.3 秒 ±12 dB 两档（同 qwen3_M1F5_25_slow；B1-16 在句间 0.8 秒、前四档的短时响度波动是 1.11—1.00 LU）；只有前面各档都不过才会用到，已通过的篇目结果不变",
+  "engine": "worker",
+  "python": "self",
+  "script": "qwen3tts.py",
+  "mode": "clone",
+  "model_dir": "西班牙语/models/qwen3-base",
+  "language": "spanish",
+  "seed": 1234,
+  "num_threads": 4,
+  "dtype": "float32",
+  "ref_audio": "西班牙语/配音选型/参考音色/M1F5_25.wav",
+  "lead_in": 0.5,
+  "sentence_pause": 1.0,
+  "tail": 1.2,
+  "clause_pause": 0.28,
+  "lufs": -16.0,
+  "kbps": 128,
+  "debuzz": [],
+  "safe_short_term": 0.97,
+  "leveler_ladder": [
+   [
+    0.75,
+    6.0
+   ],
+   [
+    0.75,
+    8.0
+   ],
+   [
+    0.5,
+    8.0
+   ],
+   [
+    0.4,
+    10.0
+   ],
+   [
+    0.3,
+    12.0
+   ]
+  ],
+  "leveler_win": 0.3,
+  "leveler_rng": 12.0
+ },
+ "sentences": [
+  {
+   "k": 1,
+   "para": 1,
+   "start": 0.5,
+   "end": 2.27,
+   "parts": [
+    [
+     0.5,
+     2.27
+    ]
+   ],
+   "segments": [
+    "Las ciudades y el calor."
+   ],
+   "text": "Las ciudades y el calor.",
+   "read": "Las ciudades y el calor."
+  },
+  {
+   "k": 2,
+   "para": 2,
+   "start": 3.27,
+   "end": 8.05,
+   "parts": [
+    [
+     3.27,
+     4.54
+    ],
+    [
+     4.82,
+     8.05
+    ]
+   ],
+   "segments": [
+    "En pleno agosto,",
+    "salir a la calle a mediodía resulta casi insoportable."
+   ],
+   "text": "En pleno agosto, salir a la calle a mediodía resulta casi insoportable.",
+   "read": "En pleno agosto, salir a la calle a mediodía resulta casi insoportable."
+  },
+  {
+   "k": 3,
+   "para": 2,
+   "start": 9.05,
+   "end": 14.21,
+   "parts": [
+    [
+     9.05,
+     10.24
+    ],
+    [
+     10.52,
+     14.21
+    ]
+   ],
+   "segments": [
+    "El asfalto arde,",
+    "y a lo lejos cada edificio parece temblar en el aire caliente."
+   ],
+   "text": "El asfalto arde, y a lo lejos cada edificio parece temblar en el aire caliente.",
+   "read": "El asfalto arde, y a lo lejos cada edificio parece temblar en el aire caliente."
+  },
+  {
+   "k": 4,
+   "para": 2,
+   "start": 15.21,
+   "end": 19.28,
+   "parts": [
+    [
+     15.21,
+     15.71
+    ],
+    [
+     15.99,
+     19.28
+    ]
+   ],
+   "segments": [
+    "Por eso,",
+    "busco la sombra de los árboles y de los toldos de cada tienda."
+   ],
+   "text": "Por eso, busco la sombra de los árboles y de los toldos de cada tienda.",
+   "read": "Por eso, busco la sombra de los árboles y de los toldos de cada tienda."
+  },
+  {
+   "k": 5,
+   "para": 2,
+   "start": 20.28,
+   "end": 23.92,
+   "parts": [
+    [
+     20.28,
+     21.26
+    ],
+    [
+     21.54,
+     23.92
+    ]
+   ],
+   "segments": [
+    "Por el camino,",
+    "me mojo la cara en una pequeña fuente."
+   ],
+   "text": "Por el camino, me mojo la cara en una pequeña fuente.",
+   "read": "Por el camino, me mojo la cara en una pequeña fuente."
+  },
+  {
+   "k": 6,
+   "para": 2,
+   "start": 24.92,
+   "end": 27.94,
+   "parts": [
+    [
+     24.92,
+     25.9
+    ],
+    [
+     26.18,
+     27.94
+    ]
+   ],
+   "segments": [
+    "Aun así,",
+    "llego a casa empapado de sudor."
+   ],
+   "text": "Aun así, llego a casa empapado de sudor.",
+   "read": "Aun así, llego a casa empapado de sudor."
+  },
+  {
+   "k": 7,
+   "para": 3,
+   "start": 28.94,
+   "end": 34.4,
+   "parts": [
+    [
+     28.94,
+     34.4
+    ]
+   ],
+   "segments": [
+    "Las ciudades se calientan más que el campo porque el asfalto y el hormigón acumulan el calor del día."
+   ],
+   "text": "Las ciudades se calientan más que el campo porque el asfalto y el hormigón acumulan el calor del día.",
+   "read": "Las ciudades se calientan más que el campo porque el asfalto y el hormigón acumulan el calor del día."
+  },
+  {
+   "k": 8,
+   "para": 3,
+   "start": 35.4,
+   "end": 41.15,
+   "parts": [
+    [
+     35.4,
+     38.21
+    ],
+    [
+     38.49,
+     41.15
+    ]
+   ],
+   "segments": [
+    "Además, por la noche lo liberan poco a poco,",
+    "de modo que las calles apenas se refrescan."
+   ],
+   "text": "Además, por la noche lo liberan poco a poco, de modo que las calles apenas se refrescan.",
+   "read": "Además, por la noche lo liberan poco a poco, de modo que las calles apenas se refrescan."
+  },
+  {
+   "k": 9,
+   "para": 3,
+   "start": 42.15,
+   "end": 49.75,
+   "parts": [
+    [
+     42.15,
+     43.44
+    ],
+    [
+     43.72,
+     45.27
+    ],
+    [
+     45.55,
+     49.75
+    ]
+   ],
+   "segments": [
+    "No obstante,",
+    "el remedio es sencillo:",
+    "más arbolado, más agua en las plazas y tejados pintados de blanco."
+   ],
+   "text": "No obstante, el remedio es sencillo: más arbolado, más agua en las plazas y tejados pintados de blanco.",
+   "read": "No obstante, el remedio es sencillo: más arbolado, más agua en las plazas y tejados pintados de blanco."
+  },
+  {
+   "k": 10,
+   "para": 3,
+   "start": 50.75,
+   "end": 56.18,
+   "parts": [
+    [
+     50.75,
+     53.53
+    ],
+    [
+     53.81,
+     56.18
+    ]
+   ],
+   "segments": [
+    "Si las ciudades se diseñaran pensando en el calor,",
+    "el verano sería mucho más llevadero."
+   ],
+   "text": "Si las ciudades se diseñaran pensando en el calor, el verano sería mucho más llevadero.",
+   "read": "Si las ciudades se diseñaran pensando en el calor, el verano sería mucho más llevadero."
+  }
+ ]
+}

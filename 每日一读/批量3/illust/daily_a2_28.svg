@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 400 260" width="400" height="260">
+  <!-- 原创插图：参观城堡——绿色小山顶上的古老石头城堡，厚厚的城墙和一座圆形塔楼，一条窄窄的土路通上去，左边是山谷（水彩风格，纯 SVG，不对应任何真实城堡） -->
+  <defs>
+    <filter id="wc" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="7" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="3.2" xChannelSelector="R" yChannelSelector="G" result="d"/>
+      <feGaussianBlur in="d" stdDeviation="0.35"/>
+    </filter>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="5"/></filter>
+    <filter id="soft2" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="2"/></filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3" result="g"/>
+      <feColorMatrix in="g" type="matrix" values="0 0 0 0 0.45  0 0 0 0 0.38  0 0 0 0 0.3  0 0 0 0.09 0"/>
+    </filter>
+    <filter id="edge" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="5"/></filter>
+    <mask id="fade" maskUnits="userSpaceOnUse" x="0" y="0" width="400" height="260">
+      <rect x="7" y="7" width="386" height="246" rx="4" fill="#fff" filter="url(#edge)"/>
+    </mask>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d2e6ef"/><stop offset="0.6" stop-color="#e8f1ee"/><stop offset="1" stop-color="#f5f1e2"/>
+    </linearGradient>
+    <linearGradient id="hill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b9d68e"/><stop offset="0.5" stop-color="#a8cb80"/><stop offset="1" stop-color="#9cc175"/>
+    </linearGradient>
+    <linearGradient id="hillS" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.18"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c6dc9c"/><stop offset="1" stop-color="#b3d087"/>
+    </linearGradient>
+    <linearGradient id="stone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e2d8c8"/><stop offset="1" stop-color="#cbbda8"/>
+    </linearGradient>
+    <linearGradient id="tower" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ebe3d5"/><stop offset="0.4" stop-color="#ddd1bf"/><stop offset="1" stop-color="#bba98f"/>
+    </linearGradient>
+    <linearGradient id="path" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e9d6b0"/><stop offset="1" stop-color="#e2c79c"/>
+    </linearGradient>
+    <path id="tree" d="M-8,3 C-11,0 -9,-5 -5,-5 C-4,-9 2,-10 3,-6 C7,-7 10,-3 8,0 C10,3 7,5 3,4 C0,5 -5,5 -8,3 Z"/>
+  </defs>
+
+  <g mask="url(#fade)">
+    <!-- 天空 -->
+    <rect width="400" height="260" fill="url(#sky)"/>
+    <g filter="url(#wc)">
+      <!-- 被风吹长的云 -->
+      <g filter="url(#soft2)" fill="#ffffff" opacity="0.85">
+        <ellipse cx="340" cy="60" rx="34" ry="4"/><ellipse cx="356" cy="56" rx="18" ry="3.6"/><ellipse cx="190" cy="76" rx="30" ry="3.4"/><ellipse cx="204" cy="73" rx="14" ry="3"/>
+      </g>
+      <!-- 远山 -->
+      <path d="M0,142 C30,130 70,126 110,134 C140,140 170,130 210,136 C250,142 300,134 340,138 C370,141 390,138 400,140 L400,170 L0,170 Z" fill="#cfdcd2"/>
+      <!-- 山谷里的田野和小河 -->
+      <path d="M0,150 C50,146 120,148 200,152 C260,155 330,150 400,154 L400,262 L0,262 Z" fill="#d3e3b4"/>
+      <g opacity="0.9">
+        <path d="M0,160 L60,156 L70,168 L0,174 Z" fill="#e6e2b0"/><path d="M60,156 L120,158 L126,170 L70,168 Z" fill="#c3dba1"/>
+        <path d="M0,174 L70,168 L80,184 L0,192 Z" fill="#bcd69a"/><path d="M70,168 L126,170 L136,186 L80,184 Z" fill="#ecdcae"/>
+        <path d="M120,158 L180,160 L186,172 L126,170 Z" fill="#e2e6b8"/><path d="M126,170 L186,172 L192,188 L136,186 Z" fill="#c9dea6"/>
+      </g>
+      <path d="M0,198 C30,190 60,186 80,184 C100,182 120,178 150,176 C170,175 186,170 200,164" fill="none" stroke="#c4dde2" stroke-width="3.4" stroke-linecap="round"/>
+      <path d="M0,198 C30,190 60,186 80,184 C100,182 120,178 150,176 C170,175 186,170 200,164" fill="none" stroke="#e4f0ee" stroke-width="1" stroke-linecap="round"/>
+      <g fill="#9fbf86">
+        <use href="#tree" transform="translate(30,170)"/><use href="#tree" transform="translate(44,172) scale(0.8)"/><use href="#tree" transform="translate(108,176)"/><use href="#tree" transform="translate(150,166) scale(0.9)"/><use href="#tree" transform="translate(162,168) scale(0.7)"/><use href="#tree" transform="translate(96,192) scale(1.1)"/>
+      </g>
+      <g fill="#f6f0e4"><rect x="58" y="176" width="6" height="4"/><rect x="66" y="177" width="5" height="3.4"/></g>
+      <g fill="#e2a282"><path d="M57.6,176 L61,173.4 L64.4,176 Z"/><path d="M65.6,177 L68.5,174.8 L71.4,177 Z"/></g>
+
+      <!-- 绿色的小山 -->
+      <path d="M70,262 C92,244 120,226 146,206 C166,190 178,170 196,152 C210,139 222,132 240,129 C272,123 332,122 372,126 C394,128 404,132 410,136 L410,262 Z" fill="url(#hill)"/>
+      <path d="M70,262 C92,244 120,226 146,206 C166,190 178,170 196,152 C210,139 222,132 240,129 L252,128 C232,136 220,148 208,164 C190,190 166,214 140,236 C128,246 118,254 110,262 Z" fill="url(#hillS)" opacity="0.7"/>
+      <g fill="#97bd72" opacity="0.8">
+        <ellipse cx="380" cy="170" rx="16" ry="8"/><ellipse cx="364" cy="176" rx="10" ry="6"/><ellipse cx="200" cy="200" rx="12" ry="6"/>
+      </g>
+
+      <!-- 石头城堡：城墙 -->
+      <rect x="222" y="96" width="156" height="40" fill="url(#stone)"/>
+      <rect x="222" y="96" width="156" height="3.4" fill="#ece5d8"/>
+      <g fill="url(#stone)">
+        <rect x="222" y="89" width="7" height="8"/><rect x="235" y="89" width="7" height="8"/><rect x="296" y="89" width="7" height="8"/><rect x="309" y="89" width="7" height="8"/><rect x="322" y="89" width="7" height="8"/><rect x="335" y="89" width="7" height="8"/><rect x="348" y="89" width="7" height="8"/><rect x="361" y="89" width="7" height="8"/><rect x="371" y="89" width="7" height="8"/>
+      </g>
+      <g fill="#ece5d8"><rect x="222" y="89" width="7" height="1.6"/><rect x="235" y="89" width="7" height="1.6"/><rect x="296" y="89" width="7" height="1.6"/><rect x="309" y="89" width="7" height="1.6"/><rect x="322" y="89" width="7" height="1.6"/><rect x="335" y="89" width="7" height="1.6"/><rect x="348" y="89" width="7" height="1.6"/><rect x="361" y="89" width="7" height="1.6"/><rect x="371" y="89" width="7" height="1.6"/></g>
+      <!-- 城墙的厚度（右侧面） -->
+      <path d="M378,89 L386,93 L386,138 L378,136 Z" fill="#b9a991"/>
+      <g stroke="#bcae98" stroke-width="0.8" opacity="0.8">
+        <line x1="222" y1="108" x2="378" y2="108"/><line x1="222" y1="120" x2="378" y2="120"/>
+        <line x1="232" y1="99" x2="232" y2="108"/><line x1="296" y1="99" x2="296" y2="108"/><line x1="314" y1="99" x2="314" y2="108"/><line x1="340" y1="99" x2="340" y2="108"/><line x1="362" y1="99" x2="362" y2="108"/>
+        <line x1="240" y1="108" x2="240" y2="120"/><line x1="304" y1="108" x2="304" y2="120"/><line x1="352" y1="108" x2="352" y2="120"/><line x1="370" y1="108" x2="370" y2="120"/>
+        <line x1="230" y1="120" x2="230" y2="132"/><line x1="296" y1="120" x2="296" y2="132"/><line x1="360" y1="120" x2="360" y2="132"/>
+      </g>
+      <!-- 城门 -->
+      <path d="M318,136 L318,118 C318,108 340,108 340,118 L340,136 Z" fill="#e0d4c2"/>
+      <path d="M321,136 L321,119 C321,111 337,111 337,119 L337,136 Z" fill="#8a7462"/>
+      <g stroke="#76604f" stroke-width="0.8"><line x1="329" y1="112" x2="329" y2="136"/></g>
+      <!-- 墙上的箭孔 -->
+      <g fill="#8f7c6a"><rect x="298" y="110" width="2.4" height="8" rx="1"/><rect x="358" y="110" width="2.4" height="8" rx="1"/><rect x="236" y="110" width="2.4" height="8" rx="1"/></g>
+
+      <!-- 圆形塔楼 -->
+      <path d="M252,52 L290,52 L290,137 C282,141 260,141 252,137 Z" fill="url(#tower)"/>
+      <rect x="282" y="52" width="8" height="86" fill="#a8957b" opacity="0.35"/>
+      <rect x="256" y="52" width="4" height="86" fill="#ffffff" opacity="0.25"/>
+      <path d="M247,44 L295,44 L295,52 C287,56.4 255,56.4 247,52 Z" fill="url(#tower)"/>
+      <path d="M247,44 C255,46.6 287,46.6 295,44" fill="none" stroke="#efe8dc" stroke-width="1"/>
+      <path d="M252,55 C260,58 282,58 290,55 L290,58.6 C282,61 260,61 252,58.6 Z" fill="#a8957b" opacity="0.6"/>
+      <g fill="url(#tower)"><rect x="247" y="37" width="6" height="8"/><rect x="257" y="37.6" width="7" height="8.6"/><rect x="268" y="38" width="7" height="8.6"/><rect x="279" y="37.6" width="7" height="8.6"/><rect x="290" y="37" width="5" height="8"/></g>
+      <g stroke="#bcae98" stroke-width="0.8" opacity="0.75" fill="none">
+        <path d="M252,70 C262,72 280,72 290,70"/><path d="M252,90 C262,92 280,92 290,90"/><path d="M252,110 C262,112 280,112 290,110"/>
+        <line x1="262" y1="58" x2="262" y2="70"/><line x1="280" y1="71" x2="280" y2="90"/><line x1="266" y1="91" x2="266" y2="110"/><line x1="284" y1="111" x2="284" y2="130"/>
+      </g>
+      <g fill="#8f7c6a"><rect x="268" y="62" width="3" height="10" rx="1.5"/><rect x="268" y="96" width="3" height="10" rx="1.5"/></g>
+      <!-- 塔顶被风吹起的小三角旗（素色） -->
+      <line x1="271" y1="37" x2="271" y2="14" stroke="#9c8a76" stroke-width="1.4"/>
+      <path d="M271,15 C278,13 284,17 294,15 C288,19 290,21 294,25 C284,25 278,22 271,24 Z" fill="#e0886c"/>
+
+      <!-- 城堡底下的山顶草坡 -->
+      <path d="M214,140 C240,132 300,134 340,134 C370,134 396,136 410,140 L410,150 L214,150 Z" fill="#b2d189"/>
+
+      <!-- 上山的窄土路 -->
+      <path d="M244,196 C222,186 226,172 254,164 C282,156 302,146 329,137" fill="none" stroke="#dcc49a" stroke-width="6.4" stroke-linecap="round"/>
+      <path d="M244,196 C222,186 226,172 254,164 C282,156 302,146 329,137" fill="none" stroke="url(#path)" stroke-width="4.6" stroke-linecap="round"/>
+      <path d="M160,264 C166,246 196,236 226,230 C258,224 264,206 244,196" fill="none" stroke="#dcc49a" stroke-width="11" stroke-linecap="round"/>
+      <path d="M160,264 C166,246 196,236 226,230 C258,224 264,206 244,196" fill="none" stroke="url(#path)" stroke-width="8.6" stroke-linecap="round"/>
+      <g fill="#d6bb8e" opacity="0.8"><ellipse cx="190" cy="240" rx="3" ry="1.2"/><ellipse cx="236" cy="226" rx="2.4" ry="1"/><ellipse cx="248" cy="166" rx="2" ry="0.8"/><ellipse cx="300" cy="150" rx="1.8" ry="0.8"/></g>
+
+      <!-- 前景的草和野花（草被风吹弯） -->
+      <path d="M0,232 C60,226 120,236 180,250 L180,262 L0,262 Z" fill="url(#fg)"/>
+      <g stroke="#8fb36b" stroke-width="1" stroke-linecap="round" fill="none" opacity="0.85">
+        <path d="M20,246 q3,-5 7,-8 M26,246 q3,-4 7,-6 M30,246 q2,-4 6,-6 M86,248 q3,-5 7,-8 M92,248 q3,-4 7,-6 M300,226 q3,-5 7,-8 M306,226 q3,-4 7,-6 M346,240 q3,-5 7,-8 M352,240 q3,-4 7,-6 M210,250 q3,-5 7,-8 M216,250 q3,-4 7,-6 M370,212 q3,-4 6,-6 M376,212 q3,-4 6,-6"/>
+      </g>
+      <g fill="#f8f2e6"><circle cx="28" cy="240" r="1.4"/><circle cx="90" cy="242" r="1.4"/><circle cx="306" cy="220" r="1.3"/><circle cx="350" cy="234" r="1.4"/></g>
+      <g fill="#f3d27e"><circle cx="24" cy="242" r="1.3"/><circle cx="214" cy="244" r="1.3"/><circle cx="374" cy="206" r="1.2"/></g>
+    </g>
+
+    <!-- 城堡投在山顶上的影子 -->
+    <g filter="url(#soft2)" opacity="0.18" fill="#5f7a45">
+      <ellipse cx="300" cy="140" rx="84" ry="3.4"/>
+    </g>
+    <!-- 纸纹 -->
+    <rect width="400" height="260" filter="url(#grain)"/>
+  </g>
+</svg>

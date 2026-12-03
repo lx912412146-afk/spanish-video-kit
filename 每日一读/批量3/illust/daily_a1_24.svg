@@ -1,0 +1,227 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 400 260" width="400" height="260">
+  <!-- 原创插图：晚上开着落地灯的客厅（水彩风格，纯 SVG 手绘，无外部素材） -->
+  <defs>
+    <filter id="wc" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="7" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="3.2" xChannelSelector="R" yChannelSelector="G" result="d"/>
+      <feGaussianBlur in="d" stdDeviation="0.35"/>
+    </filter>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="5"/></filter>
+    <filter id="soft2" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="2"/></filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3" result="g"/>
+      <feColorMatrix in="g" type="matrix" values="0 0 0 0 0.45  0 0 0 0 0.38  0 0 0 0 0.3  0 0 0 0.09 0"/>
+    </filter>
+    <filter id="edge" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="5"/></filter>
+    <mask id="fade" maskUnits="userSpaceOnUse" x="0" y="0" width="400" height="260">
+      <rect x="7" y="7" width="386" height="246" rx="4" fill="#fff" filter="url(#edge)"/>
+    </mask>
+    <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#faf0e1"/><stop offset="0.6" stop-color="#f6e6d1"/><stop offset="1" stop-color="#f1dcc2"/></linearGradient>
+    <linearGradient id="side" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f1e2cc"/><stop offset="1" stop-color="#ead5b8"/></linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e0c39f"/><stop offset="1" stop-color="#d2b089"/></linearGradient>
+    <linearGradient id="night" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5f7c9e"/><stop offset="1" stop-color="#8fa8c0"/></linearGradient>
+    <linearGradient id="sofa" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8db1cf"/><stop offset="0.5" stop-color="#7ea4c4"/><stop offset="1" stop-color="#6a91b3"/></linearGradient>
+    <linearGradient id="sofaArm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7a9fbf"/><stop offset="1" stop-color="#668caf"/></linearGradient>
+    <linearGradient id="cushO" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f4b27a"/><stop offset="1" stop-color="#e68f52"/></linearGradient>
+    <linearGradient id="shelf" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d9b48a"/><stop offset="1" stop-color="#c49c70"/></linearGradient>
+    <linearGradient id="shelfIn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c19a6f"/><stop offset="1" stop-color="#d6b48d"/></linearGradient>
+    <linearGradient id="curt" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e7b38a"/><stop offset="0.5" stop-color="#f0c49f"/><stop offset="1" stop-color="#dca47b"/></linearGradient>
+    <linearGradient id="shade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fdeec4"/><stop offset="1" stop-color="#f8d68f"/></linearGradient>
+    <linearGradient id="pot" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d4835c"/><stop offset="0.45" stop-color="#e59b74"/><stop offset="1" stop-color="#c8734d"/></linearGradient>
+    <linearGradient id="table" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d8b48a"/><stop offset="1" stop-color="#c9a275"/></linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#fff3c9" stop-opacity="0.85"/><stop offset="0.45" stop-color="#fde6b0" stop-opacity="0.35"/><stop offset="1" stop-color="#fde6b0" stop-opacity="0"/></radialGradient>
+    <path id="bleaf" d="M0,0 C3,-6 10,-7 13,0 C10,6 3,6 0,0 Z"/>
+    <path id="bigleaf" d="M0,0 C6,-10 22,-12 30,0 C22,10 6,10 0,0 Z"/>
+  </defs>
+
+  <g mask="url(#fade)">
+    <!-- 墙、两侧墙角、地板 -->
+    <rect width="400" height="260" fill="url(#wall)"/>
+    <polygon points="0,0 24,0 24,150 0,166" fill="url(#side)"/>
+    <polygon points="400,0 376,0 376,150 400,166" fill="url(#side)"/>
+    <polygon points="0,166 24,150 376,150 400,166 400,260 0,260" fill="url(#floor)"/>
+    <g stroke="#c8a47c" stroke-width="0.8" opacity="0.55">
+      <line x1="0" y1="180" x2="400" y2="180"/><line x1="0" y1="200" x2="400" y2="200"/><line x1="0" y1="224" x2="400" y2="224"/><line x1="0" y1="250" x2="400" y2="250"/>
+      <line x1="40" y1="150" x2="22" y2="166"/><line x1="360" y1="150" x2="378" y2="166"/>
+    </g>
+    <rect x="24" y="145" width="352" height="5" fill="#ecd9bf"/>
+    <g filter="url(#wc)">
+<!-- 后墙左边的窗：夜里的蓝天、月亮 -->
+      <rect x="72" y="60" width="78" height="66" fill="url(#night)"/>
+      <path d="M128,74 a8,8 0 1,0 6,13 a6.5,6.5 0 1,1 -6,-13 Z" fill="#f6ecc8"/>
+      <g fill="#f4ecd2"><circle cx="88" cy="74" r="1"/><circle cx="104" cy="68" r="0.8"/><circle cx="96" cy="92" r="0.9"/><circle cx="140" cy="104" r="0.8"/></g>
+      <path d="M72,112 L84,104 L96,108 L108,100 L122,106 L136,102 L150,108 L150,126 L72,126 Z" fill="#6f87a3" opacity="0.8"/>
+      <g fill="#f5e3b4" opacity="0.85"><rect x="88" y="112" width="3" height="3"/><rect x="114" y="110" width="3" height="3"/><rect x="138" y="113" width="3" height="3"/></g>
+      <g fill="none" stroke="#eedcc0"><rect x="70" y="58" width="82" height="70" stroke-width="5"/><line x1="111" y1="58" x2="111" y2="128" stroke-width="3.5"/></g>
+      <rect x="64" y="126" width="94" height="5" rx="1.5" fill="#ecd7b8"/>
+      <path d="M60,52 C66,80 62,110 68,140 L84,140 C80,110 82,80 78,52 Z" fill="url(#curt)"/>
+      <path d="M162,52 C156,80 160,110 154,140 L138,140 C142,110 140,80 144,52 Z" fill="url(#curt)"/>
+      <rect x="56" y="49" width="110" height="3.5" rx="1.5" fill="#c9a77f"/>
+      <!-- 对面的书架 -->
+      <rect x="226" y="52" width="114" height="96" fill="url(#shelf)"/>
+      <rect x="232" y="58" width="102" height="86" fill="url(#shelfIn)"/>
+      <rect x="234" y="63" width="5" height="15" fill="#d98b62"/>
+      <rect x="234" y="66" width="5" height="1.2" fill="#ffffff" opacity="0.35"/>
+      <rect x="239.6" y="65" width="4" height="13" fill="#8fb0c9"/>
+      <rect x="239.6" y="68" width="4" height="1.2" fill="#ffffff" opacity="0.35"/>
+      <rect x="244.2" y="64" width="4" height="14" fill="#9cbf9a"/>
+      <rect x="244.2" y="67" width="4" height="1.2" fill="#ffffff" opacity="0.35"/>
+      <rect x="248.79999999999998" y="59" width="5" height="19" fill="#d98b62"/>
+      <rect x="248.79999999999998" y="62" width="5" height="1.2" fill="#ffffff" opacity="0.35"/>
+      <rect x="254.39999999999998" y="59" width="4" height="19" fill="#c98f86"/>
+      <rect x="254.39999999999998" y="62" width="4" height="1.2" fill="#ffffff" opacity="0.35"/>
+      <rect x="259.0" y="63" width="5" height="15" fill="#f1e3c8"/>
+      <rect x="259.0" y="66" width="5" height="1.2" fill="#ffffff" opacity="0.35"/>
+      <rect x="264.6" y="61" width="6" height="17" fill="#e7c47a"/>
+      <rect x="264.6" y="64" width="6" height="1.2" fill="#ffffff" opacity="0.35"/>
+      <rect x="271.20000000000005" y="59" width="4" height="19" fill="#9cbf9a"/>
+      <rect x="271.20000000000005" y="62" width="4" height="1.2" fill="#ffffff" opacity="0.35"/>
+      <rect x="283.80000000000007" y="60" width="7" height="18" fill="#c98f86"/>
+      <rect x="283.80000000000007" y="63" width="7" height="1.2" fill="#ffffff" opacity="0.35"/>
+      <rect x="291.4000000000001" y="62" width="6" height="16" fill="#e3a27f"/>
+      <rect x="291.4000000000001" y="65" width="6" height="1.2" fill="#ffffff" opacity="0.35"/>
+      <rect x="298.0000000000001" y="63" width="5" height="15" fill="#c98f86"/>
+      <rect x="298.0000000000001" y="66" width="5" height="1.2" fill="#ffffff" opacity="0.35"/>
+      <rect x="309.60000000000014" y="60" width="6" height="18" fill="#c98f86"/>
+      <rect x="309.60000000000014" y="63" width="6" height="1.2" fill="#ffffff" opacity="0.35"/>
+      <polygon points="316.20000000000016,78 321.20000000000016,78 329.20000000000016,66 324.20000000000016,63" fill="#e7c47a"/>
+      <rect x="230" y="78" width="106" height="2.6" fill="#c79f74"/>
+      <rect x="234" y="82" width="5" height="18" fill="#b9876a"/>
+      <rect x="234" y="85" width="5" height="1.2" fill="#ffffff" opacity="0.35"/>
+      <rect x="239.6" y="85" width="7" height="15" fill="#9cbf9a"/>
+      <rect x="239.6" y="88" width="7" height="1.2" fill="#ffffff" opacity="0.35"/>
+      <rect x="247.2" y="82" width="4" height="18" fill="#e7c47a"/>
+      <rect x="247.2" y="85" width="4" height="1.2" fill="#ffffff" opacity="0.35"/>
+      <rect x="251.79999999999998" y="87" width="5" height="13" fill="#f1e3c8"/>
+      <rect x="251.79999999999998" y="90" width="5" height="1.2" fill="#ffffff" opacity="0.35"/>
+      <rect x="257.4" y="87" width="4" height="13" fill="#f1e3c8"/>
+      <rect x="257.4" y="90" width="4" height="1.2" fill="#ffffff" opacity="0.35"/>
+      <polygon points="262.0,100 267.0,100 275.0,84 270.0,81" fill="#f1e3c8"/>
+      <rect x="276.0" y="85" width="5" height="15" fill="#a9c98f"/>
+      <rect x="276.0" y="88" width="5" height="1.2" fill="#ffffff" opacity="0.35"/>
+      <rect x="281.6" y="82" width="7" height="18" fill="#d98b62"/>
+      <rect x="281.6" y="85" width="7" height="1.2" fill="#ffffff" opacity="0.35"/>
+      <rect x="289.20000000000005" y="85" width="6" height="15" fill="#a9c98f"/>
+      <rect x="289.20000000000005" y="88" width="6" height="1.2" fill="#ffffff" opacity="0.35"/>
+      <polygon points="295.80000000000007,100 300.80000000000007,100 308.80000000000007,87 303.80000000000007,84" fill="#e3a27f"/>
+      <rect x="309.80000000000007" y="84" width="4" height="16" fill="#a9c98f"/>
+      <rect x="309.80000000000007" y="87" width="4" height="1.2" fill="#ffffff" opacity="0.35"/>
+      <rect x="314.4000000000001" y="83" width="5" height="17" fill="#d98b62"/>
+      <rect x="314.4000000000001" y="86" width="5" height="1.2" fill="#ffffff" opacity="0.35"/>
+      <rect x="320.0000000000001" y="87" width="5" height="13" fill="#8fb0c9"/>
+      <rect x="320.0000000000001" y="90" width="5" height="1.2" fill="#ffffff" opacity="0.35"/>
+      <rect x="230" y="100" width="106" height="2.6" fill="#c79f74"/>
+      <rect x="234" y="105" width="5" height="17" fill="#8fb0c9"/>
+      <rect x="234" y="108" width="5" height="1.2" fill="#ffffff" opacity="0.35"/>
+      <rect x="239.6" y="109" width="5" height="13" fill="#d98b62"/>
+      <rect x="239.6" y="112" width="5" height="1.2" fill="#ffffff" opacity="0.35"/>
+      <rect x="245.2" y="104" width="6" height="18" fill="#e7c47a"/>
+      <rect x="245.2" y="107" width="6" height="1.2" fill="#ffffff" opacity="0.35"/>
+      <rect x="251.79999999999998" y="106" width="6" height="16" fill="#8fb0c9"/>
+      <rect x="251.79999999999998" y="109" width="6" height="1.2" fill="#ffffff" opacity="0.35"/>
+      <rect x="258.4" y="103" width="6" height="19" fill="#e7c47a"/>
+      <rect x="258.4" y="106" width="6" height="1.2" fill="#ffffff" opacity="0.35"/>
+      <rect x="273.0" y="108" width="5" height="14" fill="#9cbf9a"/>
+      <rect x="273.0" y="111" width="5" height="1.2" fill="#ffffff" opacity="0.35"/>
+      <polygon points="278.6,122 283.6,122 291.6,110 286.6,107" fill="#f1e3c8"/>
+      <rect x="292.6" y="105" width="5" height="17" fill="#d98b62"/>
+      <rect x="292.6" y="108" width="5" height="1.2" fill="#ffffff" opacity="0.35"/>
+      <rect x="298.20000000000005" y="106" width="4" height="16" fill="#7f9fb8"/>
+      <rect x="298.20000000000005" y="109" width="4" height="1.2" fill="#ffffff" opacity="0.35"/>
+      <rect x="302.80000000000007" y="108" width="7" height="14" fill="#f1e3c8"/>
+      <rect x="302.80000000000007" y="111" width="7" height="1.2" fill="#ffffff" opacity="0.35"/>
+      <rect x="310.4000000000001" y="103" width="5" height="19" fill="#7f9fb8"/>
+      <rect x="310.4000000000001" y="106" width="5" height="1.2" fill="#ffffff" opacity="0.35"/>
+      <rect x="316.0000000000001" y="107" width="5" height="15" fill="#7f9fb8"/>
+      <rect x="316.0000000000001" y="110" width="5" height="1.2" fill="#ffffff" opacity="0.35"/>
+      <rect x="230" y="122" width="106" height="2.6" fill="#c79f74"/>
+      <rect x="234" y="127" width="6" height="17" fill="#a9c98f"/>
+      <rect x="234" y="130" width="6" height="1.2" fill="#ffffff" opacity="0.35"/>
+      <rect x="240.6" y="125" width="4" height="19" fill="#a9c98f"/>
+      <rect x="240.6" y="128" width="4" height="1.2" fill="#ffffff" opacity="0.35"/>
+      <rect x="245.2" y="126" width="6" height="18" fill="#7f9fb8"/>
+      <rect x="245.2" y="129" width="6" height="1.2" fill="#ffffff" opacity="0.35"/>
+      <polygon points="251.79999999999998,144 255.79999999999998,144 263.79999999999995,132 259.79999999999995,129" fill="#a9c98f"/>
+      <rect x="264.79999999999995" y="131" width="5" height="13" fill="#7f9fb8"/>
+      <rect x="264.79999999999995" y="134" width="5" height="1.2" fill="#ffffff" opacity="0.35"/>
+      <rect x="270.4" y="127" width="5" height="17" fill="#8fb0c9"/>
+      <rect x="270.4" y="130" width="5" height="1.2" fill="#ffffff" opacity="0.35"/>
+      <rect x="276.0" y="129" width="7" height="15" fill="#9cbf9a"/>
+      <rect x="276.0" y="132" width="7" height="1.2" fill="#ffffff" opacity="0.35"/>
+      <polygon points="283.6,144 290.6,144 298.6,130 291.6,127" fill="#8fb0c9"/>
+      <rect x="299.6" y="131" width="7" height="13" fill="#b9876a"/>
+      <rect x="299.6" y="134" width="7" height="1.2" fill="#ffffff" opacity="0.35"/>
+      <polygon points="307.20000000000005,144 312.20000000000005,144 320.20000000000005,133 315.20000000000005,130" fill="#f1e3c8"/>
+      <rect x="321.20000000000005" y="131" width="7" height="13" fill="#c98f86"/>
+      <rect x="321.20000000000005" y="134" width="7" height="1.2" fill="#ffffff" opacity="0.35"/>
+      <rect x="230" y="144" width="106" height="2.6" fill="#c79f74"/>
+      <rect x="222" y="48" width="122" height="5" rx="1.5" fill="#dcbb93"/>
+      <!-- 角落里的大盆绿植 -->
+      <g stroke="#6f9f55" stroke-width="1.8" fill="none" stroke-linecap="round">
+        <path d="M364,122 C360,100 352,86 346,72"/><path d="M366,122 C368,98 374,82 382,70"/><path d="M365,122 C364,104 366,86 364,62"/><path d="M364,122 C356,110 350,104 344,100"/>
+      </g>
+      <g fill="#6aa357">
+        <use href="#bigleaf" transform="translate(346,72) rotate(-125) scale(0.8)"/><use href="#bigleaf" transform="translate(382,70) rotate(-55) scale(0.8)"/>
+        <use href="#bigleaf" transform="translate(364,62) rotate(-92) scale(0.85)"/><use href="#bigleaf" transform="translate(344,100) rotate(-160) scale(0.75)"/>
+        <use href="#bigleaf" transform="translate(366,96) rotate(-20) scale(0.75)"/>
+      </g>
+      <g fill="#86bb6c"><use href="#bigleaf" transform="translate(360,86) rotate(-140) scale(0.6)"/><use href="#bigleaf" transform="translate(368,80) rotate(-60) scale(0.6)"/></g>
+      <path d="M348,122 L382,122 L377,150 L353,150 Z" fill="url(#pot)"/>
+      <rect x="345" y="118" width="40" height="6" rx="2" fill="#dc9067"/>
+      <!-- 沙发前面的地毯和小茶几 -->
+      <polygon points="100,155 300,155 332,214 68,214" fill="#f2e3cb"/>
+      <polygon points="100,155 300,155 332,214 68,214" fill="none" stroke="#d99a77" stroke-width="3"/>
+      <polygon points="108,160 292,160 320,209 80,209" fill="none" stroke="#e6bc98" stroke-width="1.2" stroke-dasharray="4 3"/>
+      <g fill="#a98058"><rect x="150" y="172" width="3" height="10" opacity="0.75"/><rect x="242" y="172" width="3" height="10" opacity="0.75"/></g>
+      <polygon points="142,160 252,160 260,173 134,173" fill="url(#table)"/>
+      <rect x="134" y="173" width="126" height="4.5" fill="#b88f64"/>
+      <g fill="#a98058"><rect x="138" y="177" width="4.5" height="13"/><rect x="251.5" y="177" width="4.5" height="13"/></g>
+      <!-- 茶几上的扑克牌（只画牌背） -->
+      <g>
+        <polygon points="160,165 173,165 174,170.5 159,170.5" fill="#f7f1e6"/><polygon points="161,164 174,164 175,169.5 160,169.5" fill="#d9685a"/><polygon points="162.6,165 172.6,165 173.3,168.4 161.8,168.4" fill="none" stroke="#f3c7bd" stroke-width="0.6"/>
+        <polygon points="194,163.5 206,162.5 208,168 195,169.5" fill="#d9685a"/><polygon points="210,165.5 222,166 222,171.5 209,171" fill="#d9685a"/><polygon points="224,163.5 235,165 234,170.5 222,169" fill="#d9685a"/>
+        <g fill="none" stroke="#f3c7bd" stroke-width="0.6"><polygon points="195.5,164.6 205,163.6 206.6,167.4 196.3,168.5"/><polygon points="211,166.6 221,167 221,170.4 210.4,170"/><polygon points="224.8,164.6 233.8,165.9 233,169.5 223.6,168.2"/></g>
+      </g>
+      <!-- 落地灯（开着） -->
+      <ellipse cx="44" cy="104" rx="78" ry="70" fill="url(#glow)"/>
+      <rect x="42.3" y="108" width="3.4" height="140" fill="#b49f84"/>
+      <ellipse cx="44" cy="249" rx="13" ry="3.5" fill="#a28d72"/>
+      <path d="M27,84 L61,84 L69,112 L19,112 Z" fill="url(#shade)"/>
+      <path d="M19,112 L69,112 L68,115 L20,115 Z" fill="#efc77c"/>
+      <ellipse cx="44" cy="115" rx="21" ry="3.2" fill="#fff6dc" opacity="0.9"/>
+      <path d="M33,88 L30,108" stroke="#fffaf0" stroke-width="2.5" opacity="0.6"/>
+      <!-- 蓝色沙发（从背后看）和两个橙色靠垫 -->
+<!-- 两个方形靠垫斜靠在靠背上 -->
+      <g transform="translate(141,196) rotate(-10)">
+        <path d="M-27,-27 Q0,-22.5 27,-27 Q22.5,0 27,27 Q0,22.5 -27,27 Q-22.5,0 -27,-27 Z" fill="url(#cushO)"/>
+        <path d="M-27,-27 Q0,-22.5 27,-27 Q14,-19 0,-19.5 Q-14,-19 -27,-27 Z" fill="#f8c493" opacity="0.7"/>
+        <path d="M-21.5,-20 Q0,-16.8 21.5,-20 Q18.2,0 21.5,20 Q0,16.8 -21.5,20 Q-18.2,0 -21.5,-20 Z" fill="none" stroke="#c9733c" stroke-width="1" stroke-dasharray="2.6 2" opacity="0.85"/>
+        <path d="M-27,-27 Q0,-22.5 27,-27" stroke="#d77d43" stroke-width="1.2" fill="none" opacity="0.7"/>
+      </g>
+      <g transform="translate(245,196) rotate(10)">
+        <path d="M-27,-27 Q0,-22.5 27,-27 Q22.5,0 27,27 Q0,22.5 -27,27 Q-22.5,0 -27,-27 Z" fill="url(#cushO)"/>
+        <path d="M-27,-27 Q0,-22.5 27,-27 Q14,-19 0,-19.5 Q-14,-19 -27,-27 Z" fill="#f8c493" opacity="0.7"/>
+        <path d="M-21.5,-20 Q0,-16.8 21.5,-20 Q18.2,0 21.5,20 Q0,16.8 -21.5,20 Q-18.2,0 -21.5,-20 Z" fill="none" stroke="#c9733c" stroke-width="1" stroke-dasharray="2.6 2" opacity="0.85"/>
+        <path d="M-27,-27 Q0,-22.5 27,-27" stroke="#d77d43" stroke-width="1.2" fill="none" opacity="0.7"/>
+      </g>
+      <path d="M62,262 L62,222 C62,213 68,209 77,209 L94,209 C95,201 101,196 112,196 L288,196 C299,196 305,201 306,209 L323,209 C332,209 338,213 338,222 L338,262 Z" fill="url(#sofa)"/>
+      <path d="M62,262 L62,222 C62,213 68,209 77,209 L94,209 L94,262 Z" fill="url(#sofaArm)"/>
+      <path d="M306,209 L323,209 C332,209 338,213 338,222 L338,262 L306,262 Z" fill="url(#sofaArm)"/>
+      <path d="M96,206 C97,200 103,197 112,197 L288,197 C297,197 303,200 304,206 C290,203 110,203 96,206 Z" fill="#a6c4dd"/>
+      <path d="M64,218 C65,212 70,210 77,210 L93,210 L93,216 C84,215 72,215 64,218 Z" fill="#9ab9d4"/>
+      <path d="M307,210 L323,210 C330,210 335,212 336,218 C328,215 316,215 307,216 Z" fill="#94b4cf"/>
+      <path d="M68,214 C72,212 80,212 90,212 M312,212 L326,212 C330,212 333,214 334,216" stroke="#9ab9d3" stroke-width="2" fill="none" opacity="0.7"/>
+      <path d="M100,226 C170,232 232,232 300,226" stroke="#6b90b1" stroke-width="1.2" fill="none" opacity="0.6"/>
+      <g stroke="#6b90b1" stroke-width="1" opacity="0.5"><line x1="150" y1="232" x2="150" y2="262"/><line x1="200" y1="233" x2="200" y2="262"/><line x1="250" y1="232" x2="250" y2="262"/></g>
+      <ellipse cx="132" cy="205" rx="40" ry="5" fill="#fff4d6" opacity="0.25"/>
+      <path d="M64,222 C64,214 70,211 78,211" stroke="#fff4d6" stroke-width="2" fill="none" opacity="0.45"/>
+    </g>
+
+    <!-- 地面阴影 -->
+    <g filter="url(#soft2)" fill="#8a6a4a">
+      <g opacity="0.16"><ellipse cx="197" cy="191" rx="66" ry="3"/><ellipse cx="365" cy="151" rx="20" ry="2.5"/><ellipse cx="283" cy="150" rx="62" ry="2.5"/></g>
+    </g>
+    <!-- 纸纹 -->
+    <rect width="400" height="260" filter="url(#grain)"/>
+  </g>
+</svg>

@@ -1,0 +1,139 @@
+{
+ "id": "daily_c1_28",
+ "level": "C1",
+ "no": 28,
+ "title_es": "La belleza de las matemáticas",
+ "title_zh": "数学之美",
+ "slogan": "每日一读 积少成多",
+ "voice": "qwen3_M1F5_25",
+ "_说明": "西班牙语每日一读 C1 第 28 篇。原创短文。主要语法：过去未完成时（me parecían），de adulto，简单过去时 descubrí 引出两个并列的 que 从句，no…sino… 对照，tener algo de，sobrar 的与格结构（no le sobra nada），a la vez，Me desconcierta que + 现在虚拟式（describan），quizá + 现在虚拟式（sepamos）。8 句，138 词。第一人称叙述者是男性（de adulto）。特别判断：第 1 句 una concha de nautilo, un girasol y un compás、第 2 句 círculos, triángulos y una espiral 是名词列举，nautilo、círculos 后的逗号不停顿，已登记。nautilo 是鹦鹉螺。第 4 句只说贝壳沿螺旋生长而形状不变、向日葵遵循类似的规律，不提具体数列、比例和人名，全篇也不写任何数字；第 3 句的 cifras 是“数字”这个词本身。第 4 句用 descubrí，不用 supe：supe 和 supo 只差非重读的词尾，前面又是 adulto，识别可能按第三人称补全。第 2 句不写 asoma una hoja，asoma una 元音相连容易吞掉 una，改为 hay una hoja en la que tracé…；用重读词尾的 tracé，不用 he trazado，免得 hoja 后面的 he 被听成 ha。第 8 句 las 指 las matemáticas。标题里的 belleza 太基础、matemáticas 是同源词，没有放进词汇表。插图里木桌上的鹦鹉螺壳、向日葵、圆规和画着几何图形的纸对应第 1、2 句。",
+ "no_pause_commas": {
+  "1": [
+   {
+    "after": "nautilo,",
+    "why": "列举：una concha de nautilo, un girasol y un compás（A, B y C）"
+   }
+  ],
+  "2": [
+   {
+    "after": "círculos,",
+    "why": "列举：círculos, triángulos y una espiral（A, B y C）"
+   }
+  ]
+ },
+ "vocab": [
+  [
+   "concha",
+   "贝壳",
+   "concha"
+  ],
+  [
+   "nautilo",
+   "鹦鹉螺",
+   "nautilo"
+  ],
+  [
+   "girasol",
+   "向日葵",
+   "girasol"
+  ],
+  [
+   "compás",
+   "圆规",
+   "compás"
+  ],
+  [
+   "trazar",
+   "画出",
+   "tracé"
+  ],
+  [
+   "castigo",
+   "惩罚",
+   "castigo"
+  ],
+  [
+   "cifra",
+   "数字",
+   "cifras"
+  ],
+  [
+   "semejante",
+   "类似的",
+   "semejante"
+  ],
+  [
+   "desvelar",
+   "揭示",
+   "desvelar"
+  ],
+  [
+   "oculto",
+   "隐秘的",
+   "oculto"
+  ],
+  [
+   "demostración",
+   "证明",
+   "demostración"
+  ],
+  [
+   "sobrar",
+   "多余",
+   "sobra"
+  ],
+  [
+   "a la vez",
+   "同时",
+   "a la vez"
+  ],
+  [
+   "desconcertar",
+   "使困惑",
+   "desconcierta"
+  ],
+  [
+   "exactitud",
+   "精确",
+   "exactitud"
+  ]
+ ],
+ "paras": [
+  [
+   {
+    "es": "En mi mesa de madera conviven una concha de nautilo, un girasol y un compás.",
+    "zh": "我的木桌上，一只鹦鹉螺壳、一朵向日葵和一个圆规比邻而居。"
+   },
+   {
+    "es": "Debajo del compás hay una hoja en la que tracé círculos, triángulos y una espiral.",
+    "zh": "圆规下压着一张纸，上面是我画的圆、三角形和一条螺旋线。"
+   },
+   {
+    "es": "En el colegio, las matemáticas me parecían un castigo hecho de cifras sin sentido.",
+    "zh": "上学时，数学在我看来是一种惩罚，由一堆毫无意义的数字堆砌而成。"
+   },
+   {
+    "es": "Solo de adulto descubrí que la concha crece en espiral sin cambiar de forma, y que el girasol sigue una ley semejante.",
+    "zh": "直到成年，我才发现鹦鹉螺壳沿着螺旋生长，形状却始终不变，而向日葵也遵循着类似的规律。"
+   }
+  ],
+  [
+   {
+    "es": "Desde entonces no veo las matemáticas como un cálculo, sino como el arte de desvelar un orden oculto.",
+    "zh": "从那以后，我不再把数学看作计算，而是看作一门揭示隐秘秩序的艺术。"
+   },
+   {
+    "es": "Una buena demostración tiene algo de poema: no le sobra nada, y su final parece a la vez sorprendente e inevitable.",
+    "zh": "一个好的证明颇有几分诗意：没有一处多余，结论既出人意料，又顺理成章。"
+   },
+   {
+    "es": "Me desconcierta que unas ideas nacidas en la mente humana describan con tanta exactitud una concha.",
+    "zh": "令我困惑的是，诞生于人类头脑中的观念，竟能如此精确地描述一只贝壳。"
+   },
+   {
+    "es": "Quizá nunca sepamos si las inventamos o las descubrimos, pero esa duda forma parte de su belleza.",
+    "zh": "我们也许永远无法知道，数学是被发明的还是被发现的，但这份疑问本身就是它美的一部分。"
+   }
+  ]
+ ]
+}

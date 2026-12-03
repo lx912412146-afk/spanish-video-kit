@@ -1,0 +1,263 @@
+{
+ "voice": "qwen3_M1F5_25",
+ "file": "daily_b2_29.mp3",
+ "duration": 57.63,
+ "sentence_pause": 1.0,
+ "loudness": {
+  "integrated_lufs": -16.49,
+  "sentence_max_dev_lu": 0.7,
+  "short_term_std_lu": 0.95,
+  "short_term_std_full_lu": 0.96,
+  "peak_dbfs": -1.7,
+  "buzz_hz": 10637.7,
+  "buzz_db": 7.3,
+  "comb_db": -0.11
+ },
+ "voice_cfg": {
+  "label": "Qwen3-TTS 1.7B（克隆合成音色 Supertonic 3 M1+F5 0.25：更细、稍高的西语男声；真人感最强，2026-10-15 自然度机测 4.26，Supertonic 约 3.4）。2026-11-10 分级阅读第二批（原速）：加 safe_short_term 0.97 和 leveler_ladder，短时响度波动超过安全线时只对这一篇依次加强慢速电平再试（同 qwen3_M1F5_25_slow；默认一档 1.0 秒 ±4 dB 不变，已通过的篇目结果不变）。2026-11-24 每日一读第二批：leveler_ladder 末尾也加 0.4 秒 ±10 dB、0.3 秒 ±12 dB 两档（同 qwen3_M1F5_25_slow；B1-16 在句间 0.8 秒、前四档的短时响度波动是 1.11—1.00 LU）；只有前面各档都不过才会用到，已通过的篇目结果不变",
+  "engine": "worker",
+  "python": "self",
+  "script": "qwen3tts.py",
+  "mode": "clone",
+  "model_dir": "西班牙语/models/qwen3-base",
+  "language": "spanish",
+  "seed": 1234,
+  "num_threads": 4,
+  "dtype": "float32",
+  "ref_audio": "西班牙语/配音选型/参考音色/M1F5_25.wav",
+  "lead_in": 0.5,
+  "sentence_pause": 1.0,
+  "tail": 1.2,
+  "clause_pause": 0.28,
+  "lufs": -16.0,
+  "kbps": 128,
+  "debuzz": [],
+  "safe_short_term": 0.97,
+  "leveler_ladder": [
+   [
+    0.75,
+    6.0
+   ],
+   [
+    0.75,
+    8.0
+   ],
+   [
+    0.5,
+    8.0
+   ],
+   [
+    0.4,
+    10.0
+   ],
+   [
+    0.3,
+    12.0
+   ]
+  ],
+  "leveler_win": 1.0,
+  "leveler_rng": 4.0
+ },
+ "sentences": [
+  {
+   "k": 1,
+   "para": 1,
+   "start": 0.5,
+   "end": 2.23,
+   "parts": [
+    [
+     0.5,
+     2.23
+    ]
+   ],
+   "segments": [
+    "La arquitectura sostenible."
+   ],
+   "text": "La arquitectura sostenible.",
+   "read": "La arquitectura sostenible."
+  },
+  {
+   "k": 2,
+   "para": 2,
+   "start": 3.23,
+   "end": 7.23,
+   "parts": [
+    [
+     3.23,
+     7.23
+    ]
+   ],
+   "segments": [
+    "Mi prima Teresa ha levantado una casa de madera a las afueras del pueblo."
+   ],
+   "text": "Mi prima Teresa ha levantado una casa de madera a las afueras del pueblo.",
+   "read": "Mi prima Teresa ha levantado una casa de madera a las afueras del pueblo."
+  },
+  {
+   "k": 3,
+   "para": 2,
+   "start": 8.23,
+   "end": 12.63,
+   "parts": [
+    [
+     8.23,
+     12.63
+    ]
+   ],
+   "segments": [
+    "En el tejado hay paneles solares y el resto está cubierto de vegetación."
+   ],
+   "text": "En el tejado hay paneles solares y el resto está cubierto de vegetación.",
+   "read": "En el tejado hay paneles solares y el resto está cubierto de vegetación."
+  },
+  {
+   "k": 4,
+   "para": 2,
+   "start": 13.63,
+   "end": 18.91,
+   "parts": [
+    [
+     13.63,
+     15.44
+    ],
+    [
+     15.72,
+     18.91
+    ]
+   ],
+   "segments": [
+    "Gracias a un buen aislamiento,",
+    "la casa se mantiene fresca en verano y cálida en invierno."
+   ],
+   "text": "Gracias a un buen aislamiento, la casa se mantiene fresca en verano y cálida en invierno.",
+   "read": "Gracias a un buen aislamiento, la casa se mantiene fresca en verano y cálida en invierno."
+  },
+  {
+   "k": 5,
+   "para": 2,
+   "start": 19.91,
+   "end": 24.31,
+   "parts": [
+    [
+     19.91,
+     24.31
+    ]
+   ],
+   "segments": [
+    "El balcón está lleno de macetas y no se taló ni un árbol durante la obra."
+   ],
+   "text": "El balcón está lleno de macetas y no se taló ni un árbol durante la obra.",
+   "read": "El balcón está lleno de macetas y no se taló ni un árbol durante la obra."
+  },
+  {
+   "k": 6,
+   "para": 3,
+   "start": 25.31,
+   "end": 29.4,
+   "parts": [
+    [
+     25.31,
+     29.4
+    ]
+   ],
+   "segments": [
+    "Me quedé tan impresionado que quise saber más sobre la arquitectura sostenible."
+   ],
+   "text": "Me quedé tan impresionado que quise saber más sobre la arquitectura sostenible.",
+   "read": "Me quedé tan impresionado que quise saber más sobre la arquitectura sostenible."
+  },
+  {
+   "k": 7,
+   "para": 3,
+   "start": 30.4,
+   "end": 36.42,
+   "parts": [
+    [
+     30.4,
+     33.46
+    ],
+    [
+     33.74,
+     36.42
+    ]
+   ],
+   "segments": [
+    "Así supe que los edificios consumen mucha energía,",
+    "sobre todo en calefacción y refrigeración."
+   ],
+   "text": "Así supe que los edificios consumen mucha energía, sobre todo en calefacción y refrigeración.",
+   "read": "Así supe que los edificios consumen mucha energía, sobre todo en calefacción y refrigeración."
+  },
+  {
+   "k": 8,
+   "para": 3,
+   "start": 37.42,
+   "end": 42.37,
+   "parts": [
+    [
+     37.42,
+     37.92
+    ],
+    [
+     38.2,
+     42.37
+    ]
+   ],
+   "segments": [
+    "Por eso,",
+    "conviene usar materiales locales y aprovechar al máximo la luz del sol."
+   ],
+   "text": "Por eso, conviene usar materiales locales y aprovechar al máximo la luz del sol.",
+   "read": "Por eso, conviene usar materiales locales y aprovechar al máximo la luz del sol."
+  },
+  {
+   "k": 9,
+   "para": 3,
+   "start": 43.37,
+   "end": 49.09,
+   "parts": [
+    [
+     43.37,
+     45.16
+    ],
+    [
+     45.44,
+     46.74
+    ],
+    [
+     47.02,
+     49.09
+    ]
+   ],
+   "segments": [
+    "Estas casas cuestan más;",
+    "no obstante,",
+    "a la larga la inversión se recupera."
+   ],
+   "text": "Estas casas cuestan más; no obstante, a la larga la inversión se recupera.",
+   "read": "Estas casas cuestan más; no obstante, a la larga la inversión se recupera."
+  },
+  {
+   "k": 10,
+   "para": 3,
+   "start": 50.09,
+   "end": 56.43,
+   "parts": [
+    [
+     50.09,
+     53.53
+    ],
+    [
+     53.81,
+     56.43
+    ]
+   ],
+   "segments": [
+    "Si los edificios antiguos se rehabilitaran con este criterio,",
+    "el aire de nuestras ciudades sería más limpio."
+   ],
+   "text": "Si los edificios antiguos se rehabilitaran con este criterio, el aire de nuestras ciudades sería más limpio.",
+   "read": "Si los edificios antiguos se rehabilitaran con este criterio, el aire de nuestras ciudades sería más limpio."
+  }
+ ]
+}

@@ -1,0 +1,312 @@
+{
+ "voice": "qwen3_M1F5_25_slow",
+ "file": "daily_a1_27.mp3",
+ "duration": 62.655,
+ "sentence_pause": 1.0,
+ "loudness": {
+  "integrated_lufs": -16.48,
+  "sentence_max_dev_lu": 1.79,
+  "short_term_std_lu": 0.96,
+  "short_term_std_full_lu": 1.06,
+  "peak_dbfs": -1.71,
+  "buzz_hz": 9304.7,
+  "buzz_db": 4.5,
+  "comb_db": -0.43
+ },
+ "voice_cfg": {
+  "label": "Qwen3-TTS 1.7B 克隆音色 M1F5_25，0.8 倍速、音高 +1 半音（2026-10-18 用户要求：语速慢到 0.8 倍、声音稍微高一些；合成后用 soxr 重采样 + ffmpeg atempo 处理，原始合成和 qwen3_M1F5_25 共用缓存；逗号停顿保持 0.28 秒、慢速电平改为 0.75 秒窗 ±6 dB：放慢后短时响度波动在 es02 上从 1.06 降到 0.95 LU（上限 1.0））。2026-11-10 分级阅读第二批：leveler_ladder 末尾加 0.4 秒 ±10 dB、0.3 秒 ±12 dB 两档（a2_18 加了一句以后，前三档的短时响度波动是 1.01–1.06 LU，0.4 秒 ±10 dB 降到 0.96 LU）；只有前面各档都不过才会用到，已通过的篇目结果不变",
+  "engine": "worker",
+  "python": "self",
+  "script": "qwen3tts.py",
+  "mode": "clone",
+  "model_dir": "西班牙语/models/qwen3-base",
+  "language": "spanish",
+  "seed": 1234,
+  "num_threads": 4,
+  "dtype": "float32",
+  "ref_audio": "西班牙语/配音选型/参考音色/M1F5_25.wav",
+  "lead_in": 0.5,
+  "sentence_pause": 1.0,
+  "tail": 1.2,
+  "clause_pause": 0.28,
+  "lufs": -16.0,
+  "kbps": 128,
+  "debuzz": [],
+  "tempo": 0.8,
+  "pitch_cents": 100,
+  "leveler_win": 0.4,
+  "leveler_rng": 10.0,
+  "safe_short_term": 0.97,
+  "leveler_ladder": [
+   [
+    0.75,
+    8.0
+   ],
+   [
+    0.5,
+    8.0
+   ],
+   [
+    0.4,
+    10.0
+   ],
+   [
+    0.3,
+    12.0
+   ]
+  ]
+ },
+ "sentences": [
+  {
+   "k": 1,
+   "para": 1,
+   "start": 0.5,
+   "end": 2.141,
+   "parts": [
+    [
+     0.5,
+     2.141
+    ]
+   ],
+   "segments": [
+    "Mi guitarra."
+   ],
+   "text": "Mi guitarra.",
+   "read": "Mi guitarra."
+  },
+  {
+   "k": 2,
+   "para": 2,
+   "start": 3.141,
+   "end": 6.851,
+   "parts": [
+    [
+     3.141,
+     6.851
+    ]
+   ],
+   "segments": [
+    "Mi guitarra es de madera y es un regalo de mi abuelo."
+   ],
+   "text": "Mi guitarra es de madera y es un regalo de mi abuelo.",
+   "read": "Mi guitarra es de madera y es un regalo de mi abuelo."
+  },
+  {
+   "k": 3,
+   "para": 2,
+   "start": 7.851,
+   "end": 12.711,
+   "parts": [
+    [
+     7.851,
+     10.551
+    ],
+    [
+     10.831,
+     12.711
+    ]
+   ],
+   "segments": [
+    "La tengo en un rincón de mi habitación,",
+    "cerca de la ventana."
+   ],
+   "text": "La tengo en un rincón de mi habitación, cerca de la ventana.",
+   "read": "La tengo en un rincón de mi habitación, cerca de la ventana."
+  },
+  {
+   "k": 4,
+   "para": 2,
+   "start": 13.711,
+   "end": 17.565,
+   "parts": [
+    [
+     13.711,
+     14.956
+    ],
+    [
+     15.236,
+     17.565
+    ]
+   ],
+   "segments": [
+    "Cuando no toco,",
+    "la guitarra está apoyada en una silla."
+   ],
+   "text": "Cuando no toco, la guitarra está apoyada en una silla.",
+   "read": "Cuando no toco, la guitarra está apoyada en una silla."
+  },
+  {
+   "k": 5,
+   "para": 2,
+   "start": 18.565,
+   "end": 22.945,
+   "parts": [
+    [
+     18.565,
+     20.775
+    ],
+    [
+     21.055,
+     22.945
+    ]
+   ],
+   "segments": [
+    "Al lado hay un atril vacío,",
+    "porque toco de memoria."
+   ],
+   "text": "Al lado hay un atril vacío, porque toco de memoria.",
+   "read": "Al lado hay un atril vacío, porque toco de memoria."
+  },
+  {
+   "k": 6,
+   "para": 2,
+   "start": 23.945,
+   "end": 27.332,
+   "parts": [
+    [
+     23.945,
+     27.332
+    ]
+   ],
+   "segments": [
+    "El estuche negro de la guitarra está en el suelo."
+   ],
+   "text": "El estuche negro de la guitarra está en el suelo.",
+   "read": "El estuche negro de la guitarra está en el suelo."
+  },
+  {
+   "k": 7,
+   "para": 3,
+   "start": 28.332,
+   "end": 31.785,
+   "parts": [
+    [
+     28.332,
+     29.762
+    ],
+    [
+     30.042,
+     31.785
+    ]
+   ],
+   "segments": [
+    "Toco cada tarde,",
+    "después de estudiar."
+   ],
+   "text": "Toco cada tarde, después de estudiar.",
+   "read": "Toco cada tarde, después de estudiar."
+  },
+  {
+   "k": 8,
+   "para": 3,
+   "start": 32.785,
+   "end": 35.455,
+   "parts": [
+    [
+     32.785,
+     35.455
+    ]
+   ],
+   "segments": [
+    "A veces los dedos me duelen un poco."
+   ],
+   "text": "A veces los dedos me duelen un poco.",
+   "read": "A veces los dedos me duelen un poco."
+  },
+  {
+   "k": 9,
+   "para": 3,
+   "start": 36.455,
+   "end": 40.965,
+   "parts": [
+    [
+     36.455,
+     40.965
+    ]
+   ],
+   "segments": [
+    "Mi profesor se llama Jorge y viene a casa cada sábado."
+   ],
+   "text": "Mi profesor se llama Jorge y viene a casa cada sábado.",
+   "read": "Mi profesor se llama Jorge y viene a casa cada sábado."
+  },
+  {
+   "k": 10,
+   "para": 3,
+   "start": 41.965,
+   "end": 45.385,
+   "parts": [
+    [
+     41.965,
+     45.385
+    ]
+   ],
+   "segments": [
+    "Aprendo con él una canción nueva cada semana."
+   ],
+   "text": "Aprendo con él una canción nueva cada semana.",
+   "read": "Aprendo con él una canción nueva cada semana."
+  },
+  {
+   "k": 11,
+   "para": 3,
+   "start": 46.385,
+   "end": 50.035,
+   "parts": [
+    [
+     46.385,
+     50.035
+    ]
+   ],
+   "segments": [
+    "Ahora practico una canción para el cumpleaños de mi madre."
+   ],
+   "text": "Ahora practico una canción para el cumpleaños de mi madre.",
+   "read": "Ahora practico una canción para el cumpleaños de mi madre."
+  },
+  {
+   "k": 12,
+   "para": 3,
+   "start": 51.035,
+   "end": 56.251,
+   "parts": [
+    [
+     51.035,
+     53.155
+    ],
+    [
+     53.435,
+     56.251
+    ]
+   ],
+   "segments": [
+    "Todavía me equivoco mucho,",
+    "pero mi familia siempre canta conmigo."
+   ],
+   "text": "Todavía me equivoco mucho, pero mi familia siempre canta conmigo.",
+   "read": "Todavía me equivoco mucho, pero mi familia siempre canta conmigo."
+  },
+  {
+   "k": 13,
+   "para": 3,
+   "start": 57.251,
+   "end": 61.455,
+   "parts": [
+    [
+     57.251,
+     58.775
+    ],
+    [
+     59.055,
+     61.455
+    ]
+   ],
+   "segments": [
+    "Con mi guitarra,",
+    "la casa está llena de música."
+   ],
+   "text": "Con mi guitarra, la casa está llena de música.",
+   "read": "Con mi guitarra, la casa está llena de música."
+  }
+ ]
+}

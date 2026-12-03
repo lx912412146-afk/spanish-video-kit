@@ -1,0 +1,82 @@
+[
+ {
+  "text": "我喜欢喝水。",
+  "ok": true,
+  "asr": "我喜欢喝水",
+  "seed": 1234,
+  "same_seed_as_before": false,
+  "asr_same_as_before": null,
+  "len_now": 1.269,
+  "len_before": null
+ },
+ {
+  "text": "我每天喝很多水。",
+  "ok": true,
+  "asr": "我每天喝很多水",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.816,
+  "len_before": 1.816
+ },
+ {
+  "text": "天气热的时候，",
+  "ok": true,
+  "asr": "天气热的时候",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.529,
+  "len_before": 1.529
+ },
+ {
+  "text": "我喝冷水。",
+  "ok": true,
+  "asr": "我喝冷水",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.09,
+  "len_before": 1.09
+ },
+ {
+  "text": "天气冷的时候，",
+  "ok": true,
+  "asr": "天气冷的时候",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.626,
+  "len_before": 1.625
+ },
+ {
+  "text": "我喝热水。",
+  "ok": true,
+  "asr": "我喝热水",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.18,
+  "len_before": 1.18
+ },
+ {
+  "text": "妹妹喜欢喝牛奶。",
+  "ok": true,
+  "asr": "妹妹喜欢喝牛奶",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.772,
+  "len_before": 1.773
+ },
+ {
+  "text": "我们都要好好吃饭。",
+  "ok": true,
+  "asr": "我们都要好好吃饭",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.716,
+  "len_before": 1.716
+ }
+]

@@ -1,0 +1,51 @@
+✓  1 Los huertos urbanos.
+     识别：Los huertos urbanos.
+✓  2 Entre los edificios de mi barrio había un solar abandonado y lleno de basura.
+     识别：Entre los edificios de mi barrio había un solar abandonado y lleno de basura.
+✓  3 La primavera pasada, varios vecinos y yo propusimos convertirlo en un huerto, y la propuesta fue aprobada.
+     识别：La primavera pasada varios vecinos y yo propusimos convertirlo en un huerto, y la propuesta fue aprobada.
+✓  4 Hoy hay cuatro bancales de madera donde crecen lechuga, habas y perejil.
+     识别：Hoy hay cuatro bancales de madera donde crecen lechuga, abas y perejil.
+✓  5 Cada tarde riego mi parcela con la regadera verde y charlo con quien esté por allí.
+     识别：Cada tarde riego mi parcela con la regadera verde y charlo con quien esté por allí.
+✓  6 Vuelvo a casa cansado, pero con la sensación de formar parte del barrio.
+     识别：Vuelvo a casa cansado, pero con la sensación de formar parte del barrio.
+✓  7 A primera vista, los huertos urbanos parecen un pasatiempo; no obstante, su valor va más allá de la cosecha.
+     识别：A primera vista, los huertos urbanos parecen un pasatiempo. No obstante, su valor va más allá de la cosecha.
+✓  8 De hecho, vecinos que no se conocían de nada han aprendido a repartirse el trabajo.
+     识别：De hecho, vecinos que no se conocían de nada han aprendido a repartirse el trabajo.
+✓  9 Además, los niños descubren de dónde viene lo que comen.
+     识别：Además, los niños descubren de dónde viene lo que comen.
+✓ 10 Si cada solar abandonado se transformara en un huerto, las ciudades ganarían en salud y convivencia.
+     识别：Si cada solar abandonado se transformara en un huerto, las ciudades ganarían en salud y convivencia.
+✓ 高亮版   0.19 秒 应为 page_static.png：和其余 10 张逐对比，最接近混淆的是 page_hl_05.png（差值比 0.07，要求 < 0.35）；整页差 1.55
+✓ 高亮版   1.54 秒 应为 page_hl_01.png：和其余 10 张逐对比，最接近混淆的是 page_static.png（差值比 0.17，要求 < 0.35）；整页差 1.56
+✓ 高亮版   5.40 秒 应为 page_hl_02.png：和其余 10 张逐对比，最接近混淆的是 page_static.png（差值比 0.15，要求 < 0.35）；整页差 1.60
+✓ 高亮版  12.40 秒 应为 page_hl_03.png：和其余 10 张逐对比，最接近混淆的是 page_static.png（差值比 0.13，要求 < 0.35）；整页差 1.57
+✓ 高亮版  19.25 秒 应为 page_hl_04.png：和其余 10 张逐对比，最接近混淆的是 page_static.png（差值比 0.15，要求 < 0.35）；整页差 1.57
+✓ 高亮版  24.40 秒 应为 page_hl_05.png：和其余 10 张逐对比，最接近混淆的是 page_static.png（差值比 0.15，要求 < 0.35）；整页差 1.58
+✓ 高亮版  29.73 秒 应为 page_hl_06.png：和其余 10 张逐对比，最接近混淆的是 page_static.png（差值比 0.15，要求 < 0.35）；整页差 1.57
+✓ 高亮版  36.83 秒 应为 page_hl_07.png：和其余 10 张逐对比，最接近混淆的是 page_static.png（差值比 0.14，要求 < 0.35）；整页差 1.59
+✓ 高亮版  44.35 秒 应为 page_hl_08.png：和其余 10 张逐对比，最接近混淆的是 page_static.png（差值比 0.14，要求 < 0.35）；整页差 1.57
+✓ 高亮版  49.71 秒 应为 page_hl_09.png：和其余 10 张逐对比，最接近混淆的是 page_static.png（差值比 0.15，要求 < 0.35）；整页差 1.57
+✓ 高亮版  55.33 秒 应为 page_hl_10.png：和其余 10 张逐对比，最接近混淆的是 page_static.png（差值比 0.15，要求 < 0.35）；整页差 1.59
+✓ 高亮版  59.23 秒 应为 page_static.png：和其余 10 张逐对比，最接近混淆的是 page_hl_10.png（差值比 0.08，要求 < 0.35）；整页差 1.53
+✓ daily_b2_21.mp4：h264 1080×1920 24/1 yuv420p，aac 48000 Hz
+✓ daily_b2_21.mp4：视频 59.708 秒，音频 59.708 秒，帧数 1433
+✓ 总时长 59.7 秒（53—67）
+✓ MP4 音轨整体响度 -16.56 LUFS，峰值 -1.69 dBFS
+✓ 逐句识别：10 句，0 句有出入
+✓ 画面：高亮版 12 段，0 处不对
+✓ 每句从开口到读完都高亮这一句（10 句）
+✓ 源图 11 张＝静态页＋10 张高亮页
+✓ 页面不滚动、没有截断（scroll [720, 1280]，overflow 0）
+✓ 全部区块在 TikTok 安全区 [52, 84, 640, 996] 内（最下 948 px，放大 1.04）
+✓ 西语两端对齐最大词间空白 7.8 px（上限 7.8）（字号 [13.31, -0.15]）
+✓ 插图、西语、译文、词汇栏互不重叠
+✓ 标题栏左右留空 225 px
+✓ 插图上的标题在插图内（右端 221，插图右端 488）
+✓ 词汇栏每条都在栏内（换行的 3 条）
+✓ 词汇 15 条，正文里找不到的：无
+✓ 中文半角字符：无
+✓ 朗读文字＝标题＋正文（逐句一致）
+全部通过

@@ -1,0 +1,138 @@
+{
+ "id": "daily_a1_22",
+ "level": "A1",
+ "no": 22,
+ "title_es": "Mi gato",
+ "title_zh": "我的猫",
+ "slogan": "每日一读 积少成多",
+ "voice": "qwen3_M1F5_25_slow",
+ "_说明": "西班牙语每日一读 A1 第 22 篇。原创短文。只用陈述式现在时，有 se llama、tener、se ve、cuando + 现在时、llenar de。11 句，115 词。特别判断：窗边软垫上睡觉的橘色猫、旁边的猫碗和红色毛线球、窗外的蓝天都和选题表画面对应；猫名 Tigre 是“老虎”的意思，第 2 句 Tiene rayas como un tigre 和名字呼应，所以名字意译为“小虎”，不音译；de color naranja 说猫的毛色，按中文习惯译作“橘色”；cojín 在这里是猫睡觉的软垫，释义取“软垫”；cuenco 是猫碗，释义取“碗”；bola de lana 是毛线球；comida 译作“吃的”，释义取“食物”；se lava la cara con la pata 是猫用爪子洗脸；ronronear 是猫发出的呼噜声，译作“打呼噜”；第 10 句 contento 指猫（阳性）；llena la casa de alegría 译作“让整个家充满了欢乐”。第 2 句 tigre, pero、第 9 句 casa,、第 11 句 pequeño, pero 照常停顿；全篇没有列举，no_pause_commas 为空。词汇：gato 在标题里，排在最前；raya 原文是复数 rayas；tigre 取第 2 句小写的普通名词，第 1 句大写的 Tigre 是猫的名字；lavarse 原文是 se lava，ronronear 原文是 ronronea，llenar 原文是 llena。",
+ "no_pause_commas": {},
+ "vocab": [
+  [
+   "gato",
+   "猫",
+   "gato"
+  ],
+  [
+   "naranja",
+   "橘色",
+   "naranja"
+  ],
+  [
+   "raya",
+   "条纹",
+   "rayas"
+  ],
+  [
+   "tigre",
+   "老虎",
+   "tigre"
+  ],
+  [
+   "cojín",
+   "软垫",
+   "cojín"
+  ],
+  [
+   "junto a",
+   "在旁边",
+   "junto a"
+  ],
+  [
+   "cuenco",
+   "碗",
+   "cuenco"
+  ],
+  [
+   "bola de lana",
+   "毛线球",
+   "bola de lana"
+  ],
+  [
+   "cielo",
+   "天空",
+   "cielo"
+  ],
+  [
+   "comida",
+   "食物",
+   "comida"
+  ],
+  [
+   "lavarse",
+   "洗",
+   "se lava"
+  ],
+  [
+   "pata",
+   "爪子",
+   "pata"
+  ],
+  [
+   "ronronear",
+   "打呼噜",
+   "ronronea"
+  ],
+  [
+   "llenar",
+   "充满",
+   "llena"
+  ],
+  [
+   "alegría",
+   "欢乐",
+   "alegría"
+  ]
+ ],
+ "paras": [
+  [
+   {
+    "es": "Mi gato se llama Tigre y es de color naranja.",
+    "zh": "我的猫叫小虎，是橘色的。"
+   },
+   {
+    "es": "Tiene rayas como un tigre, pero es muy tranquilo.",
+    "zh": "它身上有像老虎一样的条纹，性子却很温顺。"
+   },
+   {
+    "es": "Duerme casi todo el día en un cojín junto a la ventana.",
+    "zh": "它几乎一整天都睡在窗边的软垫上。"
+   },
+   {
+    "es": "Al lado tiene su cuenco y una bola de lana roja.",
+    "zh": "旁边放着它的碗和一团红色的毛线球。"
+   },
+   {
+    "es": "Por la ventana entra el sol y se ve el cielo azul.",
+    "zh": "阳光从窗户照进来，窗外是蓝蓝的天空。"
+   }
+  ],
+  [
+   {
+    "es": "Por la mañana pongo comida en su cuenco.",
+    "zh": "早上，我往它的碗里放些吃的。"
+   },
+   {
+    "es": "Tigre come despacio y después se lava la cara con la pata.",
+    "zh": "小虎吃得慢慢的，吃完就用爪子洗脸。"
+   },
+   {
+    "es": "Por la tarde juega un rato con la bola de lana.",
+    "zh": "下午，它会玩一会儿毛线球。"
+   },
+   {
+    "es": "Cuando llego a casa, viene a la puerta a saludarme.",
+    "zh": "我一回到家，它就跑到门口来迎接我。"
+   },
+   {
+    "es": "Por la noche duerme a mi lado y ronronea muy contento.",
+    "zh": "晚上，它睡在我身边，心满意足地打着呼噜。"
+   },
+   {
+    "es": "Tigre es pequeño, pero llena la casa de alegría.",
+    "zh": "小虎个子小小的，却让整个家充满了欢乐。"
+   }
+  ]
+ ]
+}

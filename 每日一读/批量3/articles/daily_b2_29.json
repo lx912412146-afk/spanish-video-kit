@@ -1,0 +1,130 @@
+{
+ "id": "daily_b2_29",
+ "level": "B2",
+ "no": 29,
+ "title_es": "La arquitectura sostenible",
+ "title_zh": "可持续建筑",
+ "slogan": "每日一读 积少成多",
+ "voice": "qwen3_M1F5_25",
+ "_说明": "西班牙语每日一读 B2 第 29 篇。原创短文。语法：现在完成时（ha levantado）、自复被动（no se taló、se recupera）、tan … que 的结果句、conviene + 原形、名词化（un buen aislamiento、la inversión）、自复被动的过去虚拟式 + 条件式的假设句（Si los edificios antiguos se rehabilitaran …, … sería）；连接语 así、por eso、no obstante、a la larga。9 句，129 词。第一人称叙述者为男性（tan impresionado）。人名只有特雷莎（Teresa），prima 译作“表妹”。levantar 在这里是“盖（房子）”；a las afueras del pueblo 译作“村子边上”；第 2 句屋顶上的太阳能板和绿色植物、第 4 句阳台上的花盆和没被砍掉的树和插图里的木房子、周围的树对应；la obra 指施工；rehabilitar 是“翻新、改造（旧建筑）”；不写具体统计数字，只说 consumen mucha energía。第 1 句原想用 se ha construido una casa，construido 和 una 元音连读，改为 ha levantado una casa。标题词 sostenible 在第 5 句出现，排在词汇表最前（arquitectura sostenible 整个词组超过 18 个字符，词头只取 sostenible）。第 2 句 paneles solares 后不加逗号，避开逗号前的复数词尾；第 6 句 sobre todo 前、第 9 句 si 从句后的逗号照常停顿。全篇没有名词列举，no_pause_commas 为空。",
+ "no_pause_commas": {},
+ "vocab": [
+  [
+   "sostenible",
+   "可持续的",
+   "sostenible"
+  ],
+  [
+   "levantar",
+   "建造",
+   "levantado"
+  ],
+  [
+   "a las afueras",
+   "在郊外",
+   "a las afueras"
+  ],
+  [
+   "aislamiento",
+   "隔热",
+   "aislamiento"
+  ],
+  [
+   "mantenerse",
+   "保持",
+   "mantiene"
+  ],
+  [
+   "cálido",
+   "温暖的",
+   "cálida"
+  ],
+  [
+   "maceta",
+   "花盆",
+   "macetas"
+  ],
+  [
+   "talar",
+   "砍伐",
+   "taló"
+  ],
+  [
+   "obra",
+   "施工",
+   "obra"
+  ],
+  [
+   "impresionado",
+   "深受触动",
+   "impresionado"
+  ],
+  [
+   "calefacción",
+   "供暖",
+   "calefacción"
+  ],
+  [
+   "al máximo",
+   "充分地",
+   "al máximo"
+  ],
+  [
+   "a la larga",
+   "从长远看",
+   "a la larga"
+  ],
+  [
+   "inversión",
+   "投入",
+   "inversión"
+  ],
+  [
+   "rehabilitar",
+   "翻新",
+   "rehabilitaran"
+  ]
+ ],
+ "paras": [
+  [
+   {
+    "es": "Mi prima Teresa ha levantado una casa de madera a las afueras del pueblo.",
+    "zh": "我的表妹特雷莎在村子边上盖起了一座木房子。"
+   },
+   {
+    "es": "En el tejado hay paneles solares y el resto está cubierto de vegetación.",
+    "zh": "屋顶上装着太阳能板，其余部分长满了绿色植物。"
+   },
+   {
+    "es": "Gracias a un buen aislamiento, la casa se mantiene fresca en verano y cálida en invierno.",
+    "zh": "由于隔热效果好，房子夏天凉爽，冬天温暖。"
+   },
+   {
+    "es": "El balcón está lleno de macetas y no se taló ni un árbol durante la obra.",
+    "zh": "阳台上摆满了花盆，而且施工期间一棵树也没有砍。"
+   }
+  ],
+  [
+   {
+    "es": "Me quedé tan impresionado que quise saber más sobre la arquitectura sostenible.",
+    "zh": "我深受触动，于是想多了解一些可持续建筑。"
+   },
+   {
+    "es": "Así supe que los edificios consumen mucha energía, sobre todo en calefacción y refrigeración.",
+    "zh": "我这才知道，建筑物要消耗大量能源，尤其是在供暖和制冷方面。"
+   },
+   {
+    "es": "Por eso, conviene usar materiales locales y aprovechar al máximo la luz del sol.",
+    "zh": "因此，最好使用本地的建材，并充分利用阳光。"
+   },
+   {
+    "es": "Estas casas cuestan más; no obstante, a la larga la inversión se recupera.",
+    "zh": "这样的房子造价更高；不过从长远来看，这笔投入是能收回的。"
+   },
+   {
+    "es": "Si los edificios antiguos se rehabilitaran con este criterio, el aire de nuestras ciudades sería más limpio.",
+    "zh": "如果旧建筑也能按这样的思路翻新，我们城市的空气就会更加清新。"
+   }
+  ]
+ ]
+}

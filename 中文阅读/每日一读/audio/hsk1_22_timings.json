@@ -1,0 +1,163 @@
+{
+ "file": "hsk1_22.mp3",
+ "duration": 19.398,
+ "tempo": 0.75,
+ "tempo_before": 0.75,
+ "sentence_pause": 1.0,
+ "title_read": "我喜欢喝水。",
+ "title_variant": 0,
+ "loudness": {
+  "integrated_lufs": -16.42,
+  "sentence_max_dev_lu": 0.36,
+  "short_term_std_lu": 0.68,
+  "short_term_std_full_lu": 0.67,
+  "peak_dbfs": -2.02,
+  "buzz_hz": 5186.3,
+  "buzz_db": 5.7,
+  "comb_db": -0.79
+ },
+ "voice_cfg": {
+  "label": "Qwen3-TTS 克隆 ref_zh.wav（中文女声），0.75 倍速",
+  "engine": "worker",
+  "python": "self",
+  "script": "qwen3tts.py",
+  "mode": "clone",
+  "model_dir": "西班牙语/models/qwen3-base",
+  "language": "chinese",
+  "seed": 1234,
+  "num_threads": 4,
+  "dtype": "float32",
+  "ref_audio": "教学视频/第一册第1课/build/ref_zh.wav",
+  "ref_text": "同学们好，欢迎来到西班牙语课堂。今天我们一起学习发音、语法和课文，请大家跟着我认真练习。",
+  "lead_in": 0.5,
+  "sentence_pause": 0.8,
+  "tail": 1.2,
+  "clause_pause": 0.35,
+  "lufs": -16.0,
+  "kbps": 128,
+  "debuzz": [],
+  "max_s_per_char": 0.4,
+  "tempo": 0.75,
+  "pitch_cents": 0
+ },
+ "sentences": [
+  {
+   "k": 1,
+   "para": 0,
+   "start": 0.5,
+   "end": 1.769,
+   "parts": [
+    [
+     0.5,
+     1.769
+    ]
+   ],
+   "segments": [
+    "我喜欢喝水。"
+   ],
+   "text": "我喜欢喝水。",
+   "read": "我喜欢喝水。",
+   "asr_final": "我喜欢喝水"
+  },
+  {
+   "k": 2,
+   "para": 1,
+   "start": 2.769,
+   "end": 4.585,
+   "parts": [
+    [
+     2.769,
+     4.585
+    ]
+   ],
+   "segments": [
+    "我每天喝很多水。"
+   ],
+   "text": "我每天喝很多水。",
+   "read": "我每天喝很多水。",
+   "asr_final": "我每天喝很多水"
+  },
+  {
+   "k": 3,
+   "para": 1,
+   "start": 5.585,
+   "end": 8.554,
+   "parts": [
+    [
+     5.585,
+     7.114
+    ],
+    [
+     7.464,
+     8.554
+    ]
+   ],
+   "segments": [
+    "天气热的时候，",
+    "我喝冷水。"
+   ],
+   "text": "天气热的时候，我喝冷水。",
+   "read": "天气热的时候，我喝冷水。",
+   "asr_final": "天气热的时候我喝冷水"
+  },
+  {
+   "k": 4,
+   "para": 1,
+   "start": 9.554,
+   "end": 12.71,
+   "parts": [
+    [
+     9.554,
+     11.18
+    ],
+    [
+     11.53,
+     12.71
+    ]
+   ],
+   "segments": [
+    "天气冷的时候，",
+    "我喝热水。"
+   ],
+   "text": "天气冷的时候，我喝热水。",
+   "read": "天气冷的时候，我喝热水。",
+   "asr_final": "天气冷的时候我喝热水"
+  },
+  {
+   "k": 5,
+   "para": 1,
+   "start": 13.71,
+   "end": 15.482,
+   "parts": [
+    [
+     13.71,
+     15.482
+    ]
+   ],
+   "segments": [
+    "妹妹喜欢喝牛奶。"
+   ],
+   "text": "妹妹喜欢喝牛奶。",
+   "read": "妹妹喜欢喝牛奶。",
+   "asr_final": "妹妹喜欢喝牛奶"
+  },
+  {
+   "k": 6,
+   "para": 1,
+   "start": 16.482,
+   "end": 18.198,
+   "parts": [
+    [
+     16.482,
+     18.198
+    ]
+   ],
+   "segments": [
+    "我们都要好好吃饭。"
+   ],
+   "text": "我们都要好好吃饭。",
+   "read": "我们都要好好吃饭。",
+   "asr_final": "我们都要好好吃饭"
+  }
+ ]
+}

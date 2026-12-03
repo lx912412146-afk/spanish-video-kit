@@ -9,6 +9,7 @@
 
 - 朗读的文字（标题＋正文＋不停顿逗号）变了才重新合成：输出目录里的 audio_src.txt 记着上次合成用的文字摘要。
 - 排版／视频／核查：文章、插图、朗读、工具任何一样变了才重做（post_src.txt 记摘要），核查不过的下次再跑会重做。
+- 批次目录里可以有 批次设置.json，例如 {"render": "render_page_v.py"}（第三批起 TikTok 竖屏 1080×1920）；没有就用 render_page.py。
 - 某篇失败不影响别的篇目；最后列出失败的篇目和原因。插图还没画好的篇目只合成朗读，再跑一次时补出视频。
 """
 import hashlib
@@ -26,6 +27,8 @@ TOOLS = Path(__file__).resolve().parent
 topics = json.loads((B / '选题表.json').read_text('utf-8'))
 order = [t['id'] for t in topics]
 ids = sys.argv[3:] or order
+SET = json.loads((B / '批次设置.json').read_text('utf-8')) if (B / '批次设置.json').exists() else {}
+RENDER = SET.get('render', 'render_page.py')
 LOG = B / 'run.log'
 status = {i: {'audio': 'waiting', 'post': 'waiting'} for i in ids}
 lock = threading.Lock()
@@ -91,7 +94,7 @@ def post_(i):
         return False
     mp3, tim, mp4 = out / f'{i}.mp3', out / f'{i}_timings.json', out / f'{i}.mp4'
     key = sha(a_path.read_bytes(), svg.read_bytes(), mp3.read_bytes(), tim.read_bytes(),
-              *[(TOOLS / t).read_bytes() for t in ('render_page.py', 'make_daily_video.py', 'qa_daily.py')])
+              *[(TOOLS / t).read_bytes() for t in (RENDER, 'make_daily_video.py', 'qa_daily.py')])
     stamp = out / 'post_src.txt'
     if stamp.exists() and stamp.read_text() == key and mp4.exists():
         status[i]['post'] = 'ok (unchanged)'
@@ -99,7 +102,7 @@ def post_(i):
         return True
     stamp.unlink(missing_ok=True)
     py = sys.executable
-    steps = [('render', [py, str(TOOLS / 'render_page.py'), str(a_path), str(svg), str(out / 'page'), str(tim)]),
+    steps = [('render', [py, str(TOOLS / RENDER), str(a_path), str(svg), str(out / 'page'), str(tim)]),
              ('video', [py, str(TOOLS / 'make_daily_video.py'), str(out / 'page'), str(tim), str(mp3), '-', str(mp4)]),
              ('qa', [py, str(TOOLS / 'qa_daily.py'), str(a_path), str(out), '-', str(mp4), ASR, str(out / 'page')])]
     for name, cmd in steps:
@@ -121,7 +124,7 @@ def post_(i):
 
 def main():
     save_status()
-    log(f'开始：{len(ids)} 篇')
+    log(f'开始：{len(ids)} 篇，排版用 {RENDER}')
     pool = ThreadPoolExecutor(max_workers=1)
     futs = []
     for i in ids:

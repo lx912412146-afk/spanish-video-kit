@@ -2,7 +2,8 @@
 
 逐篇检查格式、字符、句数、词数、估算时长、重点词汇、中文标点、逗号停顿登记，全部通过打印 OK；-v 另外打印每句的朗读分段
 （| 是停顿 0.28 秒的地方，列举里的逗号应该已经登记成不停顿）。有 ✗ 就要改；“提醒”要自己判断。
-选题表（工具目录旁边的 批量/、批量2/ 里的 选题表.json；工作目录里叫 batch/、batch2/）里的编号、级别、音色必须一致；标题可以微调，但会提醒。
+选题表（工具目录旁边的 批量/、批量2/、批量3/ 里的 选题表.json；工作目录里叫 batch/、batch2/、batch3/）里的编号、级别、音色必须一致；标题可以微调，但会提醒。
+第三批（编号 21—30）的估算每词秒数按前两批 100 篇成品实测（B1—C1 原速比原来的估算快），B1—C1 词数范围相应放宽。
 """
 import json
 import re
@@ -10,12 +11,15 @@ import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-TOPICS_FILES = [f for d in ('批量', 'batch', '批量2', 'batch2') for f in [HERE.parent / d / '选题表.json'] if f.exists()]
-TOPICS = {t['id']: t for f in TOPICS_FILES for t in json.loads(f.read_text('utf-8'))}   # 第一批 01—10、第二批 11—20，编号不重
+TOPICS_FILES = [f for d in ('批量', 'batch', '批量2', 'batch2', '批量3', 'batch3') for f in [HERE.parent / d / '选题表.json'] if f.exists()]
+TOPICS = {t['id']: t for f in TOPICS_FILES for t in json.loads(f.read_text('utf-8'))}   # 第一批 01—10、第二批 11—20、第三批 21—30，编号不重
 SLOGAN = '每日一读 积少成多'
 # 级别：句数、正文词数、每句最多词数、估算每词秒数（含逗号停顿；A1—A2 是 0.8 倍速）
 LEVEL = {'A1': ((11, 13), (108, 124), 15, 0.385), 'A2': ((10, 12), (105, 120), 16, 0.40),
          'B1': ((9, 11), (130, 146), 22, 0.34), 'B2': ((8, 10), (116, 132), 24, 0.39), 'C1': ((7, 9), (118, 134), 26, 0.39)}
+# 第三批：前两批成品实测每词秒数 A1 0.387、A2 0.408、B1 0.330、B2 0.375、C1 0.354（各级 20 篇平均）
+LEVEL3 = {'A1': ((11, 13), (108, 124), 15, 0.387), 'A2': ((10, 12), (105, 120), 16, 0.408),
+          'B1': ((9, 11), (130, 150), 22, 0.33), 'B2': ((8, 10), (118, 136), 24, 0.375), 'C1': ((7, 9), (124, 142), 26, 0.355)}
 DUR = (56.0, 64.0)
 ES_OK = re.compile(r"[^A-Za-zÁÉÍÓÚÜÑáéíóúüñ¿¡\s.,;:!?]")
 WORD = re.compile(r"[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]+")
@@ -23,7 +27,9 @@ CLAUSE = re.compile(r'(?<=[,;:])\s+(?=\S)')
 ZH_BAD = re.compile(r'[A-Za-z0-9,.;:!?()\[\]"\'<>]')
 RISKY = {'dependienta': '曾被读成 dependiente', 'prohib': 'prohibir 词尾曾被吞', 'rural': 'zonas rurales 曾被连读',
          'cuánt': 'cuánto/cuántas 后面的名词曾读不出', 'pícnic': '识别会写成 picnic', 'picnic': '外来词',
-         'agricultores': '复数词尾曾被吞成 agricultor', 'preguntaos': '曾被认成 preguntados'}
+         'agricultores': '复数词尾曾被吞成 agricultor', 'preguntaos': '曾被认成 preguntados',
+         'quiosco': '识别写成 kiosco，直接用 kiosco', 'humeante': '曾被认成 homeante',
+         'caliento': '曾被认成 calento（可写 pongo a calentar）'}
 VERBOSE = '-v' in sys.argv
 
 
@@ -68,7 +74,7 @@ def check(path):
         errs.append('西语标题里有不允许的字符，或以标点结尾')
     if ZH_BAD.search(a['title_zh']):
         errs.append('中文标题里有半角字符')
-    (smin, smax), (wmin, wmax), wsent, rate = LEVEL[a['level']]
+    (smin, smax), (wmin, wmax), wsent, rate = (LEVEL3 if a['no'] >= 21 else LEVEL)[a['level']]
     paras = a['paras']
     sents = [s for p in paras for s in p]
     if len(paras) != 2 or min(len(p) for p in paras) < 3:
@@ -112,8 +118,9 @@ def check(path):
         errs.append(f'估算时长 {dur:.1f} 秒，要在 {DUR[0]:.0f}—{DUR[1]:.0f} 秒')
     es_chars = sum(len(s['es']) for s in sents)
     zh_chars = sum(len(s['zh']) for s in sents)
-    if es_chars > 900 or zh_chars > 330:
-        errs.append(f'太长，页面放不下：西语 {es_chars} 字符（≤ 900），译文 {zh_chars} 字（≤ 330）')
+    cmax, zmax = (960, 340) if a['no'] >= 21 else (900, 330)            # 第三批是竖屏，版面宽一些
+    if es_chars > cmax or zh_chars > zmax:
+        errs.append(f'太长，页面放不下：西语 {es_chars} 字符（≤ {cmax}），译文 {zh_chars} 字（≤ {zmax}）')
     # 重点词汇
     voc = a['vocab']
     full = ' '.join(s['es'] for s in sents)

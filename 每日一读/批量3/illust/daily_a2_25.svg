@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 400 260" width="400" height="260">
+  <!-- 原创插图：上课前空无一人的舞蹈教室——木地板、整面墙的镜子、镜子前的把杆、角落里的音箱、地上一双系鞋带的深棕色平底练功鞋（水彩风格，纯 SVG） -->
+  <defs>
+    <filter id="wc" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="7" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="3.2" xChannelSelector="R" yChannelSelector="G" result="d"/>
+      <feGaussianBlur in="d" stdDeviation="0.35"/>
+    </filter>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="5"/></filter>
+    <filter id="soft2" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="2"/></filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3" result="g"/>
+      <feColorMatrix in="g" type="matrix" values="0 0 0 0 0.45  0 0 0 0 0.38  0 0 0 0 0.3  0 0 0 0.09 0"/>
+    </filter>
+    <filter id="edge" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="5"/></filter>
+    <mask id="fade" maskUnits="userSpaceOnUse" x="0" y="0" width="400" height="260">
+      <rect x="7" y="7" width="386" height="246" rx="4" fill="#fff" filter="url(#edge)"/>
+    </mask>
+    <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbf3e6"/><stop offset="1" stop-color="#f5e7d4"/>
+    </linearGradient>
+    <linearGradient id="mirror" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e9f0f1"/><stop offset="0.6" stop-color="#dde8ea"/><stop offset="1" stop-color="#d5e1e3"/>
+    </linearGradient>
+    <linearGradient id="mfloor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e3d6c3"/><stop offset="1" stop-color="#e9d2b4"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e8c99f"/><stop offset="1" stop-color="#d9b083"/>
+    </linearGradient>
+    <linearGradient id="barre" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e2bf92"/><stop offset="0.5" stop-color="#d2a978"/><stop offset="1" stop-color="#b98f62"/>
+    </linearGradient>
+    <linearGradient id="spk" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7f746a"/><stop offset="0.5" stop-color="#8b8075"/><stop offset="1" stop-color="#6c625a"/>
+    </linearGradient>
+    <radialGradient id="cone" cx="0.45" cy="0.4" r="0.6">
+      <stop offset="0" stop-color="#a1978d"/><stop offset="1" stop-color="#6a6058"/>
+    </radialGradient>
+    <!-- 系鞋带的平底练功鞋（侧面，鞋尖朝左，男女都能穿），color 是鞋面颜色 -->
+    <g id="shoe">
+      <path d="M-29.6,-1.4 C-31.8,-1.2 -31.6,1.2 -29.4,1.2 L-0.6,1.2 C0.8,1.2 1,-1 0.2,-1.6 Z" fill="#a88b70"/>
+      <path d="M-6,-1 L0.2,-1 L0.4,1.4 L-5.6,1.4 Z" fill="#8a7060"/>
+      <path d="M-29.6,-1.4 C-32,-4.6 -29.6,-8.6 -23,-9.4 L-16,-10.4 C-12,-11 -8.6,-12.8 -4.6,-13 C-1.2,-13.2 0.8,-11 0.4,-7 L0.2,-1.6 Z" fill="currentColor"/>
+      <path d="M-15.6,-10.4 C-11.4,-12 -6.4,-13 -1.4,-12.9 C-5.2,-11.4 -10.4,-10.6 -15.6,-10.4 Z" fill="#b89a7e"/>
+      <path d="M-23.6,-9.2 C-25.6,-6.4 -25.8,-3.6 -25,-1.6" fill="none" stroke="#4a4038" stroke-width="0.6" opacity="0.5"/>
+      <path d="M-8,-12.2 C-9.4,-8 -9,-4.4 -7.6,-1.6" fill="none" stroke="#4a4038" stroke-width="0.6" opacity="0.45"/>
+      <path d="M-28.4,-4.6 C-26.6,-7.2 -23.6,-8.4 -20.6,-8.8" fill="none" stroke="#ffffff" stroke-width="0.9" stroke-linecap="round" opacity="0.28"/>
+      <g stroke="#efe4d2" stroke-width="0.8" stroke-linecap="round">
+        <line x1="-21.6" y1="-9.8" x2="-19.4" y2="-8.4"/><line x1="-21.4" y1="-8.4" x2="-19.6" y2="-9.9"/>
+        <line x1="-18.8" y1="-10.3" x2="-16.6" y2="-8.9"/><line x1="-18.6" y1="-8.9" x2="-16.8" y2="-10.4"/>
+      </g>
+      <g fill="none" stroke="#efe4d2" stroke-width="0.8" stroke-linecap="round">
+        <path d="M-15.4,-10.6 C-17.4,-13 -19.4,-12 -17.4,-10.8"/><path d="M-15.4,-10.6 C-13,-13.2 -11.6,-11.8 -13.8,-10.8"/>
+        <path d="M-15.6,-10.4 L-17,-7.8"/><path d="M-15.2,-10.4 L-14,-8"/>
+      </g>
+    </g>
+  </defs>
+
+  <g mask="url(#fade)">
+    <!-- 墙 -->
+    <rect width="400" height="260" fill="url(#wall)"/>
+
+    <g filter="url(#wc)">
+      <!-- 镜子上方的线脚 -->
+      <rect x="0" y="44" width="400" height="4" fill="#efe0ca"/>
+      <!-- 一整面墙的镜子 -->
+      <rect x="10" y="50" width="380" height="126" fill="url(#mirror)"/>
+      <!-- 镜子里映出的地板 -->
+      <path d="M10,150 L390,150 L390,176 L10,176 Z" fill="url(#mfloor)"/>
+      <g stroke="#d9c6ab" stroke-width="0.7" opacity="0.8">
+        <line x1="60" y1="176" x2="96" y2="150"/><line x1="110" y1="176" x2="132" y2="150"/><line x1="160" y1="176" x2="168" y2="150"/><line x1="200" y1="176" x2="200" y2="150"/>
+        <line x1="240" y1="176" x2="232" y2="150"/><line x1="290" y1="176" x2="268" y2="150"/><line x1="340" y1="176" x2="304" y2="150"/>
+      </g>
+      <rect x="10" y="148" width="380" height="3" fill="#efe6d8" opacity="0.9"/>
+      <!-- 镜子里映出的窗户的亮光 -->
+      <g filter="url(#soft2)" fill="#f8fbfa" opacity="0.8">
+        <rect x="156" y="66" width="34" height="62" rx="2"/><rect x="212" y="66" width="34" height="62" rx="2"/>
+      </g>
+      <g stroke="#e6eeee" stroke-width="1.4" opacity="0.8"><line x1="173" y1="66" x2="173" y2="128"/><line x1="229" y1="66" x2="229" y2="128"/></g>
+      <!-- 镜面的反光 -->
+      <g fill="#ffffff" opacity="0.45">
+        <polygon points="68,64 82,64 52,150 38,150"/><polygon points="88,64 94,64 64,150 58,150"/>
+        <polygon points="316,64 330,64 300,150 286,150"/><polygon points="336,64 341,64 311,150 306,150"/>
+      </g>
+      <!-- 镜子的拼缝和边框 -->
+      <g stroke="#f4f4ef" stroke-width="1.6"><line x1="136" y1="50" x2="136" y2="176"/><line x1="264" y1="50" x2="264" y2="176"/></g>
+      <rect x="10" y="50" width="380" height="126" fill="none" stroke="#e7dccb" stroke-width="2.4"/>
+
+      <!-- 镜子前的把杆 -->
+      <g fill="#c7c1b8">
+        <rect x="38" y="108" width="3" height="10"/><rect x="198" y="108" width="3" height="10"/><rect x="358" y="108" width="3" height="10"/>
+        <rect x="35" y="116" width="9" height="3" rx="1"/><rect x="195" y="116" width="9" height="3" rx="1"/><rect x="355" y="116" width="9" height="3" rx="1"/>
+      </g>
+      <rect x="14" y="103" width="372" height="7" rx="3.5" fill="url(#barre)"/>
+      <rect x="18" y="104" width="364" height="1.6" rx="0.8" fill="#f1d8b4" opacity="0.9"/>
+      <!-- 镜子里把杆淡淡的影子 -->
+      <rect x="14" y="112" width="372" height="3" rx="1.5" fill="#c9d4d4" opacity="0.6"/>
+
+      <!-- 踢脚线和木地板 -->
+      <rect x="0" y="176" width="400" height="6" fill="#efe1cc"/>
+      <rect x="0" y="182" width="400" height="78" fill="url(#floor)"/>
+      <g stroke="#c99f72" stroke-width="0.9" opacity="0.75">
+        <line x1="-4.6" y1="182" x2="-160" y2="260"/><line x1="29.5" y1="182" x2="-100" y2="260"/><line x1="63.6" y1="182" x2="-40" y2="260"/><line x1="97.7" y1="182" x2="20" y2="260"/>
+        <line x1="131.8" y1="182" x2="80" y2="260"/><line x1="165.9" y1="182" x2="140" y2="260"/><line x1="200" y1="182" x2="200" y2="260"/><line x1="234.1" y1="182" x2="260" y2="260"/>
+        <line x1="268.2" y1="182" x2="320" y2="260"/><line x1="302.3" y1="182" x2="380" y2="260"/><line x1="336.4" y1="182" x2="440" y2="260"/><line x1="370.5" y1="182" x2="500" y2="260"/>
+      </g>
+      <g stroke="#c99f72" stroke-width="0.8" opacity="0.6">
+        <line x1="40" y1="196" x2="70" y2="196"/><line x1="140" y1="204" x2="160" y2="204"/><line x1="230" y1="192" x2="252" y2="192"/><line x1="300" y1="214" x2="330" y2="214"/>
+        <line x1="20" y1="232" x2="60" y2="232"/><line x1="200" y1="238" x2="232" y2="238"/><line x1="96" y1="222" x2="124" y2="222"/><line x1="350" y1="244" x2="390" y2="244"/>
+      </g>
+      <!-- 窗外照进来的阳光 -->
+      <g filter="url(#soft)" fill="#fff8ea" opacity="0.5">
+        <polygon points="34,190 84,190 112,252 40,252"/><polygon points="104,190 150,190 182,252 116,252"/>
+      </g>
+
+      <!-- 角落里的音箱 -->
+      <rect x="334" y="114" width="42" height="72" rx="3" fill="url(#spk)"/>
+      <rect x="334" y="114" width="42" height="4" rx="2" fill="#9a8f84"/>
+      <rect x="338" y="120" width="34" height="62" rx="2" fill="#71675e"/>
+      <circle cx="355" cy="134" r="7" fill="#5f564f"/><circle cx="355" cy="134" r="5" fill="url(#cone)"/><circle cx="355" cy="134" r="1.6" fill="#4a4038"/>
+      <circle cx="355" cy="162" r="13" fill="#5f564f"/><circle cx="355" cy="162" r="10.6" fill="url(#cone)"/><circle cx="355" cy="162" r="4" fill="#5e544d"/><circle cx="353.6" cy="160.6" r="1.4" fill="#b2a89d" opacity="0.7"/>
+      <rect x="336" y="186" width="5" height="3" fill="#5f564f"/><rect x="369" y="186" width="5" height="3" fill="#5f564f"/>
+
+      <!-- 地上的一双舞鞋（男女都能穿的系带练功鞋） -->
+      <use href="#shoe" transform="translate(222,220) scale(1.75)" color="#5a483c"/>
+      <use href="#shoe" transform="translate(200,234) scale(1.9)" color="#6e5848"/>
+    </g>
+
+    <!-- 地面阴影 -->
+    <g filter="url(#soft2)" opacity="0.2" fill="#7a5a3e">
+      <ellipse cx="356" cy="189" rx="26" ry="2.6"/><ellipse cx="173" cy="235" rx="36" ry="2.8"/><ellipse cx="198" cy="221" rx="32" ry="2.2"/>
+    </g>
+    <!-- 纸纹 -->
+    <rect width="400" height="260" filter="url(#grain)"/>
+  </g>
+</svg>

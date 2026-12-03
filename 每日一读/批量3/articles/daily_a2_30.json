@@ -1,0 +1,138 @@
+{
+ "id": "daily_a2_30",
+ "level": "A2",
+ "no": 30,
+ "title_es": "Mi trabajo de verano",
+ "title_zh": "我的暑期工",
+ "slogan": "每日一读 积少成多",
+ "voice": "qwen3_M1F5_25_slow",
+ "_说明": "西班牙语每日一读 A2 第 30 篇。原创短文。简单过去时叙述暑期在海滩咖啡馆打工（trabajé、enseñó、se me cayeron、dijo、aprendí、gané、me compré、fue），过去未完成时描写咖啡馆和工作（tenía、se veía、era、estaba avergonzado、no pasaba nada、pedía），结尾回到现在时 lo recuerdo。11 句，114 词。没有需要不停顿的列举逗号：第 4 句同位语 Manuel 两边、第 7 句 pero 前、第 10 句 Con el dinero que gané 后、第 11 句 pero 前的逗号照常停顿。trabajar de camarero 是“当服务员”，camarero、avergonzado 都用阳性，和男声叙述者一致；terraza 是咖啡馆的露台；sombrilla 是遮阳伞；me lo enseñó todo 的 lo 复指 todo；se me cayeron 表示不小心掉了；no pasaba nada 是间接引语里的“没关系”，词头写 no pasar nada；第 8 句写成 aprendí a llevar la bandeja，直接重复 bandeja；dueño 译作“老板”；con cariño 译作“心里暖暖的”。数字只用了 dos。词头 trabajo、verano 在标题里，排在最前。露台上的小桌、每张桌子的蓝色遮阳伞、装满杯子的托盘和远处的海都写进了文中。审校改动：第 8 句原为 Poco a poco aprendí a llevarla con una sola mano.，la 指三句以前的 bandeja，中间隔着 dos tazas 和 una sonrisa，A2 读者不容易看出 la 指什么，改为 aprendí a llevar la bandeja；译文“慢慢地，我学会了单手端托盘。”本来就说的是托盘，不用改；词汇不变（bandeja 第一次出现仍在第 5 句）；这句没有逗号，no_pause_commas 不受影响；词数 112 → 114。",
+ "no_pause_commas": {},
+ "vocab": [
+  [
+   "trabajo",
+   "工作",
+   "trabajo"
+  ],
+  [
+   "verano",
+   "夏天",
+   "verano"
+  ],
+  [
+   "camarero",
+   "服务员",
+   "camarero"
+  ],
+  [
+   "cafetería",
+   "咖啡馆",
+   "cafetería"
+  ],
+  [
+   "terraza",
+   "露台",
+   "terraza"
+  ],
+  [
+   "sombrilla",
+   "遮阳伞",
+   "sombrilla"
+  ],
+  [
+   "dueño",
+   "老板",
+   "dueño"
+  ],
+  [
+   "bandeja",
+   "托盘",
+   "bandeja"
+  ],
+  [
+   "romper",
+   "打碎",
+   "romper"
+  ],
+  [
+   "caerse",
+   "掉落",
+   "cayeron"
+  ],
+  [
+   "avergonzado",
+   "难为情的",
+   "avergonzado"
+  ],
+  [
+   "no pasar nada",
+   "没关系",
+   "no pasaba nada"
+  ],
+  [
+   "aprender a",
+   "学会",
+   "aprendí a"
+  ],
+  [
+   "ganar",
+   "挣钱",
+   "gané"
+  ],
+  [
+   "con cariño",
+   "怀着温情",
+   "con cariño"
+  ]
+ ],
+ "paras": [
+  [
+   {
+    "es": "El verano pasado trabajé de camarero en una cafetería de la playa.",
+    "zh": "去年夏天，我在海滩边的一家咖啡馆当服务员。"
+   },
+   {
+    "es": "Cada mesa de la terraza tenía una sombrilla azul.",
+    "zh": "露台上的每张桌子都有一把蓝色的遮阳伞。"
+   },
+   {
+    "es": "Desde allí se veía el mar.",
+    "zh": "从那里可以看到大海。"
+   },
+   {
+    "es": "El dueño, Manuel, me lo enseñó todo con mucha paciencia.",
+    "zh": "老板曼努埃尔很耐心地把什么都教给了我。"
+   },
+   {
+    "es": "Lo más difícil era llevar la bandeja llena de tazas sin romper nada.",
+    "zh": "最难的是端着装满杯子的托盘，还不能打碎东西。"
+   }
+  ],
+  [
+   {
+    "es": "El primer día se me cayeron dos tazas al suelo.",
+    "zh": "第一天，我就把两个杯子掉到了地上。"
+   },
+   {
+    "es": "Estaba avergonzado, pero Manuel me dijo con una sonrisa que no pasaba nada.",
+    "zh": "我很难为情，可是曼努埃尔笑着对我说，没关系。"
+   },
+   {
+    "es": "Poco a poco aprendí a llevar la bandeja con una sola mano.",
+    "zh": "慢慢地，我学会了单手端托盘。"
+   },
+   {
+    "es": "También aprendí a recordar lo que pedía cada cliente.",
+    "zh": "我还学会了记住每位顾客点了什么。"
+   },
+   {
+    "es": "Con el dinero que gané, me compré un ordenador.",
+    "zh": "我用挣来的钱给自己买了一台电脑。"
+   },
+   {
+    "es": "Fue un verano de mucho trabajo, pero lo recuerdo con cariño.",
+    "zh": "那是一个忙碌的夏天，可我每次想起来，心里都暖暖的。"
+   }
+  ]
+ ]
+}

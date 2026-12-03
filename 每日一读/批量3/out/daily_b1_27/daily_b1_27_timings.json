@@ -1,0 +1,290 @@
+{
+ "voice": "qwen3_M1F5_25",
+ "file": "daily_b1_27.mp3",
+ "duration": 58.87,
+ "sentence_pause": 1.0,
+ "loudness": {
+  "integrated_lufs": -16.44,
+  "sentence_max_dev_lu": 0.5,
+  "short_term_std_lu": 0.94,
+  "short_term_std_full_lu": 0.96,
+  "peak_dbfs": -1.7,
+  "buzz_hz": 10637.7,
+  "buzz_db": 4.8,
+  "comb_db": 0.12
+ },
+ "voice_cfg": {
+  "label": "Qwen3-TTS 1.7B（克隆合成音色 Supertonic 3 M1+F5 0.25：更细、稍高的西语男声；真人感最强，2026-10-15 自然度机测 4.26，Supertonic 约 3.4）。2026-11-10 分级阅读第二批（原速）：加 safe_short_term 0.97 和 leveler_ladder，短时响度波动超过安全线时只对这一篇依次加强慢速电平再试（同 qwen3_M1F5_25_slow；默认一档 1.0 秒 ±4 dB 不变，已通过的篇目结果不变）。2026-11-24 每日一读第二批：leveler_ladder 末尾也加 0.4 秒 ±10 dB、0.3 秒 ±12 dB 两档（同 qwen3_M1F5_25_slow；B1-16 在句间 0.8 秒、前四档的短时响度波动是 1.11—1.00 LU）；只有前面各档都不过才会用到，已通过的篇目结果不变",
+  "engine": "worker",
+  "python": "self",
+  "script": "qwen3tts.py",
+  "mode": "clone",
+  "model_dir": "西班牙语/models/qwen3-base",
+  "language": "spanish",
+  "seed": 1234,
+  "num_threads": 4,
+  "dtype": "float32",
+  "ref_audio": "西班牙语/配音选型/参考音色/M1F5_25.wav",
+  "lead_in": 0.5,
+  "sentence_pause": 1.0,
+  "tail": 1.2,
+  "clause_pause": 0.28,
+  "lufs": -16.0,
+  "kbps": 128,
+  "debuzz": [],
+  "safe_short_term": 0.97,
+  "leveler_ladder": [
+   [
+    0.75,
+    6.0
+   ],
+   [
+    0.75,
+    8.0
+   ],
+   [
+    0.5,
+    8.0
+   ],
+   [
+    0.4,
+    10.0
+   ],
+   [
+    0.3,
+    12.0
+   ]
+  ],
+  "leveler_win": 1.0,
+  "leveler_rng": 4.0
+ },
+ "sentences": [
+  {
+   "k": 1,
+   "para": 1,
+   "start": 0.5,
+   "end": 1.58,
+   "parts": [
+    [
+     0.5,
+     1.58
+    ]
+   ],
+   "segments": [
+    "Salir de tapas."
+   ],
+   "text": "Salir de tapas.",
+   "read": "Salir de tapas."
+  },
+  {
+   "k": 2,
+   "para": 2,
+   "start": 2.58,
+   "end": 7.94,
+   "parts": [
+    [
+     2.58,
+     3.98
+    ],
+    [
+     4.26,
+     7.94
+    ]
+   ],
+   "segments": [
+    "Cuando termina la semana,",
+    "a mis amigos y a mí nos gusta salir de tapas por el casco antiguo."
+   ],
+   "text": "Cuando termina la semana, a mis amigos y a mí nos gusta salir de tapas por el casco antiguo.",
+   "read": "Cuando termina la semana, a mis amigos y a mí nos gusta salir de tapas por el casco antiguo."
+  },
+  {
+   "k": 3,
+   "para": 2,
+   "start": 8.94,
+   "end": 13.39,
+   "parts": [
+    [
+     8.94,
+     11.25
+    ],
+    [
+     11.53,
+     13.39
+    ]
+   ],
+   "segments": [
+    "Nunca nos quedamos mucho en el mismo bar:",
+    "tomamos algo y seguimos en otro."
+   ],
+   "text": "Nunca nos quedamos mucho en el mismo bar: tomamos algo y seguimos en otro.",
+   "read": "Nunca nos quedamos mucho en el mismo bar: tomamos algo y seguimos en otro."
+  },
+  {
+   "k": 4,
+   "para": 2,
+   "start": 14.39,
+   "end": 19.65,
+   "parts": [
+    [
+     14.39,
+     16.57
+    ],
+    [
+     16.85,
+     19.65
+    ]
+   ],
+   "segments": [
+    "Anoche, en un bar de la plaza,",
+    "el camarero nos sirvió varios platitos en la barra."
+   ],
+   "text": "Anoche, en un bar de la plaza, el camarero nos sirvió varios platitos en la barra.",
+   "read": "Anoche, en un bar de la plaza, el camarero nos sirvió varios platitos en la barra."
+  },
+  {
+   "k": 5,
+   "para": 2,
+   "start": 20.65,
+   "end": 25.92,
+   "parts": [
+    [
+     20.65,
+     25.92
+    ]
+   ],
+   "segments": [
+    "Había pan con jamón, un platito de aceitunas y una tortilla de patatas recién hecha."
+   ],
+   "text": "Había pan con jamón, un platito de aceitunas y una tortilla de patatas recién hecha.",
+   "read": "Había pan con jamón, un platito de aceitunas y una tortilla de patatas recién hecha."
+  },
+  {
+   "k": 6,
+   "para": 2,
+   "start": 26.92,
+   "end": 32.18,
+   "parts": [
+    [
+     26.92,
+     29.79
+    ],
+    [
+     30.07,
+     32.18
+    ]
+   ],
+   "segments": [
+    "Para beber pedimos agua y zumo de naranja,",
+    "porque al día siguiente había que madrugar."
+   ],
+   "text": "Para beber pedimos agua y zumo de naranja, porque al día siguiente había que madrugar.",
+   "read": "Para beber pedimos agua y zumo de naranja, porque al día siguiente había que madrugar."
+  },
+  {
+   "k": 7,
+   "para": 3,
+   "start": 33.18,
+   "end": 36.9,
+   "parts": [
+    [
+     33.18,
+     36.9
+    ]
+   ],
+   "segments": [
+    "Lo mejor es que puedes probar un poco de todo sin gastar demasiado."
+   ],
+   "text": "Lo mejor es que puedes probar un poco de todo sin gastar demasiado.",
+   "read": "Lo mejor es que puedes probar un poco de todo sin gastar demasiado."
+  },
+  {
+   "k": 8,
+   "para": 3,
+   "start": 37.9,
+   "end": 41.54,
+   "parts": [
+    [
+     37.9,
+     41.54
+    ]
+   ],
+   "segments": [
+    "Además, me encanta que cada bar tenga su propia especialidad."
+   ],
+   "text": "Además, me encanta que cada bar tenga su propia especialidad.",
+   "read": "Además, me encanta que cada bar tenga su propia especialidad."
+  },
+  {
+   "k": 9,
+   "para": 3,
+   "start": 42.54,
+   "end": 46.16,
+   "parts": [
+    [
+     42.54,
+     44.02
+    ],
+    [
+     44.3,
+     46.16
+    ]
+   ],
+   "segments": [
+    "Como se come de pie en la barra,",
+    "es fácil hablar con todo el mundo."
+   ],
+   "text": "Como se come de pie en la barra, es fácil hablar con todo el mundo.",
+   "read": "Como se come de pie en la barra, es fácil hablar con todo el mundo."
+  },
+  {
+   "k": 10,
+   "para": 3,
+   "start": 47.16,
+   "end": 53.06,
+   "parts": [
+    [
+     47.16,
+     48.94
+    ],
+    [
+     49.22,
+     50.54
+    ],
+    [
+     50.82,
+     53.06
+    ]
+   ],
+   "segments": [
+    "Mi amiga Inés dice que,",
+    "sin esta costumbre,",
+    "la vida aquí sería mucho más triste."
+   ],
+   "text": "Mi amiga Inés dice que, sin esta costumbre, la vida aquí sería mucho más triste.",
+   "read": "Mi amiga Inés dice que, sin esta costumbre, la vida aquí sería mucho más triste."
+  },
+  {
+   "k": 11,
+   "para": 3,
+   "start": 54.06,
+   "end": 57.67,
+   "parts": [
+    [
+     54.06,
+     55.46
+    ],
+    [
+     55.74,
+     57.67
+    ]
+   ],
+   "segments": [
+    "Cuando vengas a España,",
+    "no te vayas sin salir de tapas."
+   ],
+   "text": "Cuando vengas a España, no te vayas sin salir de tapas.",
+   "read": "Cuando vengas a España, no te vayas sin salir de tapas."
+  }
+ ]
+}

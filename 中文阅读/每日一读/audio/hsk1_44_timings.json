@@ -1,0 +1,153 @@
+{
+ "file": "hsk1_44.mp3",
+ "duration": 18.296,
+ "tempo": 0.75,
+ "tempo_before": 0.75,
+ "sentence_pause": 1.0,
+ "title_read": "我去中国饭店。",
+ "title_variant": 0,
+ "loudness": {
+  "integrated_lufs": -16.47,
+  "sentence_max_dev_lu": 0.14,
+  "short_term_std_lu": 0.54,
+  "short_term_std_full_lu": 0.56,
+  "peak_dbfs": -3.37,
+  "buzz_hz": 3651.1,
+  "buzz_db": 7.0,
+  "comb_db": 0.14
+ },
+ "voice_cfg": {
+  "label": "Qwen3-TTS 克隆 ref_zh.wav（中文女声），0.75 倍速",
+  "engine": "worker",
+  "python": "self",
+  "script": "qwen3tts.py",
+  "mode": "clone",
+  "model_dir": "西班牙语/models/qwen3-base",
+  "language": "chinese",
+  "seed": 1234,
+  "num_threads": 4,
+  "dtype": "float32",
+  "ref_audio": "教学视频/第一册第1课/build/ref_zh.wav",
+  "ref_text": "同学们好，欢迎来到西班牙语课堂。今天我们一起学习发音、语法和课文，请大家跟着我认真练习。",
+  "lead_in": 0.5,
+  "sentence_pause": 0.8,
+  "tail": 1.2,
+  "clause_pause": 0.35,
+  "lufs": -16.0,
+  "kbps": 128,
+  "debuzz": [],
+  "max_s_per_char": 0.4,
+  "tempo": 0.75,
+  "pitch_cents": 0
+ },
+ "sentences": [
+  {
+   "k": 1,
+   "para": 0,
+   "start": 0.5,
+   "end": 2.06,
+   "parts": [
+    [
+     0.5,
+     2.06
+    ]
+   ],
+   "segments": [
+    "我去中国饭店。"
+   ],
+   "text": "我去中国饭店。",
+   "read": "我去中国饭店。",
+   "asr_final": "我去中国饭店"
+  },
+  {
+   "k": 2,
+   "para": 1,
+   "start": 3.06,
+   "end": 5.92,
+   "parts": [
+    [
+     3.06,
+     5.92
+    ]
+   ],
+   "segments": [
+    "今天我和同学去中国饭店。"
+   ],
+   "text": "今天我和同学去中国饭店。",
+   "read": "今天我和同学去中国饭店。",
+   "asr_final": "今天我和同学去中国饭店"
+  },
+  {
+   "k": 3,
+   "para": 1,
+   "start": 6.92,
+   "end": 8.81,
+   "parts": [
+    [
+     6.92,
+     8.81
+    ]
+   ],
+   "segments": [
+    "我想吃米饭和鱼。"
+   ],
+   "text": "我想吃米饭和鱼。",
+   "read": "我想吃米饭和鱼。",
+   "asr_final": "我想吃米饭和鱼"
+  },
+  {
+   "k": 4,
+   "para": 1,
+   "start": 9.81,
+   "end": 11.73,
+   "parts": [
+    [
+     9.81,
+     11.73
+    ]
+   ],
+   "segments": [
+    "同学想吃面条。"
+   ],
+   "text": "同学想吃面条。",
+   "read": "同学想吃面条。",
+   "asr_final": "同学想吃面条"
+  },
+  {
+   "k": 5,
+   "para": 1,
+   "start": 12.73,
+   "end": 14.31,
+   "parts": [
+    [
+     12.73,
+     14.31
+    ]
+   ],
+   "segments": [
+    "我们还要两杯水。"
+   ],
+   "text": "我们还要两杯水。",
+   "read": "我们还要两杯水。",
+   "asr_final": "我们还要两杯水"
+  },
+  {
+   "k": 6,
+   "para": 1,
+   "start": 15.31,
+   "end": 17.096,
+   "parts": [
+    [
+     15.31,
+     17.096
+    ]
+   ],
+   "segments": [
+    "这顿饭很好吃。"
+   ],
+   "text": "这顿饭很好吃。",
+   "read": "这顿饭很好吃。",
+   "asr_final": "这顿饭很好吃"
+  }
+ ]
+}

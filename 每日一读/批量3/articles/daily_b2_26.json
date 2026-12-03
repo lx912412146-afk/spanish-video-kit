@@ -1,0 +1,137 @@
+{
+ "id": "daily_b2_26",
+ "level": "B2",
+ "no": 26,
+ "title_es": "Las ciudades y el calor",
+ "title_zh": "城市与高温",
+ "slogan": "每日一读 积少成多",
+ "voice": "qwen3_M1F5_25",
+ "_说明": "西班牙语每日一读 B2 第 26 篇。原创短文。语法：现在时叙述和论述、原形动词作主语（salir a la calle … resulta）、parecer + 原形（parece temblar）、de modo que 表结果、名词化（más arbolado、más agua en las plazas）、自复被动的过去虚拟式 + 条件式的假设句（Si las ciudades se diseñaran …, … sería）；连接语 por eso、aun así、además、no obstante。9 句，130 词。第一人称叙述者为男性（empapado de sudor）。en pleno agosto 译作“到了八月盛夏”，不写钟点和温度；cada edificio parece temblar 写远处楼房在热浪里“仿佛在颤动”，和插图里热气蒸腾的远处楼房对应；第 3 句的行道树和商店遮阳篷、第 4 句的小喷泉也和插图对应；mojarse la cara 译作“往脸上泼点水”；arbolado 是集合名词“树木”，用单数，避开逗号前的复数词尾；llevadero 是“好受的、可以忍受的”，译作“好过得多”。第 8 句原为 existen remedios sencillos:，冒号前是复数 sencillos，改为 el remedio es sencillo:。第 8 句 más arbolado, más agua en las plazas y tejados pintados de blanco 是名词列举，arbolado 后的逗号不停顿；第 2 句 y 前的逗号隔开两个分句，第 7 句 de modo que 前的逗号隔开结果从句，都照常停顿。",
+ "no_pause_commas": {
+  "8": [
+   {
+    "after": "arbolado,",
+    "why": "列举：más arbolado, más agua en las plazas y tejados pintados de blanco（A, B y C）"
+   }
+  ]
+ },
+ "vocab": [
+  [
+   "insoportable",
+   "难以忍受",
+   "insoportable"
+  ],
+  [
+   "arder",
+   "发烫",
+   "arde"
+  ],
+  [
+   "a lo lejos",
+   "在远处",
+   "a lo lejos"
+  ],
+  [
+   "temblar",
+   "颤动",
+   "temblar"
+  ],
+  [
+   "toldo",
+   "遮阳篷",
+   "toldos"
+  ],
+  [
+   "fuente",
+   "喷泉",
+   "fuente"
+  ],
+  [
+   "empapado",
+   "湿透的",
+   "empapado"
+  ],
+  [
+   "sudor",
+   "汗水",
+   "sudor"
+  ],
+  [
+   "calentarse",
+   "变热",
+   "calientan"
+  ],
+  [
+   "hormigón",
+   "混凝土",
+   "hormigón"
+  ],
+  [
+   "de modo que",
+   "所以",
+   "de modo que"
+  ],
+  [
+   "refrescarse",
+   "变凉快",
+   "refrescan"
+  ],
+  [
+   "arbolado",
+   "树木",
+   "arbolado"
+  ],
+  [
+   "tejado",
+   "屋顶",
+   "tejados"
+  ],
+  [
+   "llevadero",
+   "好受的",
+   "llevadero"
+  ]
+ ],
+ "paras": [
+  [
+   {
+    "es": "En pleno agosto, salir a la calle a mediodía resulta casi insoportable.",
+    "zh": "到了八月盛夏，中午出门几乎让人难以忍受。"
+   },
+   {
+    "es": "El asfalto arde, y a lo lejos cada edificio parece temblar en el aire caliente.",
+    "zh": "柏油路面滚烫，远处的楼房在热空气中仿佛都在颤动。"
+   },
+   {
+    "es": "Por eso, busco la sombra de los árboles y de los toldos de cada tienda.",
+    "zh": "所以，我总是找行道树和店铺遮阳篷下的阴凉走。"
+   },
+   {
+    "es": "Por el camino, me mojo la cara en una pequeña fuente.",
+    "zh": "路上，我会在一个小喷泉边往脸上泼点水。"
+   },
+   {
+    "es": "Aun así, llego a casa empapado de sudor.",
+    "zh": "即便如此，回到家时我还是浑身被汗湿透了。"
+   }
+  ],
+  [
+   {
+    "es": "Las ciudades se calientan más que el campo porque el asfalto y el hormigón acumulan el calor del día.",
+    "zh": "城市比乡村更热，因为柏油和混凝土会积存白天的热量。"
+   },
+   {
+    "es": "Además, por la noche lo liberan poco a poco, de modo que las calles apenas se refrescan.",
+    "zh": "而且到了夜里，它们又一点一点地把热量释放出来，所以街道几乎凉快不下来。"
+   },
+   {
+    "es": "No obstante, el remedio es sencillo: más arbolado, más agua en las plazas y tejados pintados de blanco.",
+    "zh": "不过，解决的办法其实很简单：多种树，在广场上多引些水，再把屋顶刷成白色。"
+   },
+   {
+    "es": "Si las ciudades se diseñaran pensando en el calor, el verano sería mucho más llevadero.",
+    "zh": "如果城市在设计时就把高温考虑进去，夏天就会好过得多。"
+   }
+  ]
+ ]
+}

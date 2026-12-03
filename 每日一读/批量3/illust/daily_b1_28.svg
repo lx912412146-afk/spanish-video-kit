@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 400 260" width="400" height="260">
+  <!-- 原创插图：候机厅的大落地窗和窗外的白色飞机（水彩风格，纯 SVG 手绘，无外部素材） -->
+  <defs>
+    <filter id="wc" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="7" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="3.2" xChannelSelector="R" yChannelSelector="G" result="d"/>
+      <feGaussianBlur in="d" stdDeviation="0.35"/>
+    </filter>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="5"/></filter>
+    <filter id="soft2" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="2"/></filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3" result="g"/>
+      <feColorMatrix in="g" type="matrix" values="0 0 0 0 0.45  0 0 0 0 0.38  0 0 0 0 0.3  0 0 0 0.09 0"/>
+    </filter>
+    <filter id="edge" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="5"/></filter>
+    <mask id="fade" maskUnits="userSpaceOnUse" x="0" y="0" width="400" height="260">
+      <rect x="7" y="7" width="386" height="246" rx="4" fill="#fff" filter="url(#edge)"/>
+    </mask>
+    <linearGradient id="wall" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fbf4e8"/><stop offset="1" stop-color="#f4e8d6"/>
+    </linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c9dfeb"/><stop offset="0.7" stop-color="#e2edef"/><stop offset="1" stop-color="#f1f1e8"/>
+    </linearGradient>
+    <linearGradient id="tarmac" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d6d3cc"/><stop offset="1" stop-color="#c7c3bb"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e9ddcc"/><stop offset="1" stop-color="#dccbb4"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/><stop offset="0.55" stop-color="#f4f5f4"/><stop offset="1" stop-color="#d9dee2"/>
+    </linearGradient>
+    <linearGradient id="wing" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#eef0f1"/><stop offset="1" stop-color="#d3d9de"/>
+    </linearGradient>
+    <linearGradient id="seat" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a9bfcc"/><stop offset="1" stop-color="#8ea7b6"/>
+    </linearGradient>
+    <linearGradient id="case" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#cf7f60"/><stop offset="0.45" stop-color="#e59c7c"/><stop offset="1" stop-color="#c47255"/>
+    </linearGradient>
+    <g id="seatback">
+      <path d="M0,4 C0,1 2,0 5,0 L41,0 C44,0 46,1 46,4 L46,38 L0,38 Z" fill="url(#seat)"/>
+      <path d="M4,4 L42,4" stroke="#c3d4de" stroke-width="1.6" stroke-linecap="round" opacity="0.8"/>
+      <path d="M2,26 L44,26" stroke="#86a0b0" stroke-width="0.9" opacity="0.7"/>
+    </g>
+  </defs>
+
+  <g mask="url(#fade)">
+    <!-- 墙面、天花板的灯 -->
+    <rect width="400" height="260" fill="url(#wall)"/>
+    <g filter="url(#soft2)" opacity="0.7" fill="#fffaf0"><ellipse cx="300" cy="22" rx="16" ry="3"/><ellipse cx="370" cy="22" rx="16" ry="3"/></g>
+    <g fill="#efe6d8"><ellipse cx="300" cy="22" rx="10" ry="1.8"/><ellipse cx="370" cy="22" rx="10" ry="1.8"/></g>
+
+    <g filter="url(#wc)">
+      <!-- 大落地窗外：天空、远山、停机坪 -->
+      <rect x="0" y="52" width="400" height="130" fill="url(#sky)"/>
+      <g filter="url(#soft2)" fill="#ffffff" opacity="0.85">
+        <ellipse cx="96" cy="78" rx="24" ry="6"/><ellipse cx="112" cy="74" rx="13" ry="6"/><ellipse cx="300" cy="70" rx="20" ry="5"/><ellipse cx="288" cy="67" rx="11" ry="4.5"/>
+      </g>
+      <path d="M0,140 C40,132 80,130 120,134 C170,128 220,130 260,134 C310,128 360,130 400,134 L400,146 L0,146 Z" fill="#c6d4c6" opacity="0.8"/>
+      <rect x="0" y="144" width="400" height="38" fill="url(#tarmac)"/>
+      <path d="M0,160 L400,160" stroke="#e6e2d8" stroke-width="1.4" stroke-dasharray="14 10" opacity="0.8"/>
+      <!-- 飞机在停机坪上的影子 -->
+      <g filter="url(#soft2)" opacity="0.25" fill="#8c8a86"><ellipse cx="220" cy="153" rx="150" ry="4"/></g>
+
+      <!-- 白色飞机（没有字、没有标志） -->
+      <path d="M318,104 L346,104 L380,54 L364,54 Z" fill="#eef1f3"/>
+      <path d="M364,54 L380,54 L374,63 L358,63 Z" fill="#e1e6ea"/>
+      <path d="M334,120 L368,118 L388,124 L352,126 Z" fill="#e3e8eb"/>
+      <path d="M58,121 C58,110 68,102 88,102 L330,102 C346,102 360,98 372,88 L378,90 C374,108 366,120 350,128 C342,132 332,134 320,134 L88,134 C70,134 58,130 58,121 Z" fill="url(#body)"/>
+      <path d="M60,124 C80,130 300,131 350,127" stroke="#cfd6dc" stroke-width="1" fill="none"/>
+      <path d="M64,110 L72,106 L80,106 L80,110 Z" fill="#8295a8"/>
+      <path d="M83,106 L90,106 L90,110 L83,110 Z" fill="#8295a8"/>
+      <g fill="#a3b4c3">
+        <rect x="104" y="109" width="4" height="5" rx="1.5"/><rect x="114" y="109" width="4" height="5" rx="1.5"/><rect x="124" y="109" width="4" height="5" rx="1.5"/><rect x="134" y="109" width="4" height="5" rx="1.5"/><rect x="144" y="109" width="4" height="5" rx="1.5"/>
+        <rect x="154" y="109" width="4" height="5" rx="1.5"/><rect x="164" y="109" width="4" height="5" rx="1.5"/><rect x="174" y="109" width="4" height="5" rx="1.5"/><rect x="184" y="109" width="4" height="5" rx="1.5"/><rect x="194" y="109" width="4" height="5" rx="1.5"/>
+        <rect x="204" y="109" width="4" height="5" rx="1.5"/><rect x="214" y="109" width="4" height="5" rx="1.5"/><rect x="224" y="109" width="4" height="5" rx="1.5"/><rect x="234" y="109" width="4" height="5" rx="1.5"/><rect x="244" y="109" width="4" height="5" rx="1.5"/>
+        <rect x="254" y="109" width="4" height="5" rx="1.5"/><rect x="264" y="109" width="4" height="5" rx="1.5"/><rect x="274" y="109" width="4" height="5" rx="1.5"/><rect x="284" y="109" width="4" height="5" rx="1.5"/><rect x="294" y="109" width="4" height="5" rx="1.5"/>
+        <rect x="304" y="109" width="4" height="5" rx="1.5"/><rect x="314" y="109" width="4" height="5" rx="1.5"/>
+      </g>
+      <rect x="93" y="106" width="7" height="20" rx="2" fill="none" stroke="#cdd4da" stroke-width="0.9"/>
+      <rect x="326" y="106" width="6" height="17" rx="2" fill="none" stroke="#cdd4da" stroke-width="0.9"/>
+      <!-- 机翼和发动机 -->
+      <path d="M172,128 L240,128 L306,152 L288,153 Z" fill="url(#wing)"/>
+      <path d="M172,128 L288,153" stroke="#c3cad0" stroke-width="0.9"/>
+      <path d="M196,134 C196,130 200,128 206,128 L232,128 C238,128 240,132 240,138 C240,144 236,146 230,146 L206,146 C200,146 196,142 196,138 Z" fill="#eef0f1"/>
+      <ellipse cx="198" cy="137" rx="3.4" ry="8" fill="#a8b2bb"/>
+      <ellipse cx="198" cy="137" rx="1.6" ry="5" fill="#8f9aa4"/>
+      <path d="M206,131 L232,131" stroke="#ffffff" stroke-width="1.4" opacity="0.8"/>
+      <!-- 起落架 -->
+      <g stroke="#9b9996" stroke-width="1.6"><line x1="90" y1="134" x2="90" y2="146"/><line x1="220" y1="146" x2="220" y2="148"/><line x1="258" y1="134" x2="258" y2="146"/></g>
+      <g fill="#7a7774"><circle cx="90" cy="148" r="3.4"/><circle cx="254" cy="148" r="4"/><circle cx="262" cy="148" r="4"/></g>
+
+      <!-- 窗框 -->
+      <g fill="#ddd8cf">
+        <rect x="0" y="48" width="400" height="5"/><rect x="0" y="180" width="400" height="6"/>
+        <rect x="131" y="50" width="5" height="132"/><rect x="266" y="50" width="5" height="132"/>
+      </g>
+      <g stroke="#f4f1ea" stroke-width="1" opacity="0.8"><line x1="132" y1="54" x2="132" y2="180"/><line x1="267" y1="54" x2="267" y2="180"/></g>
+      <!-- 玻璃上的反光 -->
+      <g fill="#ffffff" opacity="0.18"><path d="M20,54 L46,54 L14,180 L0,180 L0,120 Z"/><path d="M296,54 L312,54 L282,180 L266,180 Z"/></g>
+
+      <!-- 候机厅地面 -->
+      <rect x="0" y="186" width="400" height="74" fill="url(#floor)"/>
+      <g filter="url(#soft)" opacity="0.35" fill="#fffaf0"><path d="M30,188 L380,188 L400,236 L0,236 Z"/></g>
+      <g stroke="#d3c3ab" stroke-width="0.8" opacity="0.6"><line x1="0" y1="212" x2="400" y2="212"/><line x1="0" y1="238" x2="400" y2="238"/></g>
+    </g>
+
+    <!-- 阴影 -->
+    <g filter="url(#soft2)" opacity="0.22" fill="#7a5f45">
+      <ellipse cx="168" cy="232" rx="128" ry="5"/><ellipse cx="323" cy="234" rx="22" ry="3.5"/>
+    </g>
+
+    <g filter="url(#wc)">
+      <!-- 一排候机座椅（从后面看） -->
+      <rect x="44" y="214" width="250" height="5" rx="2" fill="#8c9296"/>
+      <g fill="#8c9296"><rect x="66" y="218" width="5" height="14"/><rect x="266" y="218" width="5" height="14"/><rect x="58" y="230" width="22" height="3.6" rx="1.5"/><rect x="258" y="230" width="22" height="3.6" rx="1.5"/></g>
+      <use href="#seatback" transform="translate(44,176)"/>
+      <use href="#seatback" transform="translate(95,176)"/>
+      <use href="#seatback" transform="translate(146,176)"/>
+      <use href="#seatback" transform="translate(197,176)"/>
+      <use href="#seatback" transform="translate(248,176)"/>
+      <g fill="#7f878d"><rect x="90" y="196" width="5" height="18" rx="1.5"/><rect x="141" y="196" width="5" height="18" rx="1.5"/><rect x="192" y="196" width="5" height="18" rx="1.5"/><rect x="243" y="196" width="5" height="18" rx="1.5"/></g>
+
+      <!-- 旁边的登机箱 -->
+      <g transform="translate(-7,0)">
+      <path d="M318,158 L318,184 M338,158 L338,184" stroke="#9a9fa3" stroke-width="2.2"/>
+      <rect x="314" y="153" width="28" height="7" rx="3" fill="#7d8489"/>
+      <rect x="308" y="182" width="40" height="50" rx="6" fill="url(#case)"/>
+      <g stroke="#b9694d" stroke-width="1.2" opacity="0.8"><line x1="318" y1="186" x2="318" y2="228"/><line x1="328" y1="186" x2="328" y2="228"/><line x1="338" y1="186" x2="338" y2="228"/></g>
+      <rect x="308" y="194" width="40" height="2" fill="#f0b79e" opacity="0.6"/>
+      <ellipse cx="313" cy="205" rx="1.4" ry="16" fill="#fff" opacity="0.25"/>
+      <g fill="#5f5b58"><circle cx="314" cy="234" r="2.6"/><circle cx="342" cy="234" r="2.6"/></g>
+      </g>
+    </g>
+
+    <!-- 纸纹 -->
+    <rect width="400" height="260" filter="url(#grain)"/>
+  </g>
+</svg>

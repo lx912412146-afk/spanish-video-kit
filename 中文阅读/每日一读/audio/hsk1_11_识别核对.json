@@ -1,0 +1,82 @@
+[
+ {
+  "text": "早上好。",
+  "ok": true,
+  "asr": "早上好",
+  "seed": 1234,
+  "same_seed_as_before": false,
+  "asr_same_as_before": null,
+  "len_now": 0.89,
+  "len_before": null
+ },
+ {
+  "text": "早上好！",
+  "ok": true,
+  "asr": "早上好",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.03,
+  "len_before": 1.03
+ },
+ {
+  "text": "今天我很早起床。",
+  "ok": true,
+  "asr": "今天我很早起床",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.86,
+  "len_before": 1.86
+ },
+ {
+  "text": "我先喝水，",
+  "ok": true,
+  "asr": "我先喝水",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.25,
+  "len_before": 1.25
+ },
+ {
+  "text": "再吃早饭。",
+  "ok": true,
+  "asr": "在吃早饭",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.21,
+  "len_before": 1.21
+ },
+ {
+  "text": "七点半，",
+  "ok": true,
+  "asr": "七点半",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.02,
+  "len_before": 1.02
+ },
+ {
+  "text": "我去学校。",
+  "ok": true,
+  "asr": "我去学校",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.085,
+  "len_before": 1.085
+ },
+ {
+  "text": "今天我有中文课。",
+  "ok": true,
+  "asr": "今天我有中文课",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.601,
+  "len_before": 1.601
+ }
+]

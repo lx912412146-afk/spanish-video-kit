@@ -1,0 +1,153 @@
+{
+ "file": "hsk1_47.mp3",
+ "duration": 17.698,
+ "tempo": 0.75,
+ "tempo_before": 0.75,
+ "sentence_pause": 1.0,
+ "title_read": "我想买衣服。",
+ "title_variant": 0,
+ "loudness": {
+  "integrated_lufs": -16.41,
+  "sentence_max_dev_lu": 0.3,
+  "short_term_std_lu": 0.34,
+  "short_term_std_full_lu": 0.48,
+  "peak_dbfs": -1.92,
+  "buzz_hz": 10613.5,
+  "buzz_db": 6.0,
+  "comb_db": -0.31
+ },
+ "voice_cfg": {
+  "label": "Qwen3-TTS 克隆 ref_zh.wav（中文女声），0.75 倍速",
+  "engine": "worker",
+  "python": "self",
+  "script": "qwen3tts.py",
+  "mode": "clone",
+  "model_dir": "西班牙语/models/qwen3-base",
+  "language": "chinese",
+  "seed": 1234,
+  "num_threads": 4,
+  "dtype": "float32",
+  "ref_audio": "教学视频/第一册第1课/build/ref_zh.wav",
+  "ref_text": "同学们好，欢迎来到西班牙语课堂。今天我们一起学习发音、语法和课文，请大家跟着我认真练习。",
+  "lead_in": 0.5,
+  "sentence_pause": 0.8,
+  "tail": 1.2,
+  "clause_pause": 0.35,
+  "lufs": -16.0,
+  "kbps": 128,
+  "debuzz": [],
+  "max_s_per_char": 0.4,
+  "tempo": 0.75,
+  "pitch_cents": 0
+ },
+ "sentences": [
+  {
+   "k": 1,
+   "para": 0,
+   "start": 0.5,
+   "end": 1.76,
+   "parts": [
+    [
+     0.5,
+     1.76
+    ]
+   ],
+   "segments": [
+    "我想买衣服。"
+   ],
+   "text": "我想买衣服。",
+   "read": "我想买衣服。",
+   "asr_final": "我想买衣服"
+  },
+  {
+   "k": 2,
+   "para": 1,
+   "start": 2.76,
+   "end": 5.03,
+   "parts": [
+    [
+     2.76,
+     5.03
+    ]
+   ],
+   "segments": [
+    "今天我和姐姐去买衣服。"
+   ],
+   "text": "今天我和姐姐去买衣服。",
+   "read": "今天我和姐姐去买衣服。",
+   "asr_final": "今天我和姐姐去买衣服"
+  },
+  {
+   "k": 3,
+   "para": 1,
+   "start": 6.03,
+   "end": 7.93,
+   "parts": [
+    [
+     6.03,
+     7.93
+    ]
+   ],
+   "segments": [
+    "我想买一件白衣服。"
+   ],
+   "text": "我想买一件白衣服。",
+   "read": "我想买一件白衣服。",
+   "asr_final": "我想买一件白衣服"
+  },
+  {
+   "k": 4,
+   "para": 1,
+   "start": 8.93,
+   "end": 11.111,
+   "parts": [
+    [
+     8.93,
+     11.111
+    ]
+   ],
+   "segments": [
+    "姐姐喜欢黑色的衣服。"
+   ],
+   "text": "姐姐喜欢黑色的衣服。",
+   "read": "姐姐喜欢黑色的衣服。",
+   "asr_final": "姐姐喜欢黑色的衣服"
+  },
+  {
+   "k": 5,
+   "para": 1,
+   "start": 12.111,
+   "end": 13.788,
+   "parts": [
+    [
+     12.111,
+     13.788
+    ]
+   ],
+   "segments": [
+    "这件衣服很好看。"
+   ],
+   "text": "这件衣服很好看。",
+   "read": "这件衣服很好看。",
+   "asr_final": "这件衣服很好看"
+  },
+  {
+   "k": 6,
+   "para": 1,
+   "start": 14.788,
+   "end": 16.498,
+   "parts": [
+    [
+     14.788,
+     16.498
+    ]
+   ],
+   "segments": [
+    "我们看了很多衣服。"
+   ],
+   "text": "我们看了很多衣服。",
+   "read": "我们看了很多衣服。",
+   "asr_final": "我们看了很多衣服"
+  }
+ ]
+}

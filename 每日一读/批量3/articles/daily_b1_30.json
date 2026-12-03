@@ -1,0 +1,141 @@
+{
+ "id": "daily_b1_30",
+ "level": "B1",
+ "no": 30,
+ "title_es": "Las recetas de la familia",
+ "title_zh": "家传菜谱",
+ "slogan": "每日一读 积少成多",
+ "voice": "qwen3_M1F5_25",
+ "_说明": "西班牙语每日一读 B1 第 30 篇。原创短文。简单过去时 perteneció，过去未完成时 escribía、añadía、me gustaba 写奶奶以前的习惯和小时候的口味，现在时写今天做甜点；现在虚拟式 diciéndome que no tenga prisa、es importante que alguien copie、antes de que se borren、cuando mis sobrinos crezcan；条件式 me gustaría；将来时 podrán；连接语 mientras、por eso、así；固定说法 de niño、tener prisa、pasar a limpio。10 句，141 词。人名只有 Teresa，abuela 译作“奶奶”，Teresa 译作特雷莎。cuaderno de recetas 是手写的“菜谱本”，译作“菜谱”；cubierta 是本子的“封面”；gastado 是“磨旧的”；truco 是做菜的“小窍门”；natillas 是西班牙传统的牛奶鸡蛋甜点，用牛奶、鸡蛋、糖和少许面粉在小锅里边煮边搅，译作“蛋奶羹”，正好对上插图里的面粉、鸡蛋、小锅和木勺；cazo 是带柄的“小锅”；第 6 句 su voz 指奶奶的声音；第 7 句 un trozo de la historia familiar 译成“家族历史的一个片段”；第 8 句 se borren 指手写的字迹褪去；pasar a limpio 是“誊写清楚”；sobrinos 译作“侄子侄女”。第 5 句 harina, 是列举（un cuenco de harina, unos huevos y un cazo con una cuchara de madera），不停顿；第 5 句把 huevos 放在句中，不让复数词尾落在逗号前；第 4 句冒号前后照常停顿。第 3 句用 añadía un truco，不用 añadía algún truco（añadía 词尾的 a 和 algún 连读容易被吞）。插图里的旧菜谱本、一碗面粉、几个鸡蛋、木勺和小锅都在正文里出现。叙述者是男性：de niño 用阳性。词汇里 receta 在标题里，排在最前；pertenecer 原文是 perteneció，gastado 原文是 gastada，tener prisa 原文是虚拟式 tenga prisa，borrarse 原文是 borren，pasar a limpio 原文是 pasarlas a limpio，crecer 原文是虚拟式 crezcan。合成后改：第 6 句原为 Mientras caliento la leche, …，成品核查时 caliento 被识别成 calento（同批 B1-21 也是），改成 Mientras pongo a calentar la leche, …，译文不变；正文 141 词。",
+ "no_pause_commas": {
+  "5": [
+   {
+    "after": "harina,",
+    "why": "列举：un cuenco de harina, unos huevos y un cazo con una cuchara de madera（A, B y C）"
+   }
+  ]
+ },
+ "vocab": [
+  [
+   "receta",
+   "菜谱",
+   "recetas"
+  ],
+  [
+   "pertenecer",
+   "属于",
+   "perteneció"
+  ],
+  [
+   "cubierta",
+   "封面",
+   "cubierta"
+  ],
+  [
+   "gastado",
+   "磨旧的",
+   "gastada"
+  ],
+  [
+   "truco",
+   "窍门",
+   "truco"
+  ],
+  [
+   "de niño",
+   "小时候",
+   "de niño"
+  ],
+  [
+   "natillas",
+   "蛋奶羹",
+   "natillas"
+  ],
+  [
+   "harina",
+   "面粉",
+   "harina"
+  ],
+  [
+   "cazo",
+   "小锅",
+   "cazo"
+  ],
+  [
+   "tener prisa",
+   "着急",
+   "tenga prisa"
+  ],
+  [
+   "trozo",
+   "片段",
+   "trozo"
+  ],
+  [
+   "antes de que",
+   "之前",
+   "antes de que"
+  ],
+  [
+   "borrarse",
+   "褪去",
+   "borren"
+  ],
+  [
+   "pasar a limpio",
+   "誊写",
+   "pasarlas a limpio"
+  ],
+  [
+   "crecer",
+   "长大",
+   "crezcan"
+  ]
+ ],
+ "paras": [
+  [
+   {
+    "es": "En casa conservamos un viejo cuaderno de recetas que perteneció a mi abuela Teresa.",
+    "zh": "我们家珍藏着一本旧菜谱，它原本属于我的奶奶特雷莎。"
+   },
+   {
+    "es": "La cubierta está gastada y algunas páginas tienen manchas de aceite.",
+    "zh": "封面已经磨旧了，有几页还沾着油渍。"
+   },
+   {
+    "es": "Ella escribía cada receta con mucho cuidado y siempre añadía un truco propio.",
+    "zh": "她写每一道菜谱都十分用心，还总会加上一个自己的小窍门。"
+   },
+   {
+    "es": "Hoy preparo el postre que más me gustaba de niño: las natillas de la abuela.",
+    "zh": "今天我要做小时候最爱吃的甜点：奶奶的蛋奶羹。"
+   },
+   {
+    "es": "Sobre la mesa tengo un cuenco de harina, unos huevos y un cazo con una cuchara de madera.",
+    "zh": "桌上放着一碗面粉、几个鸡蛋，还有一口小锅和一把木勺。"
+   }
+  ],
+  [
+   {
+    "es": "Mientras pongo a calentar la leche, casi puedo oír su voz diciéndome que no tenga prisa.",
+    "zh": "我一边热牛奶，一边仿佛听见她的声音，叫我别着急。"
+   },
+   {
+    "es": "Para mí, cada página de este cuaderno guarda un trozo de la historia familiar.",
+    "zh": "在我看来，这本菜谱的每一页都珍藏着家族历史的一个片段。"
+   },
+   {
+    "es": "Por eso es importante que alguien copie estas recetas antes de que se borren.",
+    "zh": "所以，重要的是要有人趁字迹还没褪去，把这些菜谱抄下来。"
+   },
+   {
+    "es": "Me gustaría pasarlas a limpio en un cuaderno nuevo para toda la familia.",
+    "zh": "我想把它们誊写到一个新本子上，留给全家人。"
+   },
+   {
+    "es": "Así, cuando mis sobrinos crezcan, también podrán cocinar los platos de la abuela.",
+    "zh": "这样，等我的侄子侄女们长大了，他们也能做出奶奶的那些拿手菜。"
+   }
+  ]
+ ]
+}

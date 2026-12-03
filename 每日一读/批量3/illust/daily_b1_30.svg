@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 400 260" width="400" height="260">
+  <!-- 原创插图：厨房桌上奶奶的旧菜谱本和做蛋奶羹的材料（水彩风格，纯 SVG 手绘，无外部素材） -->
+  <defs>
+    <filter id="wc" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="7" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="3.2" xChannelSelector="R" yChannelSelector="G" result="d"/>
+      <feGaussianBlur in="d" stdDeviation="0.35"/>
+    </filter>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="5"/></filter>
+    <filter id="soft2" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="2"/></filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3" result="g"/>
+      <feColorMatrix in="g" type="matrix" values="0 0 0 0 0.45  0 0 0 0 0.38  0 0 0 0 0.3  0 0 0 0.09 0"/>
+    </filter>
+    <filter id="edge" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="5"/></filter>
+    <mask id="fade" maskUnits="userSpaceOnUse" x="0" y="0" width="400" height="260">
+      <rect x="7" y="7" width="386" height="246" rx="4" fill="#fff" filter="url(#edge)"/>
+    </mask>
+    <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbf3e6"/><stop offset="0.6" stop-color="#f8e9d6"/><stop offset="1" stop-color="#f3dec6"/>
+    </linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#cfe4ee"/><stop offset="0.7" stop-color="#e6f0ef"/><stop offset="1" stop-color="#f4f2e6"/>
+    </linearGradient>
+    <linearGradient id="cloth" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#efe6d6"/><stop offset="1" stop-color="#e6d9c4"/>
+    </linearGradient>
+    <linearGradient id="bowl" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7fa6bd"/><stop offset="0.45" stop-color="#a7c4d4"/><stop offset="1" stop-color="#7097ae"/>
+    </linearGradient>
+    <linearGradient id="pan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c47e5c"/><stop offset="0.42" stop-color="#e3a17c"/><stop offset="1" stop-color="#b56f4e"/>
+    </linearGradient>
+    <linearGradient id="page" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#efe0bf"/><stop offset="0.2" stop-color="#f5e9cf"/><stop offset="1" stop-color="#eddcb8"/>
+    </linearGradient>
+    <linearGradient id="page2" x1="1" y1="0" x2="0" y2="0">
+      <stop offset="0" stop-color="#ecdab4"/><stop offset="0.2" stop-color="#f4e8cc"/><stop offset="1" stop-color="#e8d6b0"/>
+    </linearGradient>
+    <radialGradient id="egg" cx="0.38" cy="0.35" r="0.7">
+      <stop offset="0" stop-color="#f6e4cc"/><stop offset="0.7" stop-color="#e4c29c"/><stop offset="1" stop-color="#d2ab82"/>
+    </radialGradient>
+    <radialGradient id="flour" cx="0.45" cy="0.3" r="0.7">
+      <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#efe8dc"/>
+    </radialGradient>
+    <path id="leaf" d="M0,0 C4,-5.5 12,-5.5 16,0 C12,5.5 4,5.5 0,0 Z"/>
+    <g id="egg1"><ellipse rx="9" ry="6.4" fill="url(#egg)"/><ellipse cx="-3" cy="-2.4" rx="2.4" ry="1.3" fill="#fff" opacity="0.45"/></g>
+  </defs>
+
+  <g mask="url(#fade)">
+    <!-- 墙面 -->
+    <rect width="400" height="260" fill="url(#wall)"/>
+
+    <g filter="url(#wc)">
+      <!-- 窗户 -->
+      <rect x="276" y="26" width="96" height="86" fill="url(#sky)"/>
+      <g filter="url(#soft2)" fill="#ffffff" opacity="0.85"><ellipse cx="306" cy="50" rx="16" ry="5"/><ellipse cx="318" cy="47" rx="9" ry="4.5"/></g>
+      <g fill="#a9c890" opacity="0.9"><circle cx="292" cy="104" r="14"/><circle cx="312" cy="108" r="12"/><circle cx="356" cy="102" r="16"/><circle cx="372" cy="110" r="10"/></g>
+      <g fill="none" stroke="#efdcc2"><rect x="276" y="26" width="96" height="86" stroke-width="6"/><line x1="324" y1="26" x2="324" y2="112" stroke-width="4"/></g>
+      <rect x="268" y="110" width="112" height="7" rx="1.5" fill="#e3cba9"/>
+      <!-- 窗台上的小盆栽 -->
+      <path d="M346,96 L362,96 L360,110 L348,110 Z" fill="#dc9067"/>
+      <g fill="#7fbf63"><use href="#leaf" transform="translate(354,96) rotate(-90) scale(0.8)"/><use href="#leaf" transform="translate(352,96) rotate(-130) scale(0.8)"/><use href="#leaf" transform="translate(356,96) rotate(-50) scale(0.8)"/></g>
+
+      <!-- 墙上的小木架和两个陶罐 -->
+      <rect x="44" y="96" width="120" height="5" rx="1.5" fill="#d6b48c"/>
+      <path d="M54,101 L60,110 M154,101 L148,110" stroke="#c9a57c" stroke-width="2"/>
+      <path d="M62,74 C58,78 58,92 62,96 L82,96 C86,92 86,78 82,74 Z" fill="#e0b48c"/>
+      <rect x="64" y="69" width="16" height="6" rx="2" fill="#c99a6e"/>
+      <path d="M62,84 L84,84" stroke="#f1d6b6" stroke-width="2"/>
+      <path d="M96,80 C93,84 93,92 96,96 L112,96 C115,92 115,84 112,80 Z" fill="#a9c4cf"/>
+      <rect x="97" y="76" width="14" height="5" rx="2" fill="#86a7b6"/>
+      <path d="M128,84 L146,84 L143,96 L131,96 Z" fill="#e0a07c"/>
+      <g fill="#8cc171"><use href="#leaf" transform="translate(137,84) rotate(-95) scale(0.8)"/><use href="#leaf" transform="translate(135,84) rotate(-135) scale(0.75)"/><use href="#leaf" transform="translate(139,84) rotate(-45) scale(0.75)"/></g>
+
+      <!-- 墙裙 -->
+      <rect x="0" y="120" width="400" height="28" fill="#d9e2cf"/>
+      <rect x="0" y="117" width="400" height="4" rx="1" fill="#c9b18c"/>
+      <g stroke="#c6d2bb" stroke-width="1"><line x1="50" y1="122" x2="50" y2="146"/><line x1="130" y1="122" x2="130" y2="146"/><line x1="210" y1="122" x2="210" y2="146"/><line x1="290" y1="122" x2="290" y2="146"/><line x1="370" y1="122" x2="370" y2="146"/></g>
+      <!-- 铺着桌布的桌子 -->
+      <path d="M0,146 L400,146 L400,232 L0,232 Z" fill="url(#cloth)"/>
+      <path d="M0,146 L400,146" stroke="#f7f1e6" stroke-width="2"/>
+      <g fill="#a9c2d1" opacity="0.22"><rect x="0" y="156" width="400" height="5"/><rect x="0" y="174" width="400" height="6"/><rect x="0" y="196" width="400" height="7"/><rect x="0" y="221" width="400" height="8"/></g>
+      <rect x="0" y="232" width="400" height="28" fill="#efe6d8"/>
+      <g fill="#a9c2d1" opacity="0.75"><rect x="0" y="238" width="400" height="3"/><rect x="0" y="246" width="400" height="3"/></g>
+      <g stroke="#e2d6c3" stroke-width="0.8" opacity="0.7"><line x1="0" y1="232" x2="400" y2="232"/><path d="M60,232 L58,260 M150,232 L149,260 M250,232 L251,260 M340,232 L342,260" opacity="0.6"/></g>
+    </g>
+
+    <!-- 阴影 -->
+    <g filter="url(#soft2)" opacity="0.22" fill="#7a5a3e">
+      <ellipse cx="118" cy="214" rx="66" ry="4.5"/><ellipse cx="214" cy="190" rx="32" ry="4"/><ellipse cx="270" cy="206" rx="30" ry="3"/><ellipse cx="330" cy="186" rx="40" ry="4"/>
+    </g>
+
+    <g filter="url(#wc)">
+      <!-- 奶奶的旧菜谱本（封面磨旧，有油渍，不写字） -->
+      <path d="M50,212 L118,216 L186,212 L180,168 L118,172 L56,168 Z" fill="#8a7458"/>
+      <path d="M52,210 L56,206 M184,210 L180,206 M58,170 L54,174 M178,170 L182,174" stroke="#b9a37f" stroke-width="2" stroke-linecap="round"/>
+      <path d="M58,166 C82,162 102,164 118,170 L118,212 C102,206 80,205 54,208 Z" fill="url(#page)"/>
+      <path d="M178,166 C154,162 134,164 118,170 L118,212 C134,206 156,205 182,208 Z" fill="url(#page2)"/>
+      <path d="M57,168 C56,182 55,196 54,208" stroke="#dcc39a" stroke-width="1.6" fill="none"/>
+      <path d="M179,168 C180,182 181,196 182,208" stroke="#d9be92" stroke-width="1.6" fill="none"/>
+      <path d="M118,170 L118,212" stroke="#d2bd98" stroke-width="1"/>
+      <path d="M112,172 C113,186 113,198 113,210" stroke="#e7d6b4" stroke-width="3" fill="none" opacity="0.7"/>
+      <g fill="#dcc394" opacity="0.32"><ellipse cx="84" cy="190" rx="7" ry="4.4"/><ellipse cx="152" cy="182" rx="5" ry="3.2"/><ellipse cx="160" cy="198" rx="3" ry="2"/></g>
+      <g fill="none" stroke="#cfae78" stroke-width="0.8" opacity="0.35"><ellipse cx="84" cy="190" rx="7" ry="4.4"/><ellipse cx="152" cy="182" rx="5" ry="3.2"/></g>
+      <path d="M92,166 C90,170 92,174 90,176" stroke="#e4d1ab" stroke-width="1" fill="none"/>
+      <path d="M118,212 C119,218 116,222 120,228" stroke="#b9645a" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+      <path d="M166,164 L176,162 L177,168 L168,169 Z" fill="#efe4cc"/>
+
+      <!-- 一碗面粉 -->
+      <path d="M186,166 C188,182 198,190 214,190 C230,190 240,182 242,166 Z" fill="url(#bowl)"/>
+      <ellipse cx="214" cy="166" rx="28" ry="6.5" fill="#c4d8e2"/>
+      <path d="M190,166 C194,154 206,150 214,150 C224,150 234,156 238,166 C226,170 202,170 190,166 Z" fill="url(#flour)"/>
+      <path d="M200,160 C206,156 214,155 220,157" stroke="#ffffff" stroke-width="1.4" fill="none" opacity="0.9"/>
+      <path d="M188,176 C198,180 230,180 240,176" stroke="#f4f0e6" stroke-width="1.2" fill="none" opacity="0.6"/>
+      <ellipse cx="196" cy="176" rx="2" ry="6" fill="#fff" opacity="0.25"/>
+
+      <!-- 几个鸡蛋 -->
+      <use href="#egg1" transform="translate(256,200) rotate(-8)"/>
+      <use href="#egg1" transform="translate(276,203) rotate(12)"/>
+      <use href="#egg1" transform="translate(266,191) rotate(-20) scale(0.95)"/>
+
+      <!-- 带木勺的小锅 -->
+      <path d="M352,160 L392,148" stroke="#9a6f52" stroke-width="5.5" stroke-linecap="round"/>
+      <path d="M354,159 L390,148.5" stroke="#c29674" stroke-width="1.4" stroke-linecap="round" opacity="0.8"/>
+      <path d="M298,156 C298,170 302,180 308,184 C316,188 344,188 352,184 C358,180 362,170 362,156 Z" fill="url(#pan)"/>
+      <ellipse cx="330" cy="156" rx="32" ry="7.5" fill="#d79473"/>
+      <ellipse cx="330" cy="157" rx="28.5" ry="5.6" fill="#f8f1e2"/>
+      <ellipse cx="324" cy="156" rx="10" ry="2" fill="#ffffff" opacity="0.7"/>
+      <path d="M320,157 L278,130" stroke="#d9b17d" stroke-width="4" stroke-linecap="round"/>
+      <path d="M318,154 L280,129.5" stroke="#ecd0a4" stroke-width="1.1" stroke-linecap="round" opacity="0.8"/>
+      <ellipse cx="320" cy="160" rx="6" ry="2.6" fill="#c99d6b" transform="rotate(-25 320 160)" opacity="0.6"/>
+      <ellipse cx="306" cy="170" rx="2" ry="8" fill="#fff" opacity="0.25"/>
+    </g>
+
+    <!-- 纸纹 -->
+    <rect width="400" height="260" filter="url(#grain)"/>
+  </g>
+</svg>

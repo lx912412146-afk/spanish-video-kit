@@ -1,0 +1,142 @@
+{
+ "id": "daily_a1_30",
+ "level": "A1",
+ "no": 30,
+ "title_es": "Desde mi ventana",
+ "title_zh": "窗外的风景",
+ "slogan": "每日一读 积少成多",
+ "voice": "qwen3_M1F5_25_slow",
+ "_说明": "西班牙语每日一读 A1 第 30 篇。原创短文。只用陈述式现在时，有 hay、se ve、se ven、esconderse、ponerse + 颜色。12 句，114 词。特别判断：窗台上的花盆、对面的屋顶、一棵大树和树上的小鸟、远处的小山都和选题表画面对应；第 3 句写 En la ventana（译作“窗台上”），不用 alféizar：alféizar 超出 A1，又是少见词，朗读识别有风险；maceta 是花盆，花盆里是一株红色的天竺葵 geranio；对面的屋顶写成 tejados de color marrón，颜色用单数收尾；el último piso 是楼房的最高一层，译作“顶层”，último 释义取“最上面的”；al fondo 译作“远处”；algún pájaro 译作“总有小鸟停着”；se esconde detrás de la colina 说太阳落到小山后面，译作“躲到小山后面去了”；第 8 句写 para respirar，不写 ventana y respiro，免得名词后面紧跟的第一人称动词被识别成第三人称；se pone naranja y rosa 译作“变成了橙色和粉色”；me enseña un mundo entero 的 enseñar 在这里是“让人看到”，译作“让我看到了整个世界”。第 9 句 hora,、第 10 句 tarde,、第 12 句 pequeña, pero 照常停顿；全篇没有列举，no_pause_commas 为空。词汇：desde、ventana 在标题里，按标题里的先后排在最前（desde 原文是第 2 句句首的 Desde）；maceta 排在 geranio 前面；tejado 原文是复数 tejados，al fondo 原文是句首的 Al fondo，esconderse 原文是 se esconde。",
+ "no_pause_commas": {},
+ "vocab": [
+  [
+   "desde",
+   "从",
+   "Desde"
+  ],
+  [
+   "ventana",
+   "窗户",
+   "ventana"
+  ],
+  [
+   "último",
+   "最上面的",
+   "último"
+  ],
+  [
+   "piso",
+   "楼层",
+   "piso"
+  ],
+  [
+   "maceta",
+   "花盆",
+   "maceta"
+  ],
+  [
+   "geranio",
+   "天竺葵",
+   "geranio"
+  ],
+  [
+   "tejado",
+   "屋顶",
+   "tejados"
+  ],
+  [
+   "enorme",
+   "巨大的",
+   "enorme"
+  ],
+  [
+   "al fondo",
+   "在远处",
+   "Al fondo"
+  ],
+  [
+   "colina",
+   "小山",
+   "colina"
+  ],
+  [
+   "respirar",
+   "呼吸",
+   "respirar"
+  ],
+  [
+   "fresco",
+   "清新的",
+   "fresco"
+  ],
+  [
+   "esconderse",
+   "躲",
+   "se esconde"
+  ],
+  [
+   "mundo",
+   "世界",
+   "mundo"
+  ],
+  [
+   "entero",
+   "整个的",
+   "entero"
+  ]
+ ],
+ "paras": [
+  [
+   {
+    "es": "Mi habitación está en el último piso de un edificio antiguo.",
+    "zh": "我的房间在一栋老楼的顶层。"
+   },
+   {
+    "es": "Desde mi ventana se ve casi todo el barrio.",
+    "zh": "从我的窗口望出去，几乎能看到整个街区。"
+   },
+   {
+    "es": "En la ventana hay una maceta con un geranio rojo.",
+    "zh": "窗台上有一个花盆，里面种着一株红色的天竺葵。"
+   },
+   {
+    "es": "Al otro lado de la calle se ven tejados de color marrón.",
+    "zh": "街对面是一片棕色的屋顶。"
+   },
+   {
+    "es": "Entre las casas hay un árbol enorme.",
+    "zh": "房子中间有一棵巨大的树。"
+   },
+   {
+    "es": "En sus ramas siempre hay algún pájaro.",
+    "zh": "树枝上总有小鸟停着。"
+   },
+   {
+    "es": "Al fondo se ve una colina verde.",
+    "zh": "远处能看到一座绿色的小山。"
+   }
+  ],
+  [
+   {
+    "es": "Por la mañana abro la ventana para respirar el aire fresco.",
+    "zh": "早上，我打开窗户，呼吸清新的空气。"
+   },
+   {
+    "es": "A esa hora, un pájaro pequeño canta en el árbol grande.",
+    "zh": "这个时候，一只小鸟在那棵大树上唱歌。"
+   },
+   {
+    "es": "Por la tarde, el sol se esconde detrás de la colina.",
+    "zh": "傍晚，太阳躲到小山后面去了。"
+   },
+   {
+    "es": "Entonces el cielo se pone naranja y rosa.",
+    "zh": "这时，天空变成了橙色和粉色。"
+   },
+   {
+    "es": "Mi ventana es pequeña, pero me enseña un mundo entero.",
+    "zh": "我的窗户很小，却让我看到了整个世界。"
+   }
+  ]
+ ]
+}

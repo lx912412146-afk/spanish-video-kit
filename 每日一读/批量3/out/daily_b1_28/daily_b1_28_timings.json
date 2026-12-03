@@ -1,0 +1,310 @@
+{
+ "voice": "qwen3_M1F5_25",
+ "file": "daily_b1_28.mp3",
+ "duration": 60.28,
+ "sentence_pause": 1.0,
+ "loudness": {
+  "integrated_lufs": -16.54,
+  "sentence_max_dev_lu": 0.71,
+  "short_term_std_lu": 0.96,
+  "short_term_std_full_lu": 0.96,
+  "peak_dbfs": -1.71,
+  "buzz_hz": 5476.3,
+  "buzz_db": 5.5,
+  "comb_db": 0.6
+ },
+ "voice_cfg": {
+  "label": "Qwen3-TTS 1.7B（克隆合成音色 Supertonic 3 M1+F5 0.25：更细、稍高的西语男声；真人感最强，2026-10-15 自然度机测 4.26，Supertonic 约 3.4）。2026-11-10 分级阅读第二批（原速）：加 safe_short_term 0.97 和 leveler_ladder，短时响度波动超过安全线时只对这一篇依次加强慢速电平再试（同 qwen3_M1F5_25_slow；默认一档 1.0 秒 ±4 dB 不变，已通过的篇目结果不变）。2026-11-24 每日一读第二批：leveler_ladder 末尾也加 0.4 秒 ±10 dB、0.3 秒 ±12 dB 两档（同 qwen3_M1F5_25_slow；B1-16 在句间 0.8 秒、前四档的短时响度波动是 1.11—1.00 LU）；只有前面各档都不过才会用到，已通过的篇目结果不变",
+  "engine": "worker",
+  "python": "self",
+  "script": "qwen3tts.py",
+  "mode": "clone",
+  "model_dir": "西班牙语/models/qwen3-base",
+  "language": "spanish",
+  "seed": 1234,
+  "num_threads": 4,
+  "dtype": "float32",
+  "ref_audio": "西班牙语/配音选型/参考音色/M1F5_25.wav",
+  "lead_in": 0.5,
+  "sentence_pause": 1.0,
+  "tail": 1.2,
+  "clause_pause": 0.28,
+  "lufs": -16.0,
+  "kbps": 128,
+  "debuzz": [],
+  "safe_short_term": 0.97,
+  "leveler_ladder": [
+   [
+    0.75,
+    6.0
+   ],
+   [
+    0.75,
+    8.0
+   ],
+   [
+    0.5,
+    8.0
+   ],
+   [
+    0.4,
+    10.0
+   ],
+   [
+    0.3,
+    12.0
+   ]
+  ],
+  "leveler_win": 0.3,
+  "leveler_rng": 12.0
+ },
+ "sentences": [
+  {
+   "k": 1,
+   "para": 1,
+   "start": 0.5,
+   "end": 1.6,
+   "parts": [
+    [
+     0.5,
+     1.6
+    ]
+   ],
+   "segments": [
+    "El miedo a volar."
+   ],
+   "text": "El miedo a volar.",
+   "read": "El miedo a volar."
+  },
+  {
+   "k": 2,
+   "para": 2,
+   "start": 2.6,
+   "end": 7.59,
+   "parts": [
+    [
+     2.6,
+     4.58
+    ],
+    [
+     4.86,
+     7.59
+    ]
+   ],
+   "segments": [
+    "Desde pequeño me da pánico volar,",
+    "por eso siempre he viajado en tren o en coche."
+   ],
+   "text": "Desde pequeño me da pánico volar, por eso siempre he viajado en tren o en coche.",
+   "read": "Desde pequeño me da pánico volar, por eso siempre he viajado en tren o en coche."
+  },
+  {
+   "k": 3,
+   "para": 2,
+   "start": 8.59,
+   "end": 13.36,
+   "parts": [
+    [
+     8.59,
+     9.33
+    ],
+    [
+     9.61,
+     13.36
+    ]
+   ],
+   "segments": [
+    "Sin embargo,",
+    "mi mejor amigo se casa en una isla y no me queda otro remedio."
+   ],
+   "text": "Sin embargo, mi mejor amigo se casa en una isla y no me queda otro remedio.",
+   "read": "Sin embargo, mi mejor amigo se casa en una isla y no me queda otro remedio."
+  },
+  {
+   "k": 4,
+   "para": 2,
+   "start": 14.36,
+   "end": 18.69,
+   "parts": [
+    [
+     14.36,
+     16.67
+    ],
+    [
+     16.95,
+     18.69
+    ]
+   ],
+   "segments": [
+    "Ahora estoy sentado en la sala de embarque,",
+    "con la maleta de mano a mi lado."
+   ],
+   "text": "Ahora estoy sentado en la sala de embarque, con la maleta de mano a mi lado.",
+   "read": "Ahora estoy sentado en la sala de embarque, con la maleta de mano a mi lado."
+  },
+  {
+   "k": 5,
+   "para": 2,
+   "start": 19.69,
+   "end": 25.15,
+   "parts": [
+    [
+     19.69,
+     20.69
+    ],
+    [
+     20.97,
+     23.06
+    ],
+    [
+     23.34,
+     25.15
+    ]
+   ],
+   "segments": [
+    "Delante de mí,",
+    "al otro lado de un enorme ventanal,",
+    "espera un avión blanco."
+   ],
+   "text": "Delante de mí, al otro lado de un enorme ventanal, espera un avión blanco.",
+   "read": "Delante de mí, al otro lado de un enorme ventanal, espera un avión blanco."
+  },
+  {
+   "k": 6,
+   "para": 2,
+   "start": 26.15,
+   "end": 30.03,
+   "parts": [
+    [
+     26.15,
+     27.13
+    ],
+    [
+     27.41,
+     30.03
+    ]
+   ],
+   "segments": [
+    "Para calmarme,",
+    "respiro hondo y trato de pensar en otra cosa."
+   ],
+   "text": "Para calmarme, respiro hondo y trato de pensar en otra cosa.",
+   "read": "Para calmarme, respiro hondo y trato de pensar en otra cosa."
+  },
+  {
+   "k": 7,
+   "para": 3,
+   "start": 31.03,
+   "end": 36.79,
+   "parts": [
+    [
+     31.03,
+     32.22
+    ],
+    [
+     32.5,
+     33.44
+    ],
+    [
+     33.72,
+     36.79
+    ]
+   ],
+   "segments": [
+    "Mi amiga Irene,",
+    "que es azafata,",
+    "dice que el avión es un medio de transporte muy seguro."
+   ],
+   "text": "Mi amiga Irene, que es azafata, dice que el avión es un medio de transporte muy seguro.",
+   "read": "Mi amiga Irene, que es azafata, dice que el avión es un medio de transporte muy seguro."
+  },
+  {
+   "k": 8,
+   "para": 3,
+   "start": 37.79,
+   "end": 41.86,
+   "parts": [
+    [
+     37.79,
+     41.86
+    ]
+   ],
+   "segments": [
+    "También me aconseja que lleve un buen libro y que escuche música durante el vuelo."
+   ],
+   "text": "También me aconseja que lleve un buen libro y que escuche música durante el vuelo.",
+   "read": "También me aconseja que lleve un buen libro y que escuche música durante el vuelo."
+  },
+  {
+   "k": 9,
+   "para": 3,
+   "start": 42.86,
+   "end": 48.33,
+   "parts": [
+    [
+     42.86,
+     43.86
+    ],
+    [
+     44.14,
+     45.74
+    ],
+    [
+     46.02,
+     48.33
+    ]
+   ],
+   "segments": [
+    "Según ella,",
+    "es normal que tenga miedo,",
+    "pero no debo dejar que el miedo decida por mí."
+   ],
+   "text": "Según ella, es normal que tenga miedo, pero no debo dejar que el miedo decida por mí.",
+   "read": "Según ella, es normal que tenga miedo, pero no debo dejar que el miedo decida por mí."
+  },
+  {
+   "k": 10,
+   "para": 3,
+   "start": 49.33,
+   "end": 54.15,
+   "parts": [
+    [
+     49.33,
+     51.61
+    ],
+    [
+     51.89,
+     54.15
+    ]
+   ],
+   "segments": [
+    "Hace un año nunca lo habría intentado,",
+    "pero hoy quiero demostrarme que soy capaz."
+   ],
+   "text": "Hace un año nunca lo habría intentado, pero hoy quiero demostrarme que soy capaz.",
+   "read": "Hace un año nunca lo habría intentado, pero hoy quiero demostrarme que soy capaz."
+  },
+  {
+   "k": 11,
+   "para": 3,
+   "start": 55.15,
+   "end": 59.08,
+   "parts": [
+    [
+     55.15,
+     56.54
+    ],
+    [
+     56.82,
+     59.08
+    ]
+   ],
+   "segments": [
+    "Cuando el avión aterrice,",
+    "me sentiré orgulloso de haberlo conseguido."
+   ],
+   "text": "Cuando el avión aterrice, me sentiré orgulloso de haberlo conseguido.",
+   "read": "Cuando el avión aterrice, me sentiré orgulloso de haberlo conseguido."
+  }
+ ]
+}

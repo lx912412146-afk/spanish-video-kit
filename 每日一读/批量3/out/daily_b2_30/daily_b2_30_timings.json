@@ -1,0 +1,268 @@
+{
+ "voice": "qwen3_M1F5_25",
+ "file": "daily_b2_30.mp3",
+ "duration": 53.37,
+ "sentence_pause": 1.0,
+ "loudness": {
+  "integrated_lufs": -16.52,
+  "sentence_max_dev_lu": 0.5,
+  "short_term_std_lu": 0.92,
+  "short_term_std_full_lu": 0.93,
+  "peak_dbfs": -1.63,
+  "buzz_hz": 10487.5,
+  "buzz_db": 5.3,
+  "comb_db": -0.63
+ },
+ "voice_cfg": {
+  "label": "Qwen3-TTS 1.7B（克隆合成音色 Supertonic 3 M1+F5 0.25：更细、稍高的西语男声；真人感最强，2026-10-15 自然度机测 4.26，Supertonic 约 3.4）。2026-11-10 分级阅读第二批（原速）：加 safe_short_term 0.97 和 leveler_ladder，短时响度波动超过安全线时只对这一篇依次加强慢速电平再试（同 qwen3_M1F5_25_slow；默认一档 1.0 秒 ±4 dB 不变，已通过的篇目结果不变）。2026-11-24 每日一读第二批：leveler_ladder 末尾也加 0.4 秒 ±10 dB、0.3 秒 ±12 dB 两档（同 qwen3_M1F5_25_slow；B1-16 在句间 0.8 秒、前四档的短时响度波动是 1.11—1.00 LU）；只有前面各档都不过才会用到，已通过的篇目结果不变",
+  "engine": "worker",
+  "python": "self",
+  "script": "qwen3tts.py",
+  "mode": "clone",
+  "model_dir": "西班牙语/models/qwen3-base",
+  "language": "spanish",
+  "seed": 1234,
+  "num_threads": 4,
+  "dtype": "float32",
+  "ref_audio": "西班牙语/配音选型/参考音色/M1F5_25.wav",
+  "lead_in": 0.5,
+  "sentence_pause": 1.0,
+  "tail": 1.2,
+  "clause_pause": 0.28,
+  "lufs": -16.0,
+  "kbps": 128,
+  "debuzz": [],
+  "safe_short_term": 0.97,
+  "leveler_ladder": [
+   [
+    0.75,
+    6.0
+   ],
+   [
+    0.75,
+    8.0
+   ],
+   [
+    0.5,
+    8.0
+   ],
+   [
+    0.4,
+    10.0
+   ],
+   [
+    0.3,
+    12.0
+   ]
+  ],
+  "leveler_win": 0.3,
+  "leveler_rng": 12.0
+ },
+ "sentences": [
+  {
+   "k": 1,
+   "para": 1,
+   "start": 0.5,
+   "end": 2.17,
+   "parts": [
+    [
+     0.5,
+     2.17
+    ]
+   ],
+   "segments": [
+    "El juego libre de la infancia."
+   ],
+   "text": "El juego libre de la infancia.",
+   "read": "El juego libre de la infancia."
+  },
+  {
+   "k": 2,
+   "para": 2,
+   "start": 3.17,
+   "end": 6.5,
+   "parts": [
+    [
+     3.17,
+     6.5
+    ]
+   ],
+   "segments": [
+    "Los domingos llevo a mi sobrino Hugo a un parque cercano."
+   ],
+   "text": "Los domingos llevo a mi sobrino Hugo a un parque cercano.",
+   "read": "Los domingos llevo a mi sobrino Hugo a un parque cercano."
+  },
+  {
+   "k": 3,
+   "para": 2,
+   "start": 7.5,
+   "end": 12.55,
+   "parts": [
+    [
+     7.5,
+     8.8
+    ],
+    [
+     9.08,
+     12.55
+    ]
+   ],
+   "segments": [
+    "Nada más llegar,",
+    "corre del columpio al tobogán y acaba sentado en el arenero."
+   ],
+   "text": "Nada más llegar, corre del columpio al tobogán y acaba sentado en el arenero.",
+   "read": "Nada más llegar, corre del columpio al tobogán y acaba sentado en el arenero."
+  },
+  {
+   "k": 4,
+   "para": 2,
+   "start": 13.55,
+   "end": 17.52,
+   "parts": [
+    [
+     13.55,
+     17.52
+    ]
+   ],
+   "segments": [
+    "Con su cubo y su palita hace castillos de arena o va detrás de un balón."
+   ],
+   "text": "Con su cubo y su palita hace castillos de arena o va detrás de un balón.",
+   "read": "Con su cubo y su palita hace castillos de arena o va detrás de un balón."
+  },
+  {
+   "k": 5,
+   "para": 2,
+   "start": 18.52,
+   "end": 21.3,
+   "parts": [
+    [
+     18.52,
+     21.3
+    ]
+   ],
+   "segments": [
+    "Yo lo observo desde lejos y procuro no intervenir."
+   ],
+   "text": "Yo lo observo desde lejos y procuro no intervenir.",
+   "read": "Yo lo observo desde lejos y procuro no intervenir."
+  },
+  {
+   "k": 6,
+   "para": 3,
+   "start": 22.3,
+   "end": 27.35,
+   "parts": [
+    [
+     22.3,
+     23.62
+    ],
+    [
+     23.9,
+     27.35
+    ]
+   ],
+   "segments": [
+    "Cuando yo era pequeño,",
+    "jugaba en la calle sin que ningún adulto nos dijera qué hacer."
+   ],
+   "text": "Cuando yo era pequeño, jugaba en la calle sin que ningún adulto nos dijera qué hacer.",
+   "read": "Cuando yo era pequeño, jugaba en la calle sin que ningún adulto nos dijera qué hacer."
+  },
+  {
+   "k": 7,
+   "para": 3,
+   "start": 28.35,
+   "end": 33.23,
+   "parts": [
+    [
+     28.35,
+     29.67
+    ],
+    [
+     29.95,
+     33.23
+    ]
+   ],
+   "segments": [
+    "Hoy, por el contrario,",
+    "muchos niños tienen la agenda tan llena que apenas juegan."
+   ],
+   "text": "Hoy, por el contrario, muchos niños tienen la agenda tan llena que apenas juegan.",
+   "read": "Hoy, por el contrario, muchos niños tienen la agenda tan llena que apenas juegan."
+  },
+  {
+   "k": 8,
+   "para": 3,
+   "start": 34.23,
+   "end": 41.42,
+   "parts": [
+    [
+     34.23,
+     34.97
+    ],
+    [
+     35.25,
+     37.32
+    ],
+    [
+     37.6,
+     41.42
+    ]
+   ],
+   "segments": [
+    "Sin embargo,",
+    "el juego libre resulta esencial:",
+    "en él aprenden a inventar, negociar y superar la frustración."
+   ],
+   "text": "Sin embargo, el juego libre resulta esencial: en él aprenden a inventar, negociar y superar la frustración.",
+   "read": "Sin embargo, el juego libre resulta esencial: en él aprenden a inventar, negociar y superar la frustración."
+  },
+  {
+   "k": 9,
+   "para": 3,
+   "start": 42.42,
+   "end": 46.68,
+   "parts": [
+    [
+     42.42,
+     42.92
+    ],
+    [
+     43.2,
+     46.68
+    ]
+   ],
+   "segments": [
+    "Por eso,",
+    "deberíamos confiar más en los niños y dejar que se equivoquen."
+   ],
+   "text": "Por eso, deberíamos confiar más en los niños y dejar que se equivoquen.",
+   "read": "Por eso, deberíamos confiar más en los niños y dejar que se equivoquen."
+  },
+  {
+   "k": 10,
+   "para": 3,
+   "start": 47.68,
+   "end": 52.17,
+   "parts": [
+    [
+     47.68,
+     48.97
+    ],
+    [
+     49.25,
+     52.17
+    ]
+   ],
+   "segments": [
+    "Después de todo,",
+    "una tarde sin planes también es una forma de aprender."
+   ],
+   "text": "Después de todo, una tarde sin planes también es una forma de aprender.",
+   "read": "Después de todo, una tarde sin planes también es una forma de aprender."
+  }
+ ]
+}

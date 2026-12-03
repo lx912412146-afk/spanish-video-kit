@@ -1,0 +1,268 @@
+{
+ "voice": "qwen3_M1F5_25",
+ "file": "daily_b2_25.mp3",
+ "duration": 58.13,
+ "sentence_pause": 1.0,
+ "loudness": {
+  "integrated_lufs": -16.46,
+  "sentence_max_dev_lu": 0.22,
+  "short_term_std_lu": 0.97,
+  "short_term_std_full_lu": 0.97,
+  "peak_dbfs": -1.83,
+  "buzz_hz": 5474.9,
+  "buzz_db": 6.1,
+  "comb_db": -0.11
+ },
+ "voice_cfg": {
+  "label": "Qwen3-TTS 1.7B（克隆合成音色 Supertonic 3 M1+F5 0.25：更细、稍高的西语男声；真人感最强，2026-10-15 自然度机测 4.26，Supertonic 约 3.4）。2026-11-10 分级阅读第二批（原速）：加 safe_short_term 0.97 和 leveler_ladder，短时响度波动超过安全线时只对这一篇依次加强慢速电平再试（同 qwen3_M1F5_25_slow；默认一档 1.0 秒 ±4 dB 不变，已通过的篇目结果不变）。2026-11-24 每日一读第二批：leveler_ladder 末尾也加 0.4 秒 ±10 dB、0.3 秒 ±12 dB 两档（同 qwen3_M1F5_25_slow；B1-16 在句间 0.8 秒、前四档的短时响度波动是 1.11—1.00 LU）；只有前面各档都不过才会用到，已通过的篇目结果不变",
+  "engine": "worker",
+  "python": "self",
+  "script": "qwen3tts.py",
+  "mode": "clone",
+  "model_dir": "西班牙语/models/qwen3-base",
+  "language": "spanish",
+  "seed": 1234,
+  "num_threads": 4,
+  "dtype": "float32",
+  "ref_audio": "西班牙语/配音选型/参考音色/M1F5_25.wav",
+  "lead_in": 0.5,
+  "sentence_pause": 1.0,
+  "tail": 1.2,
+  "clause_pause": 0.28,
+  "lufs": -16.0,
+  "kbps": 128,
+  "debuzz": [],
+  "safe_short_term": 0.97,
+  "leveler_ladder": [
+   [
+    0.75,
+    6.0
+   ],
+   [
+    0.75,
+    8.0
+   ],
+   [
+    0.5,
+    8.0
+   ],
+   [
+    0.4,
+    10.0
+   ],
+   [
+    0.3,
+    12.0
+   ]
+  ],
+  "leveler_win": 0.5,
+  "leveler_rng": 8.0
+ },
+ "sentences": [
+  {
+   "k": 1,
+   "para": 1,
+   "start": 0.5,
+   "end": 2.35,
+   "parts": [
+    [
+     0.5,
+     2.35
+    ]
+   ],
+   "segments": [
+    "La protección de los océanos."
+   ],
+   "text": "La protección de los océanos.",
+   "read": "La protección de los océanos."
+  },
+  {
+   "k": 2,
+   "para": 2,
+   "start": 3.35,
+   "end": 9.12,
+   "parts": [
+    [
+     3.35,
+     4.39
+    ],
+    [
+     4.67,
+     6.33
+    ],
+    [
+     6.61,
+     9.12
+    ]
+   ],
+   "segments": [
+    "Este verano,",
+    "con unas gafas y un tubo,",
+    "me asomé por primera vez al fondo del mar."
+   ],
+   "text": "Este verano, con unas gafas y un tubo, me asomé por primera vez al fondo del mar.",
+   "read": "Este verano, con unas gafas y un tubo, me asomé por primera vez al fondo del mar."
+  },
+  {
+   "k": 3,
+   "para": 2,
+   "start": 10.12,
+   "end": 15.62,
+   "parts": [
+    [
+     10.12,
+     11.5
+    ],
+    [
+     11.78,
+     15.62
+    ]
+   ],
+   "segments": [
+    "Bajo la superficie,",
+    "un arrecife de coral lleno de vida brillaba con la luz del sol."
+   ],
+   "text": "Bajo la superficie, un arrecife de coral lleno de vida brillaba con la luz del sol.",
+   "read": "Bajo la superficie, un arrecife de coral lleno de vida brillaba con la luz del sol."
+  },
+  {
+   "k": 4,
+   "para": 2,
+   "start": 16.62,
+   "end": 22.28,
+   "parts": [
+    [
+     16.62,
+     20.02
+    ],
+    [
+     20.3,
+     22.28
+    ]
+   ],
+   "segments": [
+    "Unos pececillos de colores entraban y salían del coral,",
+    "y de pronto una tortuga se acercó."
+   ],
+   "text": "Unos pececillos de colores entraban y salían del coral, y de pronto una tortuga se acercó.",
+   "read": "Unos pececillos de colores entraban y salían del coral, y de pronto una tortuga se acercó."
+  },
+  {
+   "k": 5,
+   "para": 2,
+   "start": 23.28,
+   "end": 27.42,
+   "parts": [
+    [
+     23.28,
+     27.42
+    ]
+   ],
+   "segments": [
+    "Fascinado, contuve la respiración mientras ella nadaba despacio a mi lado."
+   ],
+   "text": "Fascinado, contuve la respiración mientras ella nadaba despacio a mi lado.",
+   "read": "Fascinado, contuve la respiración mientras ella nadaba despacio a mi lado."
+  },
+  {
+   "k": 6,
+   "para": 3,
+   "start": 28.42,
+   "end": 33.44,
+   "parts": [
+    [
+     28.42,
+     33.44
+    ]
+   ],
+   "segments": [
+    "Los océanos regulan el clima y producen gran parte del oxígeno que respiramos."
+   ],
+   "text": "Los océanos regulan el clima y producen gran parte del oxígeno que respiramos.",
+   "read": "Los océanos regulan el clima y producen gran parte del oxígeno que respiramos."
+  },
+  {
+   "k": 7,
+   "para": 3,
+   "start": 34.44,
+   "end": 39.59,
+   "parts": [
+    [
+     34.44,
+     35.18
+    ],
+    [
+     35.46,
+     39.59
+    ]
+   ],
+   "segments": [
+    "Sin embargo,",
+    "reciben cada año toneladas de plástico y sufren una pesca excesiva."
+   ],
+   "text": "Sin embargo, reciben cada año toneladas de plástico y sufren una pesca excesiva.",
+   "read": "Sin embargo, reciben cada año toneladas de plástico y sufren una pesca excesiva."
+  },
+  {
+   "k": 8,
+   "para": 3,
+   "start": 40.59,
+   "end": 44.95,
+   "parts": [
+    [
+     40.59,
+     44.95
+    ]
+   ],
+   "segments": [
+    "Además, el calentamiento del agua está dañando arrecifes como el que yo vi."
+   ],
+   "text": "Además, el calentamiento del agua está dañando arrecifes como el que yo vi.",
+   "read": "Además, el calentamiento del agua está dañando arrecifes como el que yo vi."
+  },
+  {
+   "k": 9,
+   "para": 3,
+   "start": 45.95,
+   "end": 50.84,
+   "parts": [
+    [
+     45.95,
+     46.7
+    ],
+    [
+     46.98,
+     50.84
+    ]
+   ],
+   "segments": [
+    "Por lo tanto,",
+    "urge que se creen más zonas protegidas donde la pesca esté limitada."
+   ],
+   "text": "Por lo tanto, urge que se creen más zonas protegidas donde la pesca esté limitada.",
+   "read": "Por lo tanto, urge que se creen más zonas protegidas donde la pesca esté limitada."
+  },
+  {
+   "k": 10,
+   "para": 3,
+   "start": 51.84,
+   "end": 56.93,
+   "parts": [
+    [
+     51.84,
+     53.98
+    ],
+    [
+     54.26,
+     56.93
+    ]
+   ],
+   "segments": [
+    "Si cada uno usara menos plástico,",
+    "aquella tortuga podría vivir más tranquila."
+   ],
+   "text": "Si cada uno usara menos plástico, aquella tortuga podría vivir más tranquila.",
+   "read": "Si cada uno usara menos plástico, aquella tortuga podría vivir más tranquila."
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+[
+ {
+  "text": "我的书包。",
+  "ok": true,
+  "asr": "我的书包",
+  "seed": 1234,
+  "same_seed_as_before": false,
+  "asr_same_as_before": null,
+  "len_now": 0.959,
+  "len_before": null
+ },
+ {
+  "text": "这是我的书包。",
+  "ok": true,
+  "asr": "这是我的书包",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.229,
+  "len_before": 1.229
+ },
+ {
+  "text": "书包里有两本书和三个本子。",
+  "ok": true,
+  "asr": "书包里有两本书和三个本子",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 3.25,
+  "len_before": 3.25
+ },
+ {
+  "text": "我的笔在书包里。",
+  "ok": true,
+  "asr": "我的笔在书包里",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.64,
+  "len_before": 1.64
+ },
+ {
+  "text": "今天我带水去学校。",
+  "ok": true,
+  "asr": "今天我带水去学校",
+  "seed": 2000,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 2.18,
+  "len_before": 2.18
+ },
+ {
+  "text": "我的东西都在这里。",
+  "ok": true,
+  "asr": "我的东西都在这里",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.76,
+  "len_before": 1.76
+ }
+]

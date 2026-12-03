@@ -1,0 +1,62 @@
+[
+ {
+  "text": "我想买衣服。",
+  "ok": true,
+  "asr": "我想买衣服",
+  "seed": 1234,
+  "same_seed_as_before": false,
+  "asr_same_as_before": null,
+  "len_now": 1.26,
+  "len_before": null
+ },
+ {
+  "text": "今天我和姐姐去买衣服。",
+  "ok": true,
+  "asr": "今天我和姐姐去买衣服",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 2.27,
+  "len_before": 2.27
+ },
+ {
+  "text": "我想买一件白衣服。",
+  "ok": true,
+  "asr": "我想买一件白衣服",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.9,
+  "len_before": 1.9
+ },
+ {
+  "text": "姐姐喜欢黑色的衣服。",
+  "ok": true,
+  "asr": "姐姐喜欢黑色的衣服",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 2.181,
+  "len_before": 2.181
+ },
+ {
+  "text": "这件衣服很好看。",
+  "ok": true,
+  "asr": "这件衣服很好看",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.677,
+  "len_before": 1.677
+ },
+ {
+  "text": "我们看了很多衣服。",
+  "ok": true,
+  "asr": "我们看了很多衣服",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.71,
+  "len_before": 1.71
+ }
+]

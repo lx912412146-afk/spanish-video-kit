@@ -1,0 +1,122 @@
+{
+ "id": "daily_c1_23",
+ "level": "C1",
+ "no": 23,
+ "title_es": "Leer en voz alta",
+ "title_zh": "朗读",
+ "slogan": "每日一读 积少成多",
+ "voice": "qwen3_M1F5_25",
+ "_说明": "西班牙语每日一读 C1 第 23 篇。原创短文。主要语法：现在时叙述习惯，saberse algo de memoria，lo + 形容词的名词化（lo habitual），exigir + 一组原形短语，无先行词关系从句（quien escucha），过去分词作定语（envuelta en…），seguir + 副动词（sigo leyendo），como si + 过去虚拟式（como si el libro también necesitara un oyente）。7 句，140 词。第一人称叙述者是男性（给女儿读书的父亲），没有用到需要变性的形容词；atenta 指女儿。特别判断：人名只用一个 Inés，译作“伊内丝”；第 2 句、第 7 句在第一人称动词前加主语 yo（mientras yo le leo、yo sigo leyendo），免得前面的 Inés 让识别按第三人称补全。第 5 句 respetar…, respirar… y no saltarse nada 是三个较长的原形短语并列，不是名词列举，逗号照常停顿；全篇 no_pause_commas 为 {}。第 4 句只泛泛地说朗读曾是常态、默读较晚才普及，不提具体年代和人物。timbre 在这里指“嗓音、音色”，不是“门铃”；anticipa cada giro 的 giro 指故事的转折。en voz alta 第一批 c1_07 已收，这里收标题的整个说法 leer en voz alta，排在最前。插图里的扶手椅、翻开的书、落地灯和对面的小椅子对应第 1、2 句。审校改动（统稿）：人名 Inés 的译名由“伊内斯”统一为“伊内丝”，和第三批 a2_25、b1_27 一致；改了第 2、7 句译文和本说明，西语未改。 统稿改动：第 4 句译文“才形成的习惯”改为“才普及的习惯”（默读早已有之，晚近的是它的普及）。",
+ "no_pause_commas": {},
+ "vocab": [
+  [
+   "leer en voz alta",
+   "朗读",
+   "leer en voz alta"
+  ],
+  [
+   "butaca",
+   "扶手椅",
+   "butaca"
+  ],
+  [
+   "frente a",
+   "在对面",
+   "Frente a"
+  ],
+  [
+   "antes de tiempo",
+   "提前",
+   "antes de tiempo"
+  ],
+  [
+   "de memoria",
+   "烂熟于心",
+   "de memoria"
+  ],
+  [
+   "anticipar",
+   "预料到",
+   "anticipa"
+  ],
+  [
+   "giro",
+   "转折",
+   "giro"
+  ],
+  [
+   "solitario",
+   "独自的",
+   "solitaria"
+  ],
+  [
+   "puntuación",
+   "标点",
+   "puntuación"
+  ],
+  [
+   "saltarse",
+   "跳过",
+   "saltarse"
+  ],
+  [
+   "envuelto",
+   "包裹着的",
+   "envuelta"
+  ],
+  [
+   "timbre",
+   "嗓音",
+   "timbre"
+  ],
+  [
+   "cercano",
+   "亲近的",
+   "cercano"
+  ],
+  [
+   "bajar la voz",
+   "压低声音",
+   "bajar la voz"
+  ],
+  [
+   "oyente",
+   "听众",
+   "oyente"
+  ]
+ ],
+ "paras": [
+  [
+   {
+    "es": "Cada noche, después de cenar, me siento en la butaca, bajo la lámpara de pie, con un libro abierto.",
+    "zh": "每天晚饭后，我都会拿着一本翻开的书，坐到落地灯下的扶手椅上。"
+   },
+   {
+    "es": "Frente a mí, en una silla pequeña, mi hija Inés escucha muy atenta mientras yo le leo un capítulo.",
+    "zh": "女儿伊内丝坐在我对面的一把小椅子上，聚精会神地听我给她读上一章。"
+   },
+   {
+    "es": "A veces se ríe antes de tiempo, porque se sabe el cuento de memoria y anticipa cada giro.",
+    "zh": "有时她会提前笑出声来，因为这个故事她早已背得烂熟，每一个转折都猜得到。"
+   }
+  ],
+  [
+   {
+    "es": "Durante mucho tiempo, leer en voz alta fue lo habitual; la lectura silenciosa y solitaria es una costumbre más reciente.",
+    "zh": "在很长一段时间里，朗读才是常态；独自默读是较晚近才普及的习惯。"
+   },
+   {
+    "es": "Leer para otro exige respetar el ritmo de cada frase, respirar donde lo pide la puntuación y no saltarse nada.",
+    "zh": "为别人朗读，就得尊重每个句子的节奏，在标点需要的地方换气，一个字也不能跳过。"
+   },
+   {
+    "es": "Además, la voz convierte la lectura en un regalo: quien escucha recibe la historia envuelta en el timbre de alguien cercano.",
+    "zh": "此外，声音让阅读变成一份礼物：听的人接收到的故事，裹着一位亲近之人的嗓音。"
+   },
+   {
+    "es": "Cuando Inés por fin se duerme, yo sigo leyendo un rato sin bajar la voz, como si el libro también necesitara un oyente.",
+    "zh": "等伊内丝终于睡着了，我还会接着读一会儿，并不压低声音，仿佛这本书也需要一位听众。"
+   }
+  ]
+ ]
+}

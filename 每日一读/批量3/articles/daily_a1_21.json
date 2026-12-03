@@ -1,0 +1,142 @@
+{
+ "id": "daily_a1_21",
+ "level": "A1",
+ "no": 21,
+ "title_es": "La piscina",
+ "title_zh": "游泳池",
+ "slogan": "每日一读 积少成多",
+ "voice": "qwen3_M1F5_25_slow",
+ "_说明": "西班牙语每日一读 A1 第 21 篇。原创短文。只用陈述式现在时，有 hay、porque、no me importa、de un lado a otro。12 句，117 词。特别判断：蓝色的池水、池边一把红色遮阳伞下的两张躺椅、一条绿色毛巾（放在其中一张躺椅上）、泳池后面的高树都和选题表画面对应；第 3 句写 dos tumbonas debajo de una sombrilla roja，让躺椅和遮阳伞的位置关系清楚，也不写 tumbonas blancas y…，免得复数词尾在 y 前被吞；tumbona 是泳池、海滩边的躺椅；第 2 句 no tiene techo（没有顶棚）译作“是露天的”；dan sombra 译作“投下一片树荫”，释义取“树荫”；hacemos una carrera 指比谁游得快，译作“比赛游泳”；第 10 句 nada 是 nadar 的变位（游泳），不是“什么也没有”；de un lado a otro 译作“游来游去”，释义取“来回”；me seco al sol 译作“晒太阳，把身子晒干”。人名 Hugo 用常见译法“雨果”。句末都用单数或非复数词：第 4 句 árboles altos 后面接 que，第 6 句 tumbona 用单数；第 6 句写 y me meto en el agua，不写 y entro，免得 tumbona y entro 被识别成第三人称。第 5 句 temprano, porque、第 7 句 fría, pero、第 10 句 gana, porque 都是分句之间的逗号，照常停顿；全篇没有列举，no_pause_commas 为空。词汇：piscina 在标题里，排在最前；tumbona 原文是复数 tumbonas，frío 原文是阴性 fría，nadar 原文是句首的 Nado，secarse 原文是 me seco。合成后改：第 2 句原为 Es una piscina al aire libre y el agua es muy azul.，成品核查时 libre 被吞（识别成 al aire y）；改成 Es una piscina al aire libre con agua muy azul. 重新合成后 libre 仍被吞（这个慢速音色读 libre 识别不出来），最后改成 La piscina no tiene techo y el agua es muy azul.，译文“这是一个露天游泳池，池水特别蓝。”改成“游泳池是露天的，池水特别蓝。”；词汇 al aire libre／露天 换成 techo／屋顶；正文 117 词。",
+ "no_pause_commas": {},
+ "vocab": [
+  [
+   "piscina",
+   "游泳池",
+   "piscina"
+  ],
+  [
+   "verano",
+   "夏天",
+   "verano"
+  ],
+  [
+   "techo",
+   "屋顶",
+   "techo"
+  ],
+  [
+   "tumbona",
+   "躺椅",
+   "tumbonas"
+  ],
+  [
+   "sombrilla",
+   "遮阳伞",
+   "sombrilla"
+  ],
+  [
+   "sombra",
+   "树荫",
+   "sombra"
+  ],
+  [
+   "toalla",
+   "毛巾",
+   "toalla"
+  ],
+  [
+   "frío",
+   "凉的",
+   "fría"
+  ],
+  [
+   "importar",
+   "在乎",
+   "importa"
+  ],
+  [
+   "nadar",
+   "游泳",
+   "Nado"
+  ],
+  [
+   "de un lado a otro",
+   "来回",
+   "de un lado a otro"
+  ],
+  [
+   "carrera",
+   "比赛",
+   "carrera"
+  ],
+  [
+   "ganar",
+   "赢",
+   "gana"
+  ],
+  [
+   "rápido",
+   "快",
+   "rápido"
+  ],
+  [
+   "secarse",
+   "晒干",
+   "me seco"
+  ]
+ ],
+ "paras": [
+  [
+   {
+    "es": "En verano voy a la piscina de mi barrio.",
+    "zh": "夏天，我常去我们街区的游泳池。"
+   },
+   {
+    "es": "La piscina no tiene techo y el agua es muy azul.",
+    "zh": "游泳池是露天的，池水特别蓝。"
+   },
+   {
+    "es": "Al lado del agua hay dos tumbonas debajo de una sombrilla roja.",
+    "zh": "池边有一把红色的遮阳伞，伞下放着两张躺椅。"
+   },
+   {
+    "es": "Detrás de la piscina hay árboles altos que dan sombra.",
+    "zh": "泳池后面有几棵高高的树，投下一片树荫。"
+   },
+   {
+    "es": "Siempre llego temprano, porque a esa hora hay poca gente.",
+    "zh": "我总是早早就到，因为那个时候人很少。"
+   },
+   {
+    "es": "Pongo mi toalla verde en una tumbona y me meto en el agua.",
+    "zh": "我把绿色的毛巾放在一张躺椅上，然后下水。"
+   }
+  ],
+  [
+   {
+    "es": "Al principio el agua está un poco fría, pero no me importa.",
+    "zh": "一开始水有点凉，不过我不在乎。"
+   },
+   {
+    "es": "Nado despacio de un lado a otro.",
+    "zh": "我慢慢地游来游去。"
+   },
+   {
+    "es": "A veces mi amigo Hugo viene conmigo y hacemos una carrera.",
+    "zh": "有时候我的朋友雨果和我一起来，我们就比赛游泳。"
+   },
+   {
+    "es": "Él siempre gana, porque nada muy rápido.",
+    "zh": "每次都是他赢，因为他游得特别快。"
+   },
+   {
+    "es": "Después me seco al sol en la tumbona.",
+    "zh": "然后我在躺椅上晒太阳，把身子晒干。"
+   },
+   {
+    "es": "No hay mejor plan para el verano.",
+    "zh": "夏天没有比这更好的安排了。"
+   }
+  ]
+ ]
+}

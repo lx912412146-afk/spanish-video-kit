@@ -1,0 +1,62 @@
+[
+ {
+  "text": "我的学校。",
+  "ok": true,
+  "asr": "我的学校",
+  "seed": 1234,
+  "same_seed_as_before": false,
+  "asr_same_as_before": null,
+  "len_now": 0.95,
+  "len_before": null
+ },
+ {
+  "text": "我的学校很大。",
+  "ok": true,
+  "asr": "我的学校很大",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.451,
+  "len_before": 1.451
+ },
+ {
+  "text": "学校里有很多学生。",
+  "ok": true,
+  "asr": "学校里有很多学生",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 2.26,
+  "len_before": 2.26
+ },
+ {
+  "text": "我的教室在二楼。",
+  "ok": true,
+  "asr": "我的教室在二楼",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.86,
+  "len_before": 1.86
+ },
+ {
+  "text": "老师在教室里教中文。",
+  "ok": true,
+  "asr": "老师在教室里教中文",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 2.3,
+  "len_before": 2.3
+ },
+ {
+  "text": "我喜欢在学校学习。",
+  "ok": true,
+  "asr": "我喜欢在学校学习",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 2.022,
+  "len_before": 2.022
+ }
+]

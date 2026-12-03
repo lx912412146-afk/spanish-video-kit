@@ -1,0 +1,270 @@
+{
+ "voice": "qwen3_M1F5_25",
+ "file": "daily_b1_24.mp3",
+ "duration": 56.25,
+ "sentence_pause": 1.0,
+ "loudness": {
+  "integrated_lufs": -16.48,
+  "sentence_max_dev_lu": 0.41,
+  "short_term_std_lu": 0.93,
+  "short_term_std_full_lu": 0.93,
+  "peak_dbfs": -1.81,
+  "buzz_hz": 7850.1,
+  "buzz_db": 4.9,
+  "comb_db": -0.25
+ },
+ "voice_cfg": {
+  "label": "Qwen3-TTS 1.7B（克隆合成音色 Supertonic 3 M1+F5 0.25：更细、稍高的西语男声；真人感最强，2026-10-15 自然度机测 4.26，Supertonic 约 3.4）。2026-11-10 分级阅读第二批（原速）：加 safe_short_term 0.97 和 leveler_ladder，短时响度波动超过安全线时只对这一篇依次加强慢速电平再试（同 qwen3_M1F5_25_slow；默认一档 1.0 秒 ±4 dB 不变，已通过的篇目结果不变）。2026-11-24 每日一读第二批：leveler_ladder 末尾也加 0.4 秒 ±10 dB、0.3 秒 ±12 dB 两档（同 qwen3_M1F5_25_slow；B1-16 在句间 0.8 秒、前四档的短时响度波动是 1.11—1.00 LU）；只有前面各档都不过才会用到，已通过的篇目结果不变",
+  "engine": "worker",
+  "python": "self",
+  "script": "qwen3tts.py",
+  "mode": "clone",
+  "model_dir": "西班牙语/models/qwen3-base",
+  "language": "spanish",
+  "seed": 1234,
+  "num_threads": 4,
+  "dtype": "float32",
+  "ref_audio": "西班牙语/配音选型/参考音色/M1F5_25.wav",
+  "lead_in": 0.5,
+  "sentence_pause": 1.0,
+  "tail": 1.2,
+  "clause_pause": 0.28,
+  "lufs": -16.0,
+  "kbps": 128,
+  "debuzz": [],
+  "safe_short_term": 0.97,
+  "leveler_ladder": [
+   [
+    0.75,
+    6.0
+   ],
+   [
+    0.75,
+    8.0
+   ],
+   [
+    0.5,
+    8.0
+   ],
+   [
+    0.4,
+    10.0
+   ],
+   [
+    0.3,
+    12.0
+   ]
+  ],
+  "leveler_win": 1.0,
+  "leveler_rng": 4.0
+ },
+ "sentences": [
+  {
+   "k": 1,
+   "para": 1,
+   "start": 0.5,
+   "end": 1.63,
+   "parts": [
+    [
+     0.5,
+     1.63
+    ]
+   ],
+   "segments": [
+    "El arte de regalar."
+   ],
+   "text": "El arte de regalar.",
+   "read": "El arte de regalar."
+  },
+  {
+   "k": 2,
+   "para": 2,
+   "start": 2.63,
+   "end": 7.79,
+   "parts": [
+    [
+     2.63,
+     5.34
+    ],
+    [
+     5.62,
+     7.79
+    ]
+   ],
+   "segments": [
+    "Yo diría que elegir un regalo es todo un arte:",
+    "hay que conocer bien a la otra persona."
+   ],
+   "text": "Yo diría que elegir un regalo es todo un arte: hay que conocer bien a la otra persona.",
+   "read": "Yo diría que elegir un regalo es todo un arte: hay que conocer bien a la otra persona."
+  },
+  {
+   "k": 3,
+   "para": 2,
+   "start": 8.79,
+   "end": 11.94,
+   "parts": [
+    [
+     8.79,
+     11.94
+    ]
+   ],
+   "segments": [
+    "Por eso anoto en el móvil todas las ideas que se me ocurren."
+   ],
+   "text": "Por eso anoto en el móvil todas las ideas que se me ocurren.",
+   "read": "Por eso anoto en el móvil todas las ideas que se me ocurren."
+  },
+  {
+   "k": 4,
+   "para": 2,
+   "start": 12.94,
+   "end": 17.34,
+   "parts": [
+    [
+     12.94,
+     17.34
+    ]
+   ],
+   "segments": [
+    "Esta noche tengo sobre la mesa tres cajas de regalo con un lazo dorado cada una."
+   ],
+   "text": "Esta noche tengo sobre la mesa tres cajas de regalo con un lazo dorado cada una.",
+   "read": "Esta noche tengo sobre la mesa tres cajas de regalo con un lazo dorado cada una."
+  },
+  {
+   "k": 5,
+   "para": 2,
+   "start": 18.34,
+   "end": 23.21,
+   "parts": [
+    [
+     18.34,
+     23.21
+    ]
+   ],
+   "segments": [
+    "A su lado hay un rollo de papel de regalo, unas tijeras y una tarjeta en blanco."
+   ],
+   "text": "A su lado hay un rollo de papel de regalo, unas tijeras y una tarjeta en blanco.",
+   "read": "A su lado hay un rollo de papel de regalo, unas tijeras y una tarjeta en blanco."
+  },
+  {
+   "k": 6,
+   "para": 2,
+   "start": 24.21,
+   "end": 29.18,
+   "parts": [
+    [
+     24.21,
+     26.94
+    ],
+    [
+     27.22,
+     29.18
+    ]
+   ],
+   "segments": [
+    "La caja más pequeña es para mi hermana Alba,",
+    "que cumple años el sábado."
+   ],
+   "text": "La caja más pequeña es para mi hermana Alba, que cumple años el sábado.",
+   "read": "La caja más pequeña es para mi hermana Alba, que cumple años el sábado."
+  },
+  {
+   "k": 7,
+   "para": 3,
+   "start": 30.18,
+   "end": 35.14,
+   "parts": [
+    [
+     30.18,
+     35.14
+    ]
+   ],
+   "segments": [
+    "Le voy a regalar unos pendientes de plata muy sencillos porque no le gusta llamar la atención."
+   ],
+   "text": "Le voy a regalar unos pendientes de plata muy sencillos porque no le gusta llamar la atención.",
+   "read": "Le voy a regalar unos pendientes de plata muy sencillos porque no le gusta llamar la atención."
+  },
+  {
+   "k": 8,
+   "para": 3,
+   "start": 36.14,
+   "end": 38.56,
+   "parts": [
+    [
+     36.14,
+     38.56
+    ]
+   ],
+   "segments": [
+    "Creo que un buen regalo no tiene por qué ser caro."
+   ],
+   "text": "Creo que un buen regalo no tiene por qué ser caro.",
+   "read": "Creo que un buen regalo no tiene por qué ser caro."
+  },
+  {
+   "k": 9,
+   "para": 3,
+   "start": 39.56,
+   "end": 44.05,
+   "parts": [
+    [
+     39.56,
+     44.05
+    ]
+   ],
+   "segments": [
+    "Lo importante es que demuestre que conoces a la persona y que has pensado en ella."
+   ],
+   "text": "Lo importante es que demuestre que conoces a la persona y que has pensado en ella.",
+   "read": "Lo importante es que demuestre que conoces a la persona y que has pensado en ella."
+  },
+  {
+   "k": 10,
+   "para": 3,
+   "start": 45.05,
+   "end": 50.13,
+   "parts": [
+    [
+     45.05,
+     46.75
+    ],
+    [
+     47.03,
+     50.13
+    ]
+   ],
+   "segments": [
+    "Ahora me falta lo más difícil:",
+    "escribir unas palabras sinceras en la tarjeta."
+   ],
+   "text": "Ahora me falta lo más difícil: escribir unas palabras sinceras en la tarjeta.",
+   "read": "Ahora me falta lo más difícil: escribir unas palabras sinceras en la tarjeta."
+  },
+  {
+   "k": 11,
+   "para": 3,
+   "start": 51.13,
+   "end": 55.05,
+   "parts": [
+    [
+     51.13,
+     52.35
+    ],
+    [
+     52.63,
+     55.05
+    ]
+   ],
+   "segments": [
+    "Aunque me lleve tiempo,",
+    "quiero que cada frase salga del corazón."
+   ],
+   "text": "Aunque me lleve tiempo, quiero que cada frase salga del corazón.",
+   "read": "Aunque me lleve tiempo, quiero que cada frase salga del corazón."
+  }
+ ]
+}

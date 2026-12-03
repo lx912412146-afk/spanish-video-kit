@@ -1,0 +1,271 @@
+{
+ "voice": "qwen3_M1F5_25",
+ "file": "daily_c1_25.mp3",
+ "duration": 57.99,
+ "sentence_pause": 1.0,
+ "loudness": {
+  "integrated_lufs": -16.52,
+  "sentence_max_dev_lu": 0.16,
+  "short_term_std_lu": 0.97,
+  "short_term_std_full_lu": 1.01,
+  "peak_dbfs": -1.69,
+  "buzz_hz": 8781.7,
+  "buzz_db": 6.0,
+  "comb_db": -0.29
+ },
+ "voice_cfg": {
+  "label": "Qwen3-TTS 1.7B（克隆合成音色 Supertonic 3 M1+F5 0.25：更细、稍高的西语男声；真人感最强，2026-10-15 自然度机测 4.26，Supertonic 约 3.4）。2026-11-10 分级阅读第二批（原速）：加 safe_short_term 0.97 和 leveler_ladder，短时响度波动超过安全线时只对这一篇依次加强慢速电平再试（同 qwen3_M1F5_25_slow；默认一档 1.0 秒 ±4 dB 不变，已通过的篇目结果不变）。2026-11-24 每日一读第二批：leveler_ladder 末尾也加 0.4 秒 ±10 dB、0.3 秒 ±12 dB 两档（同 qwen3_M1F5_25_slow；B1-16 在句间 0.8 秒、前四档的短时响度波动是 1.11—1.00 LU）；只有前面各档都不过才会用到，已通过的篇目结果不变",
+  "engine": "worker",
+  "python": "self",
+  "script": "qwen3tts.py",
+  "mode": "clone",
+  "model_dir": "西班牙语/models/qwen3-base",
+  "language": "spanish",
+  "seed": 1234,
+  "num_threads": 4,
+  "dtype": "float32",
+  "ref_audio": "西班牙语/配音选型/参考音色/M1F5_25.wav",
+  "lead_in": 0.5,
+  "sentence_pause": 1.0,
+  "tail": 1.2,
+  "clause_pause": 0.28,
+  "lufs": -16.0,
+  "kbps": 128,
+  "debuzz": [],
+  "safe_short_term": 0.97,
+  "leveler_ladder": [
+   [
+    0.75,
+    6.0
+   ],
+   [
+    0.75,
+    8.0
+   ],
+   [
+    0.5,
+    8.0
+   ],
+   [
+    0.4,
+    10.0
+   ],
+   [
+    0.3,
+    12.0
+   ]
+  ],
+  "leveler_win": 0.4,
+  "leveler_rng": 10.0
+ },
+ "sentences": [
+  {
+   "k": 1,
+   "para": 1,
+   "start": 0.5,
+   "end": 1.84,
+   "parts": [
+    [
+     0.5,
+     1.84
+    ]
+   ],
+   "segments": [
+    "El oficio de enseñar."
+   ],
+   "text": "El oficio de enseñar.",
+   "read": "El oficio de enseñar."
+  },
+  {
+   "k": 2,
+   "para": 2,
+   "start": 2.84,
+   "end": 7.82,
+   "parts": [
+    [
+     2.84,
+     4.86
+    ],
+    [
+     5.14,
+     7.82
+    ]
+   ],
+   "segments": [
+    "Cuando el último alumno se marcha,",
+    "me quedo un rato a solas en el aula vacía."
+   ],
+   "text": "Cuando el último alumno se marcha, me quedo un rato a solas en el aula vacía.",
+   "read": "Cuando el último alumno se marcha, me quedo un rato a solas en el aula vacía."
+  },
+  {
+   "k": 3,
+   "para": 2,
+   "start": 8.82,
+   "end": 14.09,
+   "parts": [
+    [
+     8.82,
+     10.13
+    ],
+    [
+     10.41,
+     14.09
+    ]
+   ],
+   "segments": [
+    "Desde la ventana,",
+    "la luz de la tarde alarga sobre el suelo la sombra de cada pupitre."
+   ],
+   "text": "Desde la ventana, la luz de la tarde alarga sobre el suelo la sombra de cada pupitre.",
+   "read": "Desde la ventana, la luz de la tarde alarga sobre el suelo la sombra de cada pupitre."
+  },
+  {
+   "k": 4,
+   "para": 2,
+   "start": 15.09,
+   "end": 21.4,
+   "parts": [
+    [
+     15.09,
+     16.45
+    ],
+    [
+     16.73,
+     18.61
+    ],
+    [
+     18.89,
+     21.4
+    ]
+   ],
+   "segments": [
+    "Borro la pizarra y,",
+    "al ordenar los libros de mi mesa,",
+    "me encuentro con una manzana roja."
+   ],
+   "text": "Borro la pizarra y, al ordenar los libros de mi mesa, me encuentro con una manzana roja.",
+   "read": "Borro la pizarra y, al ordenar los libros de mi mesa, me encuentro con una manzana roja."
+  },
+  {
+   "k": 5,
+   "para": 2,
+   "start": 22.4,
+   "end": 25.4,
+   "parts": [
+    [
+     22.4,
+     23.72
+    ],
+    [
+     24.0,
+     25.4
+    ]
+   ],
+   "segments": [
+    "No lleva firma,",
+    "pero yo entiendo el mensaje."
+   ],
+   "text": "No lleva firma, pero yo entiendo el mensaje.",
+   "read": "No lleva firma, pero yo entiendo el mensaje."
+  },
+  {
+   "k": 6,
+   "para": 3,
+   "start": 26.4,
+   "end": 33.4,
+   "parts": [
+    [
+     26.4,
+     27.24
+    ],
+    [
+     27.52,
+     30.27
+    ],
+    [
+     30.55,
+     33.4
+    ]
+   ],
+   "segments": [
+    "Hoy por hoy,",
+    "creo que enseñar no es un arte ni una ciencia,",
+    "sino un oficio que se aprende a fuerza de equivocarse."
+   ],
+   "text": "Hoy por hoy, creo que enseñar no es un arte ni una ciencia, sino un oficio que se aprende a fuerza de equivocarse.",
+   "read": "Hoy por hoy, creo que enseñar no es un arte ni una ciencia, sino un oficio que se aprende a fuerza de equivocarse."
+  },
+  {
+   "k": 7,
+   "para": 3,
+   "start": 34.4,
+   "end": 40.89,
+   "parts": [
+    [
+     34.4,
+     36.78
+    ],
+    [
+     37.06,
+     40.89
+    ]
+   ],
+   "segments": [
+    "Quien enseña no transmite solo un saber:",
+    "contagia una manera de hacerse preguntas que no figura en ningún programa."
+   ],
+   "text": "Quien enseña no transmite solo un saber: contagia una manera de hacerse preguntas que no figura en ningún programa.",
+   "read": "Quien enseña no transmite solo un saber: contagia una manera de hacerse preguntas que no figura en ningún programa."
+  },
+  {
+   "k": 8,
+   "para": 3,
+   "start": 41.89,
+   "end": 49.57,
+   "parts": [
+    [
+     41.89,
+     45.18
+    ],
+    [
+     45.46,
+     47.74
+    ],
+    [
+     48.02,
+     49.57
+    ]
+   ],
+   "segments": [
+    "Paradójicamente, su mayor logro es volverse prescindible:",
+    "cuando un alumno aprende a pensar sin él,",
+    "la tarea está cumplida."
+   ],
+   "text": "Paradójicamente, su mayor logro es volverse prescindible: cuando un alumno aprende a pensar sin él, la tarea está cumplida.",
+   "read": "Paradójicamente, su mayor logro es volverse prescindible: cuando un alumno aprende a pensar sin él, la tarea está cumplida."
+  },
+  {
+   "k": 9,
+   "para": 3,
+   "start": 50.57,
+   "end": 56.79,
+   "parts": [
+    [
+     50.57,
+     52.97
+    ],
+    [
+     53.25,
+     56.79
+    ]
+   ],
+   "segments": [
+    "Mañana la pizarra se llenará de nuevo,",
+    "y yo entraré en el aula tan nervioso como el primer día."
+   ],
+   "text": "Mañana la pizarra se llenará de nuevo, y yo entraré en el aula tan nervioso como el primer día.",
+   "read": "Mañana la pizarra se llenará de nuevo, y yo entraré en el aula tan nervioso como el primer día."
+  }
+ ]
+}

@@ -1,0 +1,314 @@
+{
+ "voice": "qwen3_M1F5_25_slow",
+ "file": "daily_a1_25.mp3",
+ "duration": 61.204,
+ "sentence_pause": 1.0,
+ "loudness": {
+  "integrated_lufs": -16.53,
+  "sentence_max_dev_lu": 0.67,
+  "short_term_std_lu": 0.95,
+  "short_term_std_full_lu": 0.96,
+  "peak_dbfs": -1.7,
+  "buzz_hz": 9102.5,
+  "buzz_db": 4.6,
+  "comb_db": -0.1
+ },
+ "voice_cfg": {
+  "label": "Qwen3-TTS 1.7B 克隆音色 M1F5_25，0.8 倍速、音高 +1 半音（2026-10-18 用户要求：语速慢到 0.8 倍、声音稍微高一些；合成后用 soxr 重采样 + ffmpeg atempo 处理，原始合成和 qwen3_M1F5_25 共用缓存；逗号停顿保持 0.28 秒、慢速电平改为 0.75 秒窗 ±6 dB：放慢后短时响度波动在 es02 上从 1.06 降到 0.95 LU（上限 1.0））。2026-11-10 分级阅读第二批：leveler_ladder 末尾加 0.4 秒 ±10 dB、0.3 秒 ±12 dB 两档（a2_18 加了一句以后，前三档的短时响度波动是 1.01–1.06 LU，0.4 秒 ±10 dB 降到 0.96 LU）；只有前面各档都不过才会用到，已通过的篇目结果不变",
+  "engine": "worker",
+  "python": "self",
+  "script": "qwen3tts.py",
+  "mode": "clone",
+  "model_dir": "西班牙语/models/qwen3-base",
+  "language": "spanish",
+  "seed": 1234,
+  "num_threads": 4,
+  "dtype": "float32",
+  "ref_audio": "西班牙语/配音选型/参考音色/M1F5_25.wav",
+  "lead_in": 0.5,
+  "sentence_pause": 1.0,
+  "tail": 1.2,
+  "clause_pause": 0.28,
+  "lufs": -16.0,
+  "kbps": 128,
+  "debuzz": [],
+  "tempo": 0.8,
+  "pitch_cents": 100,
+  "leveler_win": 0.4,
+  "leveler_rng": 10.0,
+  "safe_short_term": 0.97,
+  "leveler_ladder": [
+   [
+    0.75,
+    8.0
+   ],
+   [
+    0.5,
+    8.0
+   ],
+   [
+    0.4,
+    10.0
+   ],
+   [
+    0.3,
+    12.0
+   ]
+  ]
+ },
+ "sentences": [
+  {
+   "k": 1,
+   "para": 1,
+   "start": 0.5,
+   "end": 1.701,
+   "parts": [
+    [
+     0.5,
+     1.701
+    ]
+   ],
+   "segments": [
+    "La primavera."
+   ],
+   "text": "La primavera.",
+   "read": "La primavera."
+  },
+  {
+   "k": 2,
+   "para": 2,
+   "start": 2.701,
+   "end": 5.943,
+   "parts": [
+    [
+     2.701,
+     5.943
+    ]
+   ],
+   "segments": [
+    "Por fin llega la primavera y hace buen tiempo."
+   ],
+   "text": "Por fin llega la primavera y hace buen tiempo.",
+   "read": "Por fin llega la primavera y hace buen tiempo."
+  },
+  {
+   "k": 3,
+   "para": 2,
+   "start": 6.943,
+   "end": 10.023,
+   "parts": [
+    [
+     6.943,
+     10.023
+    ]
+   ],
+   "segments": [
+    "Cerca de mi casa hay un camino de tierra."
+   ],
+   "text": "Cerca de mi casa hay un camino de tierra.",
+   "read": "Cerca de mi casa hay un camino de tierra."
+  },
+  {
+   "k": 4,
+   "para": 2,
+   "start": 11.023,
+   "end": 14.303,
+   "parts": [
+    [
+     11.023,
+     14.303
+    ]
+   ],
+   "segments": [
+    "A los dos lados del camino hay árboles en flor."
+   ],
+   "text": "A los dos lados del camino hay árboles en flor.",
+   "read": "A los dos lados del camino hay árboles en flor."
+  },
+  {
+   "k": 5,
+   "para": 2,
+   "start": 15.303,
+   "end": 18.13,
+   "parts": [
+    [
+     15.303,
+     18.13
+    ]
+   ],
+   "segments": [
+    "Sus flores son de color blanco y rosa."
+   ],
+   "text": "Sus flores son de color blanco y rosa.",
+   "read": "Sus flores son de color blanco y rosa."
+  },
+  {
+   "k": 6,
+   "para": 2,
+   "start": 19.13,
+   "end": 22.98,
+   "parts": [
+    [
+     19.13,
+     22.98
+    ]
+   ],
+   "segments": [
+    "En la hierba crecen flores pequeñas de color amarillo."
+   ],
+   "text": "En la hierba crecen flores pequeñas de color amarillo.",
+   "read": "En la hierba crecen flores pequeñas de color amarillo."
+  },
+  {
+   "k": 7,
+   "para": 2,
+   "start": 23.98,
+   "end": 27.01,
+   "parts": [
+    [
+     23.98,
+     27.01
+    ]
+   ],
+   "segments": [
+    "Dos pájaros cantan en una rama."
+   ],
+   "text": "Dos pájaros cantan en una rama.",
+   "read": "Dos pájaros cantan en una rama."
+  },
+  {
+   "k": 8,
+   "para": 2,
+   "start": 28.01,
+   "end": 31.533,
+   "parts": [
+    [
+     28.01,
+     31.533
+    ]
+   ],
+   "segments": [
+    "Al final del camino se ven unas casas con tejado rojo."
+   ],
+   "text": "Al final del camino se ven unas casas con tejado rojo.",
+   "read": "Al final del camino se ven unas casas con tejado rojo."
+  },
+  {
+   "k": 9,
+   "para": 3,
+   "start": 32.533,
+   "end": 36.394,
+   "parts": [
+    [
+     32.533,
+     34.584
+    ],
+    [
+     34.864,
+     36.394
+    ]
+   ],
+   "segments": [
+    "Paseo por aquí cada tarde,",
+    "después de clase."
+   ],
+   "text": "Paseo por aquí cada tarde, después de clase.",
+   "read": "Paseo por aquí cada tarde, después de clase."
+  },
+  {
+   "k": 10,
+   "para": 3,
+   "start": 37.394,
+   "end": 40.093,
+   "parts": [
+    [
+     37.394,
+     40.093
+    ]
+   ],
+   "segments": [
+    "El aire es suave y todo huele muy bien."
+   ],
+   "text": "El aire es suave y todo huele muy bien.",
+   "read": "El aire es suave y todo huele muy bien."
+  },
+  {
+   "k": 11,
+   "para": 3,
+   "start": 41.093,
+   "end": 45.493,
+   "parts": [
+    [
+     41.093,
+     43.053
+    ],
+    [
+     43.333,
+     45.493
+    ]
+   ],
+   "segments": [
+    "Ya no necesito el abrigo,",
+    "solo una chaqueta ligera."
+   ],
+   "text": "Ya no necesito el abrigo, solo una chaqueta ligera.",
+   "read": "Ya no necesito el abrigo, solo una chaqueta ligera."
+  },
+  {
+   "k": 12,
+   "para": 3,
+   "start": 46.493,
+   "end": 50.898,
+   "parts": [
+    [
+     46.493,
+     50.898
+    ]
+   ],
+   "segments": [
+    "A veces me siento en la hierba para escuchar a los pájaros un rato."
+   ],
+   "text": "A veces me siento en la hierba para escuchar a los pájaros un rato.",
+   "read": "A veces me siento en la hierba para escuchar a los pájaros un rato."
+  },
+  {
+   "k": 13,
+   "para": 3,
+   "start": 51.898,
+   "end": 55.974,
+   "parts": [
+    [
+     51.898,
+     53.348
+    ],
+    [
+     53.628,
+     55.974
+    ]
+   ],
+   "segments": [
+    "En primavera,",
+    "yo también tengo más energía."
+   ],
+   "text": "En primavera, yo también tengo más energía.",
+   "read": "En primavera, yo también tengo más energía."
+  },
+  {
+   "k": 14,
+   "para": 3,
+   "start": 56.974,
+   "end": 60.004,
+   "parts": [
+    [
+     56.974,
+     60.004
+    ]
+   ],
+   "segments": [
+    "Creo que es la estación más alegre del año."
+   ],
+   "text": "Creo que es la estación más alegre del año.",
+   "read": "Creo que es la estación más alegre del año."
+  }
+ ]
+}

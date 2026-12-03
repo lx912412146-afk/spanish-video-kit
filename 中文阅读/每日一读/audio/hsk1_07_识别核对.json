@@ -1,0 +1,72 @@
+[
+ {
+  "text": "今天吃什么？",
+  "ok": true,
+  "asr": "今天吃什么",
+  "seed": 1234,
+  "same_seed_as_before": false,
+  "asr_same_as_before": null,
+  "len_now": 1.219,
+  "len_before": null
+ },
+ {
+  "text": "今天中午，",
+  "ok": true,
+  "asr": "今天中午",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.06,
+  "len_before": 1.06
+ },
+ {
+  "text": "我和朋友去饭店。",
+  "ok": true,
+  "asr": "我和朋友去饭店",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.57,
+  "len_before": 1.57
+ },
+ {
+  "text": "我想吃米饭和鸡肉。",
+  "ok": true,
+  "asr": "我想吃米饭和鸡肉",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 2.034,
+  "len_before": 2.034
+ },
+ {
+  "text": "朋友想吃面条。",
+  "ok": true,
+  "asr": "朋友想吃面条",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.572,
+  "len_before": 1.572
+ },
+ {
+  "text": "我们还喝了水。",
+  "ok": true,
+  "asr": "我们还喝了水",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.4,
+  "len_before": 1.4
+ },
+ {
+  "text": "饭店的饭很好吃。",
+  "ok": true,
+  "asr": "饭店的饭很好吃",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 2.101,
+  "len_before": 2.101
+ }
+]

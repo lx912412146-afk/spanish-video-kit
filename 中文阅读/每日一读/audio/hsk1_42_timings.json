@@ -1,0 +1,163 @@
+{
+ "file": "hsk1_42.mp3",
+ "duration": 21.253,
+ "tempo": 0.74,
+ "tempo_before": 0.74,
+ "sentence_pause": 1.0,
+ "title_read": "我的中国朋友。",
+ "title_variant": 0,
+ "loudness": {
+  "integrated_lufs": -16.44,
+  "sentence_max_dev_lu": 0.58,
+  "short_term_std_lu": 0.7,
+  "short_term_std_full_lu": 0.72,
+  "peak_dbfs": -1.69,
+  "buzz_hz": 9908.2,
+  "buzz_db": 7.1,
+  "comb_db": -1.27
+ },
+ "voice_cfg": {
+  "label": "Qwen3-TTS 克隆 ref_zh.wav（中文女声），0.75 倍速",
+  "engine": "worker",
+  "python": "self",
+  "script": "qwen3tts.py",
+  "mode": "clone",
+  "model_dir": "西班牙语/models/qwen3-base",
+  "language": "chinese",
+  "seed": 1234,
+  "num_threads": 4,
+  "dtype": "float32",
+  "ref_audio": "教学视频/第一册第1课/build/ref_zh.wav",
+  "ref_text": "同学们好，欢迎来到西班牙语课堂。今天我们一起学习发音、语法和课文，请大家跟着我认真练习。",
+  "lead_in": 0.5,
+  "sentence_pause": 0.8,
+  "tail": 1.2,
+  "clause_pause": 0.35,
+  "lufs": -16.0,
+  "kbps": 128,
+  "debuzz": [],
+  "max_s_per_char": 0.4,
+  "tempo": 0.74,
+  "pitch_cents": 0
+ },
+ "sentences": [
+  {
+   "k": 1,
+   "para": 0,
+   "start": 0.5,
+   "end": 1.91,
+   "parts": [
+    [
+     0.5,
+     1.91
+    ]
+   ],
+   "segments": [
+    "我的中国朋友。"
+   ],
+   "text": "我的中国朋友。",
+   "read": "我的中国朋友。",
+   "asr_final": "我的中国朋友"
+  },
+  {
+   "k": 2,
+   "para": 1,
+   "start": 2.91,
+   "end": 4.76,
+   "parts": [
+    [
+     2.91,
+     4.76
+    ]
+   ],
+   "segments": [
+    "我的朋友叫小林。"
+   ],
+   "text": "我的朋友叫小林。",
+   "read": "我的朋友叫小林。",
+   "asr_final": "我的朋友叫小林"
+  },
+  {
+   "k": 3,
+   "para": 1,
+   "start": 5.76,
+   "end": 8.985,
+   "parts": [
+    [
+     5.76,
+     7.015
+    ],
+    [
+     7.365,
+     8.985
+    ]
+   ],
+   "segments": [
+    "他是中国人，",
+    "今年二十岁。"
+   ],
+   "text": "他是中国人，今年二十岁。",
+   "read": "他是中国人，今年二十岁。",
+   "asr_final": "他是中国人今年二十岁"
+  },
+  {
+   "k": 4,
+   "para": 1,
+   "start": 9.985,
+   "end": 13.347,
+   "parts": [
+    [
+     9.985,
+     11.264
+    ],
+    [
+     11.614,
+     13.347
+    ]
+   ],
+   "segments": [
+    "他会说中文，",
+    "也会说一点英语。"
+   ],
+   "text": "他会说中文，也会说一点英语。",
+   "read": "他会说中文，也会说一点英语。",
+   "asr_final": "他会说中文也会说一点英语"
+  },
+  {
+   "k": 5,
+   "para": 1,
+   "start": 14.347,
+   "end": 17.212,
+   "parts": [
+    [
+     14.347,
+     17.212
+    ]
+   ],
+   "segments": [
+    "我们常常一起吃饭和看书。"
+   ],
+   "text": "我们常常一起吃饭和看书。",
+   "read": "我们常常一起吃饭和看书。",
+   "asr_final": "我们常常一起吃饭和看书"
+  },
+  {
+   "k": 6,
+   "para": 1,
+   "start": 18.212,
+   "end": 20.053,
+   "parts": [
+    [
+     18.212,
+     20.053
+    ]
+   ],
+   "segments": [
+    "我很喜欢这个朋友。"
+   ],
+   "text": "我很喜欢这个朋友。",
+   "read": "我很喜欢这个朋友。",
+   "asr_final": "我很喜欢这个朋友"
+  }
+ ]
+}

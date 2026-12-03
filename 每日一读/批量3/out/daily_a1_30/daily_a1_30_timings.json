@@ -1,0 +1,297 @@
+{
+ "voice": "qwen3_M1F5_25_slow",
+ "file": "daily_a1_30.mp3",
+ "duration": 58.622,
+ "sentence_pause": 1.0,
+ "loudness": {
+  "integrated_lufs": -16.46,
+  "sentence_max_dev_lu": 0.38,
+  "short_term_std_lu": 0.96,
+  "short_term_std_full_lu": 0.99,
+  "peak_dbfs": -1.73,
+  "buzz_hz": 5224.4,
+  "buzz_db": 5.0,
+  "comb_db": 0.19
+ },
+ "voice_cfg": {
+  "label": "Qwen3-TTS 1.7B 克隆音色 M1F5_25，0.8 倍速、音高 +1 半音（2026-10-18 用户要求：语速慢到 0.8 倍、声音稍微高一些；合成后用 soxr 重采样 + ffmpeg atempo 处理，原始合成和 qwen3_M1F5_25 共用缓存；逗号停顿保持 0.28 秒、慢速电平改为 0.75 秒窗 ±6 dB：放慢后短时响度波动在 es02 上从 1.06 降到 0.95 LU（上限 1.0））。2026-11-10 分级阅读第二批：leveler_ladder 末尾加 0.4 秒 ±10 dB、0.3 秒 ±12 dB 两档（a2_18 加了一句以后，前三档的短时响度波动是 1.01–1.06 LU，0.4 秒 ±10 dB 降到 0.96 LU）；只有前面各档都不过才会用到，已通过的篇目结果不变",
+  "engine": "worker",
+  "python": "self",
+  "script": "qwen3tts.py",
+  "mode": "clone",
+  "model_dir": "西班牙语/models/qwen3-base",
+  "language": "spanish",
+  "seed": 1234,
+  "num_threads": 4,
+  "dtype": "float32",
+  "ref_audio": "西班牙语/配音选型/参考音色/M1F5_25.wav",
+  "lead_in": 0.5,
+  "sentence_pause": 1.0,
+  "tail": 1.2,
+  "clause_pause": 0.28,
+  "lufs": -16.0,
+  "kbps": 128,
+  "debuzz": [],
+  "tempo": 0.8,
+  "pitch_cents": 100,
+  "leveler_win": 0.4,
+  "leveler_rng": 10.0,
+  "safe_short_term": 0.97,
+  "leveler_ladder": [
+   [
+    0.75,
+    8.0
+   ],
+   [
+    0.5,
+    8.0
+   ],
+   [
+    0.4,
+    10.0
+   ],
+   [
+    0.3,
+    12.0
+   ]
+  ]
+ },
+ "sentences": [
+  {
+   "k": 1,
+   "para": 1,
+   "start": 0.5,
+   "end": 1.847,
+   "parts": [
+    [
+     0.5,
+     1.847
+    ]
+   ],
+   "segments": [
+    "Desde mi ventana."
+   ],
+   "text": "Desde mi ventana.",
+   "read": "Desde mi ventana."
+  },
+  {
+   "k": 2,
+   "para": 2,
+   "start": 2.847,
+   "end": 6.881,
+   "parts": [
+    [
+     2.847,
+     6.881
+    ]
+   ],
+   "segments": [
+    "Mi habitación está en el último piso de un edificio antiguo."
+   ],
+   "text": "Mi habitación está en el último piso de un edificio antiguo.",
+   "read": "Mi habitación está en el último piso de un edificio antiguo."
+  },
+  {
+   "k": 3,
+   "para": 2,
+   "start": 7.881,
+   "end": 11.168,
+   "parts": [
+    [
+     7.881,
+     11.168
+    ]
+   ],
+   "segments": [
+    "Desde mi ventana se ve casi todo el barrio."
+   ],
+   "text": "Desde mi ventana se ve casi todo el barrio.",
+   "read": "Desde mi ventana se ve casi todo el barrio."
+  },
+  {
+   "k": 4,
+   "para": 2,
+   "start": 12.168,
+   "end": 15.418,
+   "parts": [
+    [
+     12.168,
+     15.418
+    ]
+   ],
+   "segments": [
+    "En la ventana hay una maceta con un geranio rojo."
+   ],
+   "text": "En la ventana hay una maceta con un geranio rojo.",
+   "read": "En la ventana hay una maceta con un geranio rojo."
+  },
+  {
+   "k": 5,
+   "para": 2,
+   "start": 16.418,
+   "end": 20.24,
+   "parts": [
+    [
+     16.418,
+     20.24
+    ]
+   ],
+   "segments": [
+    "Al otro lado de la calle se ven tejados de color marrón."
+   ],
+   "text": "Al otro lado de la calle se ven tejados de color marrón.",
+   "read": "Al otro lado de la calle se ven tejados de color marrón."
+  },
+  {
+   "k": 6,
+   "para": 2,
+   "start": 21.24,
+   "end": 24.115,
+   "parts": [
+    [
+     21.24,
+     24.115
+    ]
+   ],
+   "segments": [
+    "Entre las casas hay un árbol enorme."
+   ],
+   "text": "Entre las casas hay un árbol enorme.",
+   "read": "Entre las casas hay un árbol enorme."
+  },
+  {
+   "k": 7,
+   "para": 2,
+   "start": 25.115,
+   "end": 28.229,
+   "parts": [
+    [
+     25.115,
+     28.229
+    ]
+   ],
+   "segments": [
+    "En sus ramas siempre hay algún pájaro."
+   ],
+   "text": "En sus ramas siempre hay algún pájaro.",
+   "read": "En sus ramas siempre hay algún pájaro."
+  },
+  {
+   "k": 8,
+   "para": 2,
+   "start": 29.229,
+   "end": 31.729,
+   "parts": [
+    [
+     29.229,
+     31.729
+    ]
+   ],
+   "segments": [
+    "Al fondo se ve una colina verde."
+   ],
+   "text": "Al fondo se ve una colina verde.",
+   "read": "Al fondo se ve una colina verde."
+  },
+  {
+   "k": 9,
+   "para": 3,
+   "start": 32.729,
+   "end": 36.369,
+   "parts": [
+    [
+     32.729,
+     36.369
+    ]
+   ],
+   "segments": [
+    "Por la mañana abro la ventana para respirar el aire fresco."
+   ],
+   "text": "Por la mañana abro la ventana para respirar el aire fresco.",
+   "read": "Por la mañana abro la ventana para respirar el aire fresco."
+  },
+  {
+   "k": 10,
+   "para": 3,
+   "start": 37.369,
+   "end": 42.454,
+   "parts": [
+    [
+     37.369,
+     38.584
+    ],
+    [
+     38.864,
+     42.454
+    ]
+   ],
+   "segments": [
+    "A esa hora,",
+    "un pájaro pequeño canta en el árbol grande."
+   ],
+   "text": "A esa hora, un pájaro pequeño canta en el árbol grande.",
+   "read": "A esa hora, un pájaro pequeño canta en el árbol grande."
+  },
+  {
+   "k": 11,
+   "para": 3,
+   "start": 43.454,
+   "end": 47.632,
+   "parts": [
+    [
+     43.454,
+     44.682
+    ],
+    [
+     44.962,
+     47.632
+    ]
+   ],
+   "segments": [
+    "Por la tarde,",
+    "el sol se esconde detrás de la colina."
+   ],
+   "text": "Por la tarde, el sol se esconde detrás de la colina.",
+   "read": "Por la tarde, el sol se esconde detrás de la colina."
+  },
+  {
+   "k": 12,
+   "para": 3,
+   "start": 48.632,
+   "end": 52.002,
+   "parts": [
+    [
+     48.632,
+     52.002
+    ]
+   ],
+   "segments": [
+    "Entonces el cielo se pone naranja y rosa."
+   ],
+   "text": "Entonces el cielo se pone naranja y rosa.",
+   "read": "Entonces el cielo se pone naranja y rosa."
+  },
+  {
+   "k": 13,
+   "para": 3,
+   "start": 53.002,
+   "end": 57.422,
+   "parts": [
+    [
+     53.002,
+     54.912
+    ],
+    [
+     55.192,
+     57.422
+    ]
+   ],
+   "segments": [
+    "Mi ventana es pequeña,",
+    "pero me enseña un mundo entero."
+   ],
+   "text": "Mi ventana es pequeña, pero me enseña un mundo entero.",
+   "read": "Mi ventana es pequeña, pero me enseña un mundo entero."
+  }
+ ]
+}

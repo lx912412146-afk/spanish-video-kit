@@ -1,0 +1,92 @@
+[
+ {
+  "text": "今天星期几？",
+  "ok": true,
+  "asr": "今天星期几",
+  "seed": 1234,
+  "same_seed_as_before": false,
+  "asr_same_as_before": null,
+  "len_now": 1.229,
+  "len_before": null
+ },
+ {
+  "text": "今天是星期一。",
+  "ok": true,
+  "asr": "今天是星期一",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.63,
+  "len_before": 1.63
+ },
+ {
+  "text": "我去学校学习中文。",
+  "ok": true,
+  "asr": "我去学校学习中文",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 2.13,
+  "len_before": 2.13
+ },
+ {
+  "text": "明天是星期二，",
+  "ok": true,
+  "asr": "明天是星期二",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.62,
+  "len_before": 1.621
+ },
+ {
+  "text": "我也去学校。",
+  "ok": true,
+  "asr": "我也去学校",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.283,
+  "len_before": 1.282
+ },
+ {
+  "text": "星期六，",
+  "ok": true,
+  "asr": "星期六",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 0.782,
+  "len_before": 0.782
+ },
+ {
+  "text": "我不去学校。",
+  "ok": true,
+  "asr": "我不去学校",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.26,
+  "len_before": 1.26
+ },
+ {
+  "text": "星期天，",
+  "ok": true,
+  "asr": "星期天",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 0.94,
+  "len_before": 0.94
+ },
+ {
+  "text": "我和朋友一起出去。",
+  "ok": true,
+  "asr": "我和朋友一起出去",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.804,
+  "len_before": 1.804
+ }
+]

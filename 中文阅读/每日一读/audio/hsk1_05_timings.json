@@ -1,0 +1,152 @@
+{
+ "file": "hsk1_05.mp3",
+ "duration": 17.37,
+ "tempo": 0.76,
+ "tempo_before": 0.76,
+ "sentence_pause": 1.0,
+ "title_read": "我的房间。",
+ "loudness": {
+  "integrated_lufs": -16.48,
+  "sentence_max_dev_lu": 0.18,
+  "short_term_std_lu": 0.77,
+  "short_term_std_full_lu": 0.77,
+  "peak_dbfs": -2.44,
+  "buzz_hz": 3836.4,
+  "buzz_db": 6.2,
+  "comb_db": 0.12
+ },
+ "voice_cfg": {
+  "label": "Qwen3-TTS 克隆 ref_zh.wav（中文女声），0.75 倍速",
+  "engine": "worker",
+  "python": "self",
+  "script": "qwen3tts.py",
+  "mode": "clone",
+  "model_dir": "西班牙语/models/qwen3-base",
+  "language": "chinese",
+  "seed": 1234,
+  "num_threads": 4,
+  "dtype": "float32",
+  "ref_audio": "教学视频/第一册第1课/build/ref_zh.wav",
+  "ref_text": "同学们好，欢迎来到西班牙语课堂。今天我们一起学习发音、语法和课文，请大家跟着我认真练习。",
+  "lead_in": 0.5,
+  "sentence_pause": 0.8,
+  "tail": 1.2,
+  "clause_pause": 0.35,
+  "lufs": -16.0,
+  "kbps": 128,
+  "debuzz": [],
+  "max_s_per_char": 0.4,
+  "tempo": 0.76,
+  "pitch_cents": 0
+ },
+ "sentences": [
+  {
+   "k": 1,
+   "para": 0,
+   "start": 0.5,
+   "end": 1.559,
+   "parts": [
+    [
+     0.5,
+     1.559
+    ]
+   ],
+   "segments": [
+    "我的房间。"
+   ],
+   "text": "我的房间。",
+   "read": "我的房间。",
+   "asr_final": "我的房间"
+  },
+  {
+   "k": 2,
+   "para": 1,
+   "start": 2.559,
+   "end": 3.884,
+   "parts": [
+    [
+     2.559,
+     3.884
+    ]
+   ],
+   "segments": [
+    "我的房间不大。"
+   ],
+   "text": "我的房间不大。",
+   "read": "我的房间不大。",
+   "asr_final": "我的房间不大"
+  },
+  {
+   "k": 3,
+   "para": 1,
+   "start": 4.884,
+   "end": 7.994,
+   "parts": [
+    [
+     4.884,
+     7.994
+    ]
+   ],
+   "segments": [
+    "房间里有一张桌子和一把椅子。"
+   ],
+   "text": "房间里有一张桌子和一把椅子。",
+   "read": "房间里有一张桌子和一把椅子。",
+   "asr_final": "房间里有一张桌子和一把椅子"
+  },
+  {
+   "k": 4,
+   "para": 1,
+   "start": 8.994,
+   "end": 10.744,
+   "parts": [
+    [
+     8.994,
+     10.744
+    ]
+   ],
+   "segments": [
+    "桌子上有一本书。"
+   ],
+   "text": "桌子上有一本书。",
+   "read": "桌子上有一本书。",
+   "asr_final": "桌子上有一本书"
+  },
+  {
+   "k": 5,
+   "para": 1,
+   "start": 11.744,
+   "end": 13.488,
+   "parts": [
+    [
+     11.744,
+     13.488
+    ]
+   ],
+   "segments": [
+    "我的书在桌子上。"
+   ],
+   "text": "我的书在桌子上。",
+   "read": "我的书在桌子上。",
+   "asr_final": "我的书在桌子上"
+  },
+  {
+   "k": 6,
+   "para": 1,
+   "start": 14.488,
+   "end": 16.17,
+   "parts": [
+    [
+     14.488,
+     16.17
+    ]
+   ],
+   "segments": [
+    "我喜欢我的房间。"
+   ],
+   "text": "我喜欢我的房间。",
+   "read": "我喜欢我的房间。",
+   "asr_final": "我喜欢我的房间"
+  }
+ ]
+}

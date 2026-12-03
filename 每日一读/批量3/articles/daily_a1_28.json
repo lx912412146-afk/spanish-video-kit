@@ -1,0 +1,142 @@
+{
+ "id": "daily_a1_28",
+ "level": "A1",
+ "no": 28,
+ "title_es": "Mi escritorio",
+ "title_zh": "我的书桌",
+ "slogan": "每日一读 积少成多",
+ "voice": "qwen3_M1F5_25_slow",
+ "_说明": "西班牙语每日一读 A1 第 28 篇。原创短文。只用陈述式现在时，有 hay、tener、cuando + 现在时、una vez a la semana、ayudar a + 原形。12 句，117 词。特别判断：台灯、几本书和笔记本、笔筒、一盆小植物、书桌前的窗户都和选题表画面对应，位置写清楚：书桌在窗户前面，绿色台灯在左边，三本书和上面的蓝色本子在右边，笔筒在台灯旁边，白色花盆里的小植物在桌角；画面里的书和本子不写字，文章也不写书名、内容；bote con lápices 是插着铅笔的罐子，按画面译作“笔筒”，释义也取“笔筒”；perfecto 在这里说书桌大小正好，译作“正合适”；esquina 是书桌的一角，释义取“角”；los deberes 是作业，词头按习惯用复数；guardo todo en su sitio 译作“把所有东西都放回原处”，sitio 释义取“位置”；第 8 句 cansado 用阳性，叙述者是男性。第 4 句写 tres libros con un cuaderno azul encima，第 7 句写 Aquí hago los deberes cada tarde，不让 libros、deberes 落在句末；第 10 句把 Riego 放在句首，不让 semana、lámpara 这样的名词后面紧跟第一人称动词。第 2 句 grande, pero、第 7 句 tarde, después、第 8 句 cansado,、第 11 句 dormir, 照常停顿；全篇没有列举，no_pause_commas 为空。词汇：escritorio 在标题里，排在最前；izquierda、derecha 取 a la izquierda、a la derecha 里的名词；regar 原文是句首的 Riego。",
+ "no_pause_commas": {},
+ "vocab": [
+  [
+   "escritorio",
+   "书桌",
+   "escritorio"
+  ],
+  [
+   "delante de",
+   "在前面",
+   "delante de"
+  ],
+  [
+   "perfecto",
+   "正合适",
+   "perfecto"
+  ],
+  [
+   "izquierda",
+   "左边",
+   "izquierda"
+  ],
+  [
+   "lámpara",
+   "台灯",
+   "lámpara"
+  ],
+  [
+   "derecha",
+   "右边",
+   "derecha"
+  ],
+  [
+   "cuaderno",
+   "本子",
+   "cuaderno"
+  ],
+  [
+   "encima",
+   "在上面",
+   "encima"
+  ],
+  [
+   "bote",
+   "笔筒",
+   "bote"
+  ],
+  [
+   "dibujar",
+   "画画",
+   "dibujar"
+  ],
+  [
+   "esquina",
+   "角",
+   "esquina"
+  ],
+  [
+   "deberes",
+   "作业",
+   "deberes"
+  ],
+  [
+   "regar",
+   "浇水",
+   "Riego"
+  ],
+  [
+   "sitio",
+   "位置",
+   "sitio"
+  ],
+  [
+   "ordenado",
+   "整齐的",
+   "ordenado"
+  ]
+ ],
+ "paras": [
+  [
+   {
+    "es": "Mi escritorio está delante de la ventana.",
+    "zh": "我的书桌就在窗户前面。"
+   },
+   {
+    "es": "Es blanco y no es muy grande, pero para mí es perfecto.",
+    "zh": "它是白色的，不太大，可对我来说正合适。"
+   },
+   {
+    "es": "A la izquierda hay una lámpara verde.",
+    "zh": "左边有一盏绿色的台灯。"
+   },
+   {
+    "es": "A la derecha hay tres libros con un cuaderno azul encima.",
+    "zh": "右边摞着三本书，上面放着一个蓝色的本子。"
+   },
+   {
+    "es": "Al lado de la lámpara hay un bote con lápices para dibujar.",
+    "zh": "台灯旁边有一个笔筒，里面插着画画用的铅笔。"
+   },
+   {
+    "es": "En una esquina del escritorio hay una maceta blanca con una planta pequeña.",
+    "zh": "书桌的一角有一个白色的花盆，里面种着一棵小植物。"
+   }
+  ],
+  [
+   {
+    "es": "Aquí hago los deberes cada tarde, después de clase.",
+    "zh": "每天下午下课以后，我都在这里写作业。"
+   },
+   {
+    "es": "Cuando estoy cansado, miro por la ventana.",
+    "zh": "累了的时候，我就看看窗外。"
+   },
+   {
+    "es": "Veo el cielo azul y los árboles de la calle.",
+    "zh": "我能看到蓝蓝的天空和街边的树。"
+   },
+   {
+    "es": "Riego la planta con un poco de agua una vez a la semana.",
+    "zh": "我每个星期给那盆植物浇一次水，只浇一点点。"
+   },
+   {
+    "es": "Antes de dormir, guardo todo en su sitio.",
+    "zh": "睡觉前，我把所有东西都放回原处。"
+   },
+   {
+    "es": "Un escritorio ordenado me ayuda a estudiar mejor.",
+    "zh": "整齐的书桌能帮我学得更好。"
+   }
+  ]
+ ]
+}

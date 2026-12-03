@@ -1,0 +1,62 @@
+[
+ {
+  "text": "在中国的一天。",
+  "ok": true,
+  "asr": "在中国的一天",
+  "seed": 1234,
+  "same_seed_as_before": false,
+  "asr_same_as_before": null,
+  "len_now": 1.563,
+  "len_before": null
+ },
+ {
+  "text": "今天我在中国。",
+  "ok": true,
+  "asr": "今天我在中国",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.63,
+  "len_before": 1.63
+ },
+ {
+  "text": "早上我去学校学习中文。",
+  "ok": true,
+  "asr": "早上我去学校学习中文",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 2.503,
+  "len_before": 2.503
+ },
+ {
+  "text": "中午我在饭店吃米饭和菜。",
+  "ok": true,
+  "asr": "中午我在饭店吃米饭和菜",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 2.79,
+  "len_before": 2.79
+ },
+ {
+  "text": "下午我和朋友去商店买水。",
+  "ok": true,
+  "asr": "下午我和朋友去商店买水",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 2.78,
+  "len_before": 2.78
+ },
+ {
+  "text": "晚上我给家人打电话。",
+  "ok": true,
+  "asr": "晚上我给家人打电话",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 2.17,
+  "len_before": 2.17
+ }
+]

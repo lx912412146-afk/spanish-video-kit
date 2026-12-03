@@ -88,8 +88,12 @@ def put(src, rel):
 
 for f in sorted(TOOLS.glob('*.py')):
     put(f, f'tools/{f.name}')
-for f in ('选题表.json', '选题表.md', '编写要求.md', '插图要求.md', '样板.json', 'make_topics.py', 'style_ref.svg', 'style_ref.png', '成品一览.md'):
-    put(B / f, f'{SUB}/{f}')
+for f in ('选题表.json', '选题表.md', '编写要求.md', '插图要求.md', '审校要求.md', '批次设置.json', '样板.json', 'make_topics.py',
+          'style_ref.svg', 'style_ref.png', '成品一览.md'):
+    if (B / f).exists():                                     # 各批次带的说明文件不完全一样（第三批没有样板图、多了审校要求）
+        put(B / f, f'{SUB}/{f}')
+for f in sorted((B / 'scenes').glob('*.json')):              # 第三批起插图前先写画面说明
+    put(f, f'{SUB}/scenes/{f.name}')
 for f in sorted((B / 'review').glob('*.md')):
     put(f, f'{SUB}/审读/{f.name}')
 for i, t, out, rel_name, desk_name in rows:

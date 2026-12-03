@@ -1,0 +1,82 @@
+[
+ {
+  "text": "我的家。",
+  "ok": true,
+  "asr": "我的家",
+  "seed": 1234,
+  "same_seed_as_before": false,
+  "asr_same_as_before": null,
+  "len_now": 0.8,
+  "len_before": null
+ },
+ {
+  "text": "我家有三口人。",
+  "ok": true,
+  "asr": "我家有三口人",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.637,
+  "len_before": 1.637
+ },
+ {
+  "text": "爸爸、",
+  "ok": true,
+  "asr": "爸爸",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 0.57,
+  "len_before": 0.57
+ },
+ {
+  "text": "妈妈和我。",
+  "ok": true,
+  "asr": "妈妈和我",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.114,
+  "len_before": 1.114
+ },
+ {
+  "text": "爸爸是老师，",
+  "ok": true,
+  "asr": "爸爸是老师",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.333,
+  "len_before": 1.333
+ },
+ {
+  "text": "妈妈是医生。",
+  "ok": true,
+  "asr": "妈妈是医生",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.52,
+  "len_before": 1.52
+ },
+ {
+  "text": "我是一名学生。",
+  "ok": true,
+  "asr": "我是一名学生",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.57,
+  "len_before": 1.57
+ },
+ {
+  "text": "我们都很高兴。",
+  "ok": true,
+  "asr": "我们都很高兴",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.407,
+  "len_before": 1.407
+ }
+]

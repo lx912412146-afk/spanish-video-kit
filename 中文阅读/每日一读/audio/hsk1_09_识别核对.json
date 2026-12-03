@@ -1,0 +1,62 @@
+[
+ {
+  "text": "我的老师。",
+  "ok": true,
+  "asr": "我的老师",
+  "seed": 1234,
+  "same_seed_as_before": false,
+  "asr_same_as_before": null,
+  "len_now": 1.06,
+  "len_before": null
+ },
+ {
+  "text": "我的老师姓王。",
+  "ok": true,
+  "asr": "我的老师姓王",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.54,
+  "len_before": 1.54
+ },
+ {
+  "text": "他是中国人。",
+  "ok": true,
+  "asr": "他是中国人",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.35,
+  "len_before": 1.35
+ },
+ {
+  "text": "他教我们学习中文。",
+  "ok": true,
+  "asr": "他教我们学习中文",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.999,
+  "len_before": 1.999
+ },
+ {
+  "text": "他的中文很好。",
+  "ok": true,
+  "asr": "他的中文很好",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.52,
+  "len_before": 1.52
+ },
+ {
+  "text": "我们都喜欢他。",
+  "ok": true,
+  "asr": "我们都喜欢他",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.56,
+  "len_before": 1.56
+ }
+]

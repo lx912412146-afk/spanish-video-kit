@@ -1,0 +1,270 @@
+{
+ "voice": "qwen3_M1F5_25_slow",
+ "file": "daily_a2_22.mp3",
+ "duration": 58.642,
+ "sentence_pause": 1.0,
+ "loudness": {
+  "integrated_lufs": -16.48,
+  "sentence_max_dev_lu": 0.29,
+  "short_term_std_lu": 0.97,
+  "short_term_std_full_lu": 0.97,
+  "peak_dbfs": -1.86,
+  "buzz_hz": 15000.0,
+  "buzz_db": 5.3,
+  "comb_db": -0.36
+ },
+ "voice_cfg": {
+  "label": "Qwen3-TTS 1.7B 克隆音色 M1F5_25，0.8 倍速、音高 +1 半音（2026-10-18 用户要求：语速慢到 0.8 倍、声音稍微高一些；合成后用 soxr 重采样 + ffmpeg atempo 处理，原始合成和 qwen3_M1F5_25 共用缓存；逗号停顿保持 0.28 秒、慢速电平改为 0.75 秒窗 ±6 dB：放慢后短时响度波动在 es02 上从 1.06 降到 0.95 LU（上限 1.0））。2026-11-10 分级阅读第二批：leveler_ladder 末尾加 0.4 秒 ±10 dB、0.3 秒 ±12 dB 两档（a2_18 加了一句以后，前三档的短时响度波动是 1.01–1.06 LU，0.4 秒 ±10 dB 降到 0.96 LU）；只有前面各档都不过才会用到，已通过的篇目结果不变",
+  "engine": "worker",
+  "python": "self",
+  "script": "qwen3tts.py",
+  "mode": "clone",
+  "model_dir": "西班牙语/models/qwen3-base",
+  "language": "spanish",
+  "seed": 1234,
+  "num_threads": 4,
+  "dtype": "float32",
+  "ref_audio": "西班牙语/配音选型/参考音色/M1F5_25.wav",
+  "lead_in": 0.5,
+  "sentence_pause": 1.0,
+  "tail": 1.2,
+  "clause_pause": 0.28,
+  "lufs": -16.0,
+  "kbps": 128,
+  "debuzz": [],
+  "tempo": 0.8,
+  "pitch_cents": 100,
+  "leveler_win": 0.5,
+  "leveler_rng": 8.0,
+  "safe_short_term": 0.97,
+  "leveler_ladder": [
+   [
+    0.75,
+    8.0
+   ],
+   [
+    0.5,
+    8.0
+   ],
+   [
+    0.4,
+    10.0
+   ],
+   [
+    0.3,
+    12.0
+   ]
+  ]
+ },
+ "sentences": [
+  {
+   "k": 1,
+   "para": 1,
+   "start": 0.5,
+   "end": 2.53,
+   "parts": [
+    [
+     0.5,
+     2.53
+    ]
+   ],
+   "segments": [
+    "Una excursión en barco."
+   ],
+   "text": "Una excursión en barco.",
+   "read": "Una excursión en barco."
+  },
+  {
+   "k": 2,
+   "para": 2,
+   "start": 3.53,
+   "end": 8.37,
+   "parts": [
+    [
+     3.53,
+     8.37
+    ]
+   ],
+   "segments": [
+    "El sábado pasado hice una excursión en barco con mi amigo Raúl."
+   ],
+   "text": "El sábado pasado hice una excursión en barco con mi amigo Raúl.",
+   "read": "El sábado pasado hice una excursión en barco con mi amigo Raúl."
+  },
+  {
+   "k": 3,
+   "para": 2,
+   "start": 9.37,
+   "end": 12.66,
+   "parts": [
+    [
+     9.37,
+     12.66
+    ]
+   ],
+   "segments": [
+    "Salimos muy temprano de un pequeño puerto."
+   ],
+   "text": "Salimos muy temprano de un pequeño puerto.",
+   "read": "Salimos muy temprano de un pequeño puerto."
+  },
+  {
+   "k": 4,
+   "para": 2,
+   "start": 13.66,
+   "end": 17.611,
+   "parts": [
+    [
+     13.66,
+     16.111
+    ],
+    [
+     16.391,
+     17.611
+    ]
+   ],
+   "segments": [
+    "El barco era blanco y pequeño,",
+    "pero muy cómodo."
+   ],
+   "text": "El barco era blanco y pequeño, pero muy cómodo.",
+   "read": "El barco era blanco y pequeño, pero muy cómodo."
+  },
+  {
+   "k": 5,
+   "para": 2,
+   "start": 18.611,
+   "end": 22.331,
+   "parts": [
+    [
+     18.611,
+     22.331
+    ]
+   ],
+   "segments": [
+    "En un lado del barco colgaba un salvavidas naranja."
+   ],
+   "text": "En un lado del barco colgaba un salvavidas naranja.",
+   "read": "En un lado del barco colgaba un salvavidas naranja."
+  },
+  {
+   "k": 6,
+   "para": 2,
+   "start": 23.331,
+   "end": 27.307,
+   "parts": [
+    [
+     23.331,
+     27.307
+    ]
+   ],
+   "segments": [
+    "El capitán nos dijo que el mar estaba muy tranquilo aquel día."
+   ],
+   "text": "El capitán nos dijo que el mar estaba muy tranquilo aquel día.",
+   "read": "El capitán nos dijo que el mar estaba muy tranquilo aquel día."
+  },
+  {
+   "k": 7,
+   "para": 3,
+   "start": 28.307,
+   "end": 32.647,
+   "parts": [
+    [
+     28.307,
+     32.647
+    ]
+   ],
+   "segments": [
+    "Navegamos despacio por una bahía de agua verde y transparente."
+   ],
+   "text": "Navegamos despacio por una bahía de agua verde y transparente.",
+   "read": "Navegamos despacio por una bahía de agua verde y transparente."
+  },
+  {
+   "k": 8,
+   "para": 3,
+   "start": 33.647,
+   "end": 37.537,
+   "parts": [
+    [
+     33.647,
+     37.537
+    ]
+   ],
+   "segments": [
+    "Al fondo se veía la costa con un acantilado muy alto."
+   ],
+   "text": "Al fondo se veía la costa con un acantilado muy alto.",
+   "read": "Al fondo se veía la costa con un acantilado muy alto."
+  },
+  {
+   "k": 9,
+   "para": 3,
+   "start": 38.537,
+   "end": 42.657,
+   "parts": [
+    [
+     38.537,
+     42.657
+    ]
+   ],
+   "segments": [
+    "El viento era suave y el sol brillaba sobre el agua."
+   ],
+   "text": "El viento era suave y el sol brillaba sobre el agua.",
+   "read": "El viento era suave y el sol brillaba sobre el agua."
+  },
+  {
+   "k": 10,
+   "para": 3,
+   "start": 43.657,
+   "end": 48.387,
+   "parts": [
+    [
+     43.657,
+     48.387
+    ]
+   ],
+   "segments": [
+    "Raúl sacaba fotos sin parar y yo miraba el paisaje en silencio."
+   ],
+   "text": "Raúl sacaba fotos sin parar y yo miraba el paisaje en silencio.",
+   "read": "Raúl sacaba fotos sin parar y yo miraba el paisaje en silencio."
+  },
+  {
+   "k": 11,
+   "para": 3,
+   "start": 49.387,
+   "end": 52.202,
+   "parts": [
+    [
+     49.387,
+     52.202
+    ]
+   ],
+   "segments": [
+    "En ese momento me sentí lejos de todo."
+   ],
+   "text": "En ese momento me sentí lejos de todo.",
+   "read": "En ese momento me sentí lejos de todo."
+  },
+  {
+   "k": 12,
+   "para": 3,
+   "start": 53.202,
+   "end": 57.442,
+   "parts": [
+    [
+     53.202,
+     57.442
+    ]
+   ],
+   "segments": [
+    "Por la tarde volvimos al puerto sin ganas de bajar del barco."
+   ],
+   "text": "Por la tarde volvimos al puerto sin ganas de bajar del barco.",
+   "read": "Por la tarde volvimos al puerto sin ganas de bajar del barco."
+  }
+ ]
+}

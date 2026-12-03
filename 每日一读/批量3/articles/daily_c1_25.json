@@ -1,0 +1,126 @@
+{
+ "id": "daily_c1_25",
+ "level": "C1",
+ "no": 25,
+ "title_es": "El oficio de enseñar",
+ "title_zh": "教书这门手艺",
+ "slogan": "每日一读 积少成多",
+ "voice": "qwen3_M1F5_25",
+ "_说明": "西班牙语每日一读 C1 第 25 篇。原创短文。主要语法：代词式动词（se marcha、me encuentro con），al + 原形（al ordenar），no es…ni…sino… 对照，a fuerza de + 原形，无先行词关系从句（Quien enseña），volverse + 形容词，将来时（se llenará、entraré），tan…como 比较。8 句，138 词。第一人称叙述者是男性教师（tan nervioso）。特别判断：第 4 句 No lleva firma 的主语是苹果；原为 Nadie la ha firmado，la ha 两个 a 会并音，听成 Nadie ha firmado 也合语法，所以改写；pero 后加主语 yo（pero yo entiendo），免得识别按第三人称补全成 entiende。第 2 句不写 Por la ventana entra una luz…，entra una 元音相连容易吞掉 una，改为 Desde la ventana, la luz de la tarde alarga…。第 6 句 programa 指“教学大纲”；第 7 句 su 和 él 都指上句的 quien enseña。全篇没有名词列举，no_pause_commas 为 {}。oficio 第二批 c1_18 已收过，但它是本篇标题的核心词，仍收在最前；enseñar 太基础，没有收。插图里空白的黑板、讲桌上的几本书和一个苹果、一排课桌和窗外的光对应第 1—3 句。 统稿改动：contagiar 在这里是正面的“感染（别人）”，译文和释义由“传染”改为“感染”。",
+ "no_pause_commas": {},
+ "vocab": [
+  [
+   "oficio",
+   "手艺",
+   "oficio"
+  ],
+  [
+   "marcharse",
+   "离开",
+   "se marcha"
+  ],
+  [
+   "a solas",
+   "独自",
+   "a solas"
+  ],
+  [
+   "alargar",
+   "拉长",
+   "alarga"
+  ],
+  [
+   "pupitre",
+   "课桌",
+   "pupitre"
+  ],
+  [
+   "pizarra",
+   "黑板",
+   "pizarra"
+  ],
+  [
+   "encontrarse con",
+   "偶然发现",
+   "me encuentro con"
+  ],
+  [
+   "firma",
+   "署名",
+   "firma"
+  ],
+  [
+   "hoy por hoy",
+   "如今",
+   "Hoy por hoy"
+  ],
+  [
+   "a fuerza de",
+   "靠反复",
+   "a fuerza de"
+  ],
+  [
+   "equivocarse",
+   "犯错",
+   "equivocarse"
+  ],
+  [
+   "contagiar",
+   "感染",
+   "contagia"
+  ],
+  [
+   "figurar",
+   "列入",
+   "figura"
+  ],
+  [
+   "volverse",
+   "变得",
+   "volverse"
+  ],
+  [
+   "prescindible",
+   "可有可无的",
+   "prescindible"
+  ]
+ ],
+ "paras": [
+  [
+   {
+    "es": "Cuando el último alumno se marcha, me quedo un rato a solas en el aula vacía.",
+    "zh": "最后一个学生离开后，我会独自在空荡荡的教室里待上一会儿。"
+   },
+   {
+    "es": "Desde la ventana, la luz de la tarde alarga sobre el suelo la sombra de cada pupitre.",
+    "zh": "午后的阳光从窗口照进来，把每张课桌的影子拉长在地上。"
+   },
+   {
+    "es": "Borro la pizarra y, al ordenar los libros de mi mesa, me encuentro con una manzana roja.",
+    "zh": "我擦净黑板，整理讲桌上的书时，发现了一个红苹果。"
+   },
+   {
+    "es": "No lleva firma, pero yo entiendo el mensaje.",
+    "zh": "苹果上没有署名，但我明白其中的心意。"
+   }
+  ],
+  [
+   {
+    "es": "Hoy por hoy, creo que enseñar no es un arte ni una ciencia, sino un oficio que se aprende a fuerza de equivocarse.",
+    "zh": "如今我认为，教书既不是艺术，也不是科学，而是一门要靠一次次犯错才能学会的手艺。"
+   },
+   {
+    "es": "Quien enseña no transmite solo un saber: contagia una manera de hacerse preguntas que no figura en ningún programa.",
+    "zh": "教书的人传授的不只是知识：他还用一种自我追问的方式感染学生，而这是任何教学大纲里都没有的。"
+   },
+   {
+    "es": "Paradójicamente, su mayor logro es volverse prescindible: cuando un alumno aprende a pensar sin él, la tarea está cumplida.",
+    "zh": "吊诡的是，教书人最大的成就是让自己变得可有可无：当学生不靠他也能独立思考时，任务便完成了。"
+   },
+   {
+    "es": "Mañana la pizarra se llenará de nuevo, y yo entraré en el aula tan nervioso como el primer día.",
+    "zh": "明天黑板又会被写满，而我走进教室时，仍会像第一天那样紧张。"
+   }
+  ]
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "file": "hsk1_15.mp3",
+ "duration": 18.206,
+ "tempo": 0.75,
+ "tempo_before": 0.75,
+ "sentence_pause": 1.0,
+ "title_read": "今天星期几？",
+ "loudness": {
+  "integrated_lufs": -16.44,
+  "sentence_max_dev_lu": 0.71,
+  "short_term_std_lu": 0.75,
+  "short_term_std_full_lu": 0.74,
+  "peak_dbfs": -2.42,
+  "buzz_hz": 3737.5,
+  "buzz_db": 6.0,
+  "comb_db": -0.41
+ },
+ "voice_cfg": {
+  "label": "Qwen3-TTS 克隆 ref_zh.wav（中文女声），0.75 倍速",
+  "engine": "worker",
+  "python": "self",
+  "script": "qwen3tts.py",
+  "mode": "clone",
+  "model_dir": "西班牙语/models/qwen3-base",
+  "language": "chinese",
+  "seed": 1234,
+  "num_threads": 4,
+  "dtype": "float32",
+  "ref_audio": "教学视频/第一册第1课/build/ref_zh.wav",
+  "ref_text": "同学们好，欢迎来到西班牙语课堂。今天我们一起学习发音、语法和课文，请大家跟着我认真练习。",
+  "lead_in": 0.5,
+  "sentence_pause": 0.8,
+  "tail": 1.2,
+  "clause_pause": 0.35,
+  "lufs": -16.0,
+  "kbps": 128,
+  "debuzz": [],
+  "max_s_per_char": 0.4,
+  "tempo": 0.75,
+  "pitch_cents": 0
+ },
+ "sentences": [
+  {
+   "k": 1,
+   "para": 0,
+   "start": 0.5,
+   "end": 1.729,
+   "parts": [
+    [
+     0.5,
+     1.729
+    ]
+   ],
+   "segments": [
+    "今天星期几？"
+   ],
+   "text": "今天星期几？",
+   "read": "今天星期几？",
+   "asr_final": "今天星期几"
+  },
+  {
+   "k": 2,
+   "para": 1,
+   "start": 2.729,
+   "end": 4.099,
+   "parts": [
+    [
+     2.729,
+     4.099
+    ]
+   ],
+   "segments": [
+    "今天星期三。"
+   ],
+   "text": "今天星期三。",
+   "read": "今天星期三。",
+   "asr_final": "今天星期三"
+  },
+  {
+   "k": 3,
+   "para": 1,
+   "start": 5.099,
+   "end": 7.629,
+   "parts": [
+    [
+     5.099,
+     7.629
+    ]
+   ],
+   "segments": [
+    "上午我有两节中文课。"
+   ],
+   "text": "上午我有两节中文课。",
+   "read": "上午我有两节中文课。",
+   "asr_final": "上午我有两节中文课"
+  },
+  {
+   "k": 4,
+   "para": 1,
+   "start": 8.629,
+   "end": 11.219,
+   "parts": [
+    [
+     8.629,
+     10.019
+    ],
+    [
+     10.369,
+     11.219
+    ]
+   ],
+   "segments": [
+    "下午没有课，",
+    "我回家。"
+   ],
+   "text": "下午没有课，我回家。",
+   "read": "下午没有课，我回家。",
+   "asr_final": "下午没有课我回家"
+  },
+  {
+   "k": 5,
+   "para": 1,
+   "start": 12.219,
+   "end": 14.309,
+   "parts": [
+    [
+     12.219,
+     14.309
+    ]
+   ],
+   "segments": [
+    "我想和朋友去喝茶。"
+   ],
+   "text": "我想和朋友去喝茶。",
+   "read": "我想和朋友去喝茶。",
+   "asr_final": "我想和朋友去喝茶"
+  },
+  {
+   "k": 6,
+   "para": 1,
+   "start": 15.309,
+   "end": 17.006,
+   "parts": [
+    [
+     15.309,
+     17.006
+    ]
+   ],
+   "segments": [
+    "我们晚上八点见。"
+   ],
+   "text": "我们晚上八点见。",
+   "read": "我们晚上八点见。",
+   "asr_final": "我们晚上八点见"
+  }
+ ]
+}

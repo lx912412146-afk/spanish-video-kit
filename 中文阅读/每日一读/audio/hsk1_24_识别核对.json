@@ -1,0 +1,72 @@
+[
+ {
+  "text": "我去商店。",
+  "ok": true,
+  "asr": "我去商店",
+  "seed": 1234,
+  "same_seed_as_before": false,
+  "asr_same_as_before": null,
+  "len_now": 1.15,
+  "len_before": null
+ },
+ {
+  "text": "下午我和姐姐去商店。",
+  "ok": true,
+  "asr": "下午我和姐姐去商店",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 2.45,
+  "len_before": 2.45
+ },
+ {
+  "text": "姐姐想买一个杯子。",
+  "ok": true,
+  "asr": "姐姐想买一个杯子",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.82,
+  "len_before": 1.82
+ },
+ {
+  "text": "我想买一本书。",
+  "ok": true,
+  "asr": "我想买一本书",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.55,
+  "len_before": 1.55
+ },
+ {
+  "text": "这个商店很大，",
+  "ok": true,
+  "asr": "这个商店很大",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.47,
+  "len_before": 1.47
+ },
+ {
+  "text": "东西很多。",
+  "ok": true,
+  "asr": "东西很多",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.25,
+  "len_before": 1.25
+ },
+ {
+  "text": "我们买好东西就回家。",
+  "ok": true,
+  "asr": "我们买好东西就回家",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 2.13,
+  "len_before": 2.13
+ }
+]

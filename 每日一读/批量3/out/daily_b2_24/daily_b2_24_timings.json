@@ -1,0 +1,271 @@
+{
+ "voice": "qwen3_M1F5_25",
+ "file": "daily_b2_24.mp3",
+ "duration": 57.72,
+ "sentence_pause": 1.0,
+ "loudness": {
+  "integrated_lufs": -16.48,
+  "sentence_max_dev_lu": 0.49,
+  "short_term_std_lu": 0.93,
+  "short_term_std_full_lu": 0.93,
+  "peak_dbfs": -1.73,
+  "buzz_hz": 13500.0,
+  "buzz_db": 4.9,
+  "comb_db": -0.17
+ },
+ "voice_cfg": {
+  "label": "Qwen3-TTS 1.7B（克隆合成音色 Supertonic 3 M1+F5 0.25：更细、稍高的西语男声；真人感最强，2026-10-15 自然度机测 4.26，Supertonic 约 3.4）。2026-11-10 分级阅读第二批（原速）：加 safe_short_term 0.97 和 leveler_ladder，短时响度波动超过安全线时只对这一篇依次加强慢速电平再试（同 qwen3_M1F5_25_slow；默认一档 1.0 秒 ±4 dB 不变，已通过的篇目结果不变）。2026-11-24 每日一读第二批：leveler_ladder 末尾也加 0.4 秒 ±10 dB、0.3 秒 ±12 dB 两档（同 qwen3_M1F5_25_slow；B1-16 在句间 0.8 秒、前四档的短时响度波动是 1.11—1.00 LU）；只有前面各档都不过才会用到，已通过的篇目结果不变",
+  "engine": "worker",
+  "python": "self",
+  "script": "qwen3tts.py",
+  "mode": "clone",
+  "model_dir": "西班牙语/models/qwen3-base",
+  "language": "spanish",
+  "seed": 1234,
+  "num_threads": 4,
+  "dtype": "float32",
+  "ref_audio": "西班牙语/配音选型/参考音色/M1F5_25.wav",
+  "lead_in": 0.5,
+  "sentence_pause": 1.0,
+  "tail": 1.2,
+  "clause_pause": 0.28,
+  "lufs": -16.0,
+  "kbps": 128,
+  "debuzz": [],
+  "safe_short_term": 0.97,
+  "leveler_ladder": [
+   [
+    0.75,
+    6.0
+   ],
+   [
+    0.75,
+    8.0
+   ],
+   [
+    0.5,
+    8.0
+   ],
+   [
+    0.4,
+    10.0
+   ],
+   [
+    0.3,
+    12.0
+   ]
+  ],
+  "leveler_win": 0.75,
+  "leveler_rng": 6.0
+ },
+ "sentences": [
+  {
+   "k": 1,
+   "para": 1,
+   "start": 0.5,
+   "end": 2.29,
+   "parts": [
+    [
+     0.5,
+     2.29
+    ]
+   ],
+   "segments": [
+    "El estrés de los estudiantes."
+   ],
+   "text": "El estrés de los estudiantes.",
+   "read": "El estrés de los estudiantes."
+  },
+  {
+   "k": 2,
+   "para": 2,
+   "start": 3.29,
+   "end": 8.8,
+   "parts": [
+    [
+     3.29,
+     5.09
+    ],
+    [
+     5.37,
+     8.8
+    ]
+   ],
+   "segments": [
+    "En mi último año de instituto,",
+    "cada noche me esperaba una montaña de libros sobre el escritorio."
+   ],
+   "text": "En mi último año de instituto, cada noche me esperaba una montaña de libros sobre el escritorio.",
+   "read": "En mi último año de instituto, cada noche me esperaba una montaña de libros sobre el escritorio."
+  },
+  {
+   "k": 3,
+   "para": 2,
+   "start": 9.8,
+   "end": 15.57,
+   "parts": [
+    [
+     9.8,
+     13.03
+    ],
+    [
+     13.31,
+     15.57
+    ]
+   ],
+   "segments": [
+    "Mi lámpara no se apagaba nunca antes de medianoche,",
+    "y a mi lado una taza de café se enfriaba."
+   ],
+   "text": "Mi lámpara no se apagaba nunca antes de medianoche, y a mi lado una taza de café se enfriaba.",
+   "read": "Mi lámpara no se apagaba nunca antes de medianoche, y a mi lado una taza de café se enfriaba."
+  },
+  {
+   "k": 4,
+   "para": 2,
+   "start": 16.57,
+   "end": 21.32,
+   "parts": [
+    [
+     16.57,
+     18.54
+    ],
+    [
+     18.82,
+     21.32
+    ]
+   ],
+   "segments": [
+    "Cada vez que miraba el despertador,",
+    "me agobiaba pensar en lo poco que dormiría."
+   ],
+   "text": "Cada vez que miraba el despertador, me agobiaba pensar en lo poco que dormiría.",
+   "read": "Cada vez que miraba el despertador, me agobiaba pensar en lo poco que dormiría."
+  },
+  {
+   "k": 5,
+   "para": 2,
+   "start": 22.32,
+   "end": 28.69,
+   "parts": [
+    [
+     22.32,
+     23.99
+    ],
+    [
+     24.27,
+     25.75
+    ],
+    [
+     26.03,
+     28.69
+    ]
+   ],
+   "segments": [
+    "Estaba convencido de que,",
+    "si no sacaba buena nota,",
+    "mi familia se sentiría defraudada."
+   ],
+   "text": "Estaba convencido de que, si no sacaba buena nota, mi familia se sentiría defraudada.",
+   "read": "Estaba convencido de que, si no sacaba buena nota, mi familia se sentiría defraudada."
+  },
+  {
+   "k": 6,
+   "para": 3,
+   "start": 29.69,
+   "end": 35.55,
+   "parts": [
+    [
+     29.69,
+     31.82
+    ],
+    [
+     32.1,
+     35.55
+    ]
+   ],
+   "segments": [
+    "Hoy sé que mi caso era bastante común:",
+    "muchos estudiantes viven bajo una presión constante."
+   ],
+   "text": "Hoy sé que mi caso era bastante común: muchos estudiantes viven bajo una presión constante.",
+   "read": "Hoy sé que mi caso era bastante común: muchos estudiantes viven bajo una presión constante."
+  },
+  {
+   "k": 7,
+   "para": 3,
+   "start": 36.55,
+   "end": 44.63,
+   "parts": [
+    [
+     36.55,
+     39.21
+    ],
+    [
+     39.49,
+     40.79
+    ],
+    [
+     41.07,
+     42.07
+    ],
+    [
+     42.35,
+     44.63
+    ]
+   ],
+   "segments": [
+    "Un poco de estrés puede ayudar a concentrarse;",
+    "no obstante,",
+    "cuando se prolonga,",
+    "el sueño y la salud se resienten."
+   ],
+   "text": "Un poco de estrés puede ayudar a concentrarse; no obstante, cuando se prolonga, el sueño y la salud se resienten.",
+   "read": "Un poco de estrés puede ayudar a concentrarse; no obstante, cuando se prolonga, el sueño y la salud se resienten."
+  },
+  {
+   "k": 8,
+   "para": 3,
+   "start": 45.63,
+   "end": 50.48,
+   "parts": [
+    [
+     45.63,
+     46.13
+    ],
+    [
+     46.41,
+     50.48
+    ]
+   ],
+   "segments": [
+    "Por eso,",
+    "sería conveniente que la gestión del tiempo también se trabajara en clase."
+   ],
+   "text": "Por eso, sería conveniente que la gestión del tiempo también se trabajara en clase.",
+   "read": "Por eso, sería conveniente que la gestión del tiempo también se trabajara en clase."
+  },
+  {
+   "k": 9,
+   "para": 3,
+   "start": 51.48,
+   "end": 56.52,
+   "parts": [
+    [
+     51.48,
+     52.47
+    ],
+    [
+     52.75,
+     56.52
+    ]
+   ],
+   "segments": [
+    "De hecho,",
+    "me habría venido bien que alguien me recordara que una nota no lo es todo."
+   ],
+   "text": "De hecho, me habría venido bien que alguien me recordara que una nota no lo es todo.",
+   "read": "De hecho, me habría venido bien que alguien me recordara que una nota no lo es todo."
+  }
+ ]
+}

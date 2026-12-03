@@ -1,0 +1,153 @@
+{
+ "file": "hsk1_16.mp3",
+ "duration": 16.252,
+ "tempo": 0.75,
+ "tempo_before": 0.75,
+ "sentence_pause": 1.0,
+ "title_read": "现在几点？",
+ "title_variant": 0,
+ "loudness": {
+  "integrated_lufs": -16.41,
+  "sentence_max_dev_lu": 0.14,
+  "short_term_std_lu": 0.8,
+  "short_term_std_full_lu": 0.77,
+  "peak_dbfs": -1.92,
+  "buzz_hz": 7670.7,
+  "buzz_db": 6.6,
+  "comb_db": 0.26
+ },
+ "voice_cfg": {
+  "label": "Qwen3-TTS 克隆 ref_zh.wav（中文女声），0.75 倍速",
+  "engine": "worker",
+  "python": "self",
+  "script": "qwen3tts.py",
+  "mode": "clone",
+  "model_dir": "西班牙语/models/qwen3-base",
+  "language": "chinese",
+  "seed": 1234,
+  "num_threads": 4,
+  "dtype": "float32",
+  "ref_audio": "教学视频/第一册第1课/build/ref_zh.wav",
+  "ref_text": "同学们好，欢迎来到西班牙语课堂。今天我们一起学习发音、语法和课文，请大家跟着我认真练习。",
+  "lead_in": 0.5,
+  "sentence_pause": 0.8,
+  "tail": 1.2,
+  "clause_pause": 0.35,
+  "lufs": -16.0,
+  "kbps": 128,
+  "debuzz": [],
+  "max_s_per_char": 0.4,
+  "tempo": 0.75,
+  "pitch_cents": 0
+ },
+ "sentences": [
+  {
+   "k": 1,
+   "para": 0,
+   "start": 0.5,
+   "end": 1.66,
+   "parts": [
+    [
+     0.5,
+     1.66
+    ]
+   ],
+   "segments": [
+    "现在几点？"
+   ],
+   "text": "现在几点？",
+   "read": "现在几点？",
+   "asr_final": "现在几点"
+  },
+  {
+   "k": 2,
+   "para": 1,
+   "start": 2.66,
+   "end": 3.82,
+   "parts": [
+    [
+     2.66,
+     3.82
+    ]
+   ],
+   "segments": [
+    "现在几点？"
+   ],
+   "text": "现在几点？",
+   "read": "现在几点？",
+   "asr_final": "现在几点"
+  },
+  {
+   "k": 3,
+   "para": 1,
+   "start": 4.82,
+   "end": 6.43,
+   "parts": [
+    [
+     4.82,
+     6.43
+    ]
+   ],
+   "segments": [
+    "现在九点一刻。"
+   ],
+   "text": "现在九点一刻。",
+   "read": "现在九点一刻。",
+   "asr_final": "现在九点一刻"
+  },
+  {
+   "k": 4,
+   "para": 1,
+   "start": 7.43,
+   "end": 9.623,
+   "parts": [
+    [
+     7.43,
+     9.623
+    ]
+   ],
+   "segments": [
+    "我今天十点去学校。"
+   ],
+   "text": "我今天十点去学校。",
+   "read": "我今天十点去学校。",
+   "asr_final": "我今天十点去学校"
+  },
+  {
+   "k": 5,
+   "para": 1,
+   "start": 10.623,
+   "end": 12.228,
+   "parts": [
+    [
+     10.623,
+     12.228
+    ]
+   ],
+   "segments": [
+    "我还有一个小时。"
+   ],
+   "text": "我还有一个小时。",
+   "read": "我还有一个小时。",
+   "asr_final": "我还有一个小时"
+  },
+  {
+   "k": 6,
+   "para": 1,
+   "start": 13.228,
+   "end": 15.052,
+   "parts": [
+    [
+     13.228,
+     15.052
+    ]
+   ],
+   "segments": [
+    "我可以慢慢吃早饭。"
+   ],
+   "text": "我可以慢慢吃早饭。",
+   "read": "我可以慢慢吃早饭。",
+   "asr_final": "我可以慢慢吃早饭"
+  }
+ ]
+}

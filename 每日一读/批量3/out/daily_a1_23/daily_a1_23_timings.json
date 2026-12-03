@@ -1,0 +1,297 @@
+{
+ "voice": "qwen3_M1F5_25_slow",
+ "file": "daily_a1_23.mp3",
+ "duration": 62.975,
+ "sentence_pause": 1.0,
+ "loudness": {
+  "integrated_lufs": -16.5,
+  "sentence_max_dev_lu": 0.76,
+  "short_term_std_lu": 0.95,
+  "short_term_std_full_lu": 0.96,
+  "peak_dbfs": -1.64,
+  "buzz_hz": 7806.9,
+  "buzz_db": 4.2,
+  "comb_db": -0.09
+ },
+ "voice_cfg": {
+  "label": "Qwen3-TTS 1.7B 克隆音色 M1F5_25，0.8 倍速、音高 +1 半音（2026-10-18 用户要求：语速慢到 0.8 倍、声音稍微高一些；合成后用 soxr 重采样 + ffmpeg atempo 处理，原始合成和 qwen3_M1F5_25 共用缓存；逗号停顿保持 0.28 秒、慢速电平改为 0.75 秒窗 ±6 dB：放慢后短时响度波动在 es02 上从 1.06 降到 0.95 LU（上限 1.0））。2026-11-10 分级阅读第二批：leveler_ladder 末尾加 0.4 秒 ±10 dB、0.3 秒 ±12 dB 两档（a2_18 加了一句以后，前三档的短时响度波动是 1.01–1.06 LU，0.4 秒 ±10 dB 降到 0.96 LU）；只有前面各档都不过才会用到，已通过的篇目结果不变",
+  "engine": "worker",
+  "python": "self",
+  "script": "qwen3tts.py",
+  "mode": "clone",
+  "model_dir": "西班牙语/models/qwen3-base",
+  "language": "spanish",
+  "seed": 1234,
+  "num_threads": 4,
+  "dtype": "float32",
+  "ref_audio": "西班牙语/配音选型/参考音色/M1F5_25.wav",
+  "lead_in": 0.5,
+  "sentence_pause": 1.0,
+  "tail": 1.2,
+  "clause_pause": 0.28,
+  "lufs": -16.0,
+  "kbps": 128,
+  "debuzz": [],
+  "tempo": 0.8,
+  "pitch_cents": 100,
+  "leveler_win": 0.5,
+  "leveler_rng": 8.0,
+  "safe_short_term": 0.97,
+  "leveler_ladder": [
+   [
+    0.75,
+    8.0
+   ],
+   [
+    0.5,
+    8.0
+   ],
+   [
+    0.4,
+    10.0
+   ],
+   [
+    0.3,
+    12.0
+   ]
+  ]
+ },
+ "sentences": [
+  {
+   "k": 1,
+   "para": 1,
+   "start": 0.5,
+   "end": 1.707,
+   "parts": [
+    [
+     0.5,
+     1.707
+    ]
+   ],
+   "segments": [
+    "La heladería."
+   ],
+   "text": "La heladería.",
+   "read": "La heladería."
+  },
+  {
+   "k": 2,
+   "para": 2,
+   "start": 2.707,
+   "end": 6.03,
+   "parts": [
+    [
+     2.707,
+     6.03
+    ]
+   ],
+   "segments": [
+    "Al lado de mi casa hay una heladería pequeña."
+   ],
+   "text": "Al lado de mi casa hay una heladería pequeña.",
+   "read": "Al lado de mi casa hay una heladería pequeña."
+  },
+  {
+   "k": 3,
+   "para": 2,
+   "start": 7.03,
+   "end": 13.305,
+   "parts": [
+    [
+     7.03,
+     13.305
+    ]
+   ],
+   "segments": [
+    "En el mostrador de cristal hay cajas de helado amarillo, rosa, verde y marrón."
+   ],
+   "text": "En el mostrador de cristal hay cajas de helado amarillo, rosa, verde y marrón.",
+   "read": "En el mostrador de cristal hay cajas de helado amarillo, rosa, verde y marrón."
+  },
+  {
+   "k": 4,
+   "para": 2,
+   "start": 14.305,
+   "end": 18.143,
+   "parts": [
+    [
+     14.305,
+     18.143
+    ]
+   ],
+   "segments": [
+    "Sobre el mostrador hay una pila de cucuruchos de galleta."
+   ],
+   "text": "Sobre el mostrador hay una pila de cucuruchos de galleta.",
+   "read": "Sobre el mostrador hay una pila de cucuruchos de galleta."
+  },
+  {
+   "k": 5,
+   "para": 2,
+   "start": 19.143,
+   "end": 23.803,
+   "parts": [
+    [
+     19.143,
+     23.803
+    ]
+   ],
+   "segments": [
+    "Fuera hay una mesa pequeña y redonda con dos sillas al lado."
+   ],
+   "text": "Fuera hay una mesa pequeña y redonda con dos sillas al lado.",
+   "read": "Fuera hay una mesa pequeña y redonda con dos sillas al lado."
+  },
+  {
+   "k": 6,
+   "para": 2,
+   "start": 24.803,
+   "end": 29.393,
+   "parts": [
+    [
+     24.803,
+     29.393
+    ]
+   ],
+   "segments": [
+    "El heladero se llama Fernando y hace el helado cada mañana."
+   ],
+   "text": "El heladero se llama Fernando y hace el helado cada mañana.",
+   "read": "El heladero se llama Fernando y hace el helado cada mañana."
+  },
+  {
+   "k": 7,
+   "para": 3,
+   "start": 30.393,
+   "end": 33.16,
+   "parts": [
+    [
+     30.393,
+     33.16
+    ]
+   ],
+   "segments": [
+    "Cada sábado voy allí con mi hermana Clara."
+   ],
+   "text": "Cada sábado voy allí con mi hermana Clara.",
+   "read": "Cada sábado voy allí con mi hermana Clara."
+  },
+  {
+   "k": 8,
+   "para": 3,
+   "start": 34.16,
+   "end": 38.4,
+   "parts": [
+    [
+     34.16,
+     35.48
+    ],
+    [
+     35.76,
+     38.4
+    ]
+   ],
+   "segments": [
+    "Antes de elegir,",
+    "Fernando nos deja probar un poco."
+   ],
+   "text": "Antes de elegir, Fernando nos deja probar un poco.",
+   "read": "Antes de elegir, Fernando nos deja probar un poco."
+  },
+  {
+   "k": 9,
+   "para": 3,
+   "start": 39.4,
+   "end": 42.26,
+   "parts": [
+    [
+     39.4,
+     42.26
+    ]
+   ],
+   "segments": [
+    "Clara siempre pide un cucurucho de fresa."
+   ],
+   "text": "Clara siempre pide un cucurucho de fresa.",
+   "read": "Clara siempre pide un cucurucho de fresa."
+  },
+  {
+   "k": 10,
+   "para": 3,
+   "start": 43.26,
+   "end": 46.57,
+   "parts": [
+    [
+     43.26,
+     46.57
+    ]
+   ],
+   "segments": [
+    "Yo prefiero una tarrina de chocolate y limón."
+   ],
+   "text": "Yo prefiero una tarrina de chocolate y limón.",
+   "read": "Yo prefiero una tarrina de chocolate y limón."
+  },
+  {
+   "k": 11,
+   "para": 3,
+   "start": 47.57,
+   "end": 51.0,
+   "parts": [
+    [
+     47.57,
+     51.0
+    ]
+   ],
+   "segments": [
+    "Después nos sentamos a la mesa redonda de fuera."
+   ],
+   "text": "Después nos sentamos a la mesa redonda de fuera.",
+   "read": "Después nos sentamos a la mesa redonda de fuera."
+  },
+  {
+   "k": 12,
+   "para": 3,
+   "start": 52.0,
+   "end": 57.155,
+   "parts": [
+    [
+     52.0,
+     54.805
+    ],
+    [
+     55.085,
+     57.155
+    ]
+   ],
+   "segments": [
+    "Hace calor y tenemos que comer rápido,",
+    "porque el helado se derrite."
+   ],
+   "text": "Hace calor y tenemos que comer rápido, porque el helado se derrite.",
+   "read": "Hace calor y tenemos que comer rápido, porque el helado se derrite."
+  },
+  {
+   "k": 13,
+   "para": 3,
+   "start": 58.155,
+   "end": 61.775,
+   "parts": [
+    [
+     58.155,
+     58.895
+    ],
+    [
+     59.175,
+     61.775
+    ]
+   ],
+   "segments": [
+    "Para mí,",
+    "es el momento más dulce de la semana."
+   ],
+   "text": "Para mí, es el momento más dulce de la semana.",
+   "read": "Para mí, es el momento más dulce de la semana."
+  }
+ ]
+}

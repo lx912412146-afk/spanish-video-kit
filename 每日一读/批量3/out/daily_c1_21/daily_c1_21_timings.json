@@ -1,0 +1,249 @@
+{
+ "voice": "qwen3_M1F5_25",
+ "file": "daily_c1_21.mp3",
+ "duration": 59.45,
+ "sentence_pause": 1.0,
+ "loudness": {
+  "integrated_lufs": -16.5,
+  "sentence_max_dev_lu": 0.66,
+  "short_term_std_lu": 0.95,
+  "short_term_std_full_lu": 0.99,
+  "peak_dbfs": -1.7,
+  "buzz_hz": 10641.4,
+  "buzz_db": 5.3,
+  "comb_db": 0.29
+ },
+ "voice_cfg": {
+  "label": "Qwen3-TTS 1.7B（克隆合成音色 Supertonic 3 M1+F5 0.25：更细、稍高的西语男声；真人感最强，2026-10-15 自然度机测 4.26，Supertonic 约 3.4）。2026-11-10 分级阅读第二批（原速）：加 safe_short_term 0.97 和 leveler_ladder，短时响度波动超过安全线时只对这一篇依次加强慢速电平再试（同 qwen3_M1F5_25_slow；默认一档 1.0 秒 ±4 dB 不变，已通过的篇目结果不变）。2026-11-24 每日一读第二批：leveler_ladder 末尾也加 0.4 秒 ±10 dB、0.3 秒 ±12 dB 两档（同 qwen3_M1F5_25_slow；B1-16 在句间 0.8 秒、前四档的短时响度波动是 1.11—1.00 LU）；只有前面各档都不过才会用到，已通过的篇目结果不变",
+  "engine": "worker",
+  "python": "self",
+  "script": "qwen3tts.py",
+  "mode": "clone",
+  "model_dir": "西班牙语/models/qwen3-base",
+  "language": "spanish",
+  "seed": 1234,
+  "num_threads": 4,
+  "dtype": "float32",
+  "ref_audio": "西班牙语/配音选型/参考音色/M1F5_25.wav",
+  "lead_in": 0.5,
+  "sentence_pause": 1.0,
+  "tail": 1.2,
+  "clause_pause": 0.28,
+  "lufs": -16.0,
+  "kbps": 128,
+  "debuzz": [],
+  "safe_short_term": 0.97,
+  "leveler_ladder": [
+   [
+    0.75,
+    6.0
+   ],
+   [
+    0.75,
+    8.0
+   ],
+   [
+    0.5,
+    8.0
+   ],
+   [
+    0.4,
+    10.0
+   ],
+   [
+    0.3,
+    12.0
+   ]
+  ],
+  "leveler_win": 0.5,
+  "leveler_rng": 8.0
+ },
+ "sentences": [
+  {
+   "k": 1,
+   "para": 1,
+   "start": 0.5,
+   "end": 1.78,
+   "parts": [
+    [
+     0.5,
+     1.78
+    ]
+   ],
+   "segments": [
+    "La hospitalidad."
+   ],
+   "text": "La hospitalidad.",
+   "read": "La hospitalidad."
+  },
+  {
+   "k": 2,
+   "para": 2,
+   "start": 2.78,
+   "end": 8.5,
+   "parts": [
+    [
+     2.78,
+     4.77
+    ],
+    [
+     5.05,
+     8.5
+    ]
+   ],
+   "segments": [
+    "He dejado abierta la puerta de casa,",
+    "y desde el recibidor una luz dorada se derrama sobre el umbral."
+   ],
+   "text": "He dejado abierta la puerta de casa, y desde el recibidor una luz dorada se derrama sobre el umbral.",
+   "read": "He dejado abierta la puerta de casa, y desde el recibidor una luz dorada se derrama sobre el umbral."
+  },
+  {
+   "k": 3,
+   "para": 2,
+   "start": 9.5,
+   "end": 16.6,
+   "parts": [
+    [
+     9.5,
+     12.16
+    ],
+    [
+     12.44,
+     16.6
+    ]
+   ],
+   "segments": [
+    "Al fondo espera la mesa puesta para la cena,",
+    "con el mantel blanco, la vajilla de los domingos y una jarra de agua."
+   ],
+   "text": "Al fondo espera la mesa puesta para la cena, con el mantel blanco, la vajilla de los domingos y una jarra de agua.",
+   "read": "Al fondo espera la mesa puesta para la cena, con el mantel blanco, la vajilla de los domingos y una jarra de agua."
+  },
+  {
+   "k": 4,
+   "para": 2,
+   "start": 17.6,
+   "end": 23.88,
+   "parts": [
+    [
+     17.6,
+     18.68
+    ],
+    [
+     18.96,
+     23.88
+    ]
+   ],
+   "segments": [
+    "Junto a la entrada,",
+    "una maceta de geranios rojos parece acoger de antemano a quien todavía no ha llegado."
+   ],
+   "text": "Junto a la entrada, una maceta de geranios rojos parece acoger de antemano a quien todavía no ha llegado.",
+   "read": "Junto a la entrada, una maceta de geranios rojos parece acoger de antemano a quien todavía no ha llegado."
+  },
+  {
+   "k": 5,
+   "para": 3,
+   "start": 24.88,
+   "end": 31.75,
+   "parts": [
+    [
+     24.88,
+     26.27
+    ],
+    [
+     26.55,
+     27.36
+    ],
+    [
+     27.64,
+     31.75
+    ]
+   ],
+   "segments": [
+    "No es casual que,",
+    "en latín,",
+    "una misma palabra sirviera para nombrar a quien recibe y a quien llega."
+   ],
+   "text": "No es casual que, en latín, una misma palabra sirviera para nombrar a quien recibe y a quien llega.",
+   "read": "No es casual que, en latín, una misma palabra sirviera para nombrar a quien recibe y a quien llega."
+  },
+  {
+   "k": 6,
+   "para": 3,
+   "start": 32.75,
+   "end": 40.27,
+   "parts": [
+    [
+     32.75,
+     35.39
+    ],
+    [
+     35.67,
+     40.27
+    ]
+   ],
+   "segments": [
+    "La hospitalidad presupone esa reciprocidad:",
+    "hoy abro mi puerta porque mañana podría ser yo quien necesite cobijo bajo un techo ajeno."
+   ],
+   "text": "La hospitalidad presupone esa reciprocidad: hoy abro mi puerta porque mañana podría ser yo quien necesite cobijo bajo un techo ajeno.",
+   "read": "La hospitalidad presupone esa reciprocidad: hoy abro mi puerta porque mañana podría ser yo quien necesite cobijo bajo un techo ajeno."
+  },
+  {
+   "k": 7,
+   "para": 3,
+   "start": 41.27,
+   "end": 50.4,
+   "parts": [
+    [
+     41.27,
+     44.97
+    ],
+    [
+     45.25,
+     48.33
+    ],
+    [
+     48.61,
+     50.4
+    ]
+   ],
+   "segments": [
+    "Recibir bien a alguien no consiste en deslumbrarlo con ostentación,",
+    "sino en hacerle sentir que su presencia es deseada,",
+    "no simplemente tolerada."
+   ],
+   "text": "Recibir bien a alguien no consiste en deslumbrarlo con ostentación, sino en hacerle sentir que su presencia es deseada, no simplemente tolerada.",
+   "read": "Recibir bien a alguien no consiste en deslumbrarlo con ostentación, sino en hacerle sentir que su presencia es deseada, no simplemente tolerada."
+  },
+  {
+   "k": 8,
+   "para": 3,
+   "start": 51.4,
+   "end": 58.25,
+   "parts": [
+    [
+     51.4,
+     52.41
+    ],
+    [
+     52.69,
+     54.97
+    ],
+    [
+     55.25,
+     58.25
+    ]
+   ],
+   "segments": [
+    "Quizá por eso,",
+    "cuando tanto se recela del desconocido,",
+    "una puerta abierta sea un modesto acto de confianza."
+   ],
+   "text": "Quizá por eso, cuando tanto se recela del desconocido, una puerta abierta sea un modesto acto de confianza.",
+   "read": "Quizá por eso, cuando tanto se recela del desconocido, una puerta abierta sea un modesto acto de confianza."
+  }
+ ]
+}

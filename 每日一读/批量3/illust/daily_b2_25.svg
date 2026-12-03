@@ -1,0 +1,198 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 400 260" width="400" height="260">
+  <!-- 原创插图：阳光照进水下，珊瑚礁间游着彩色小鱼，一只海龟游过来（水彩风格，纯 SVG 手绘，无外部素材） -->
+  <defs>
+    <filter id="wc" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="7" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="3.2" xChannelSelector="R" yChannelSelector="G" result="d"/>
+      <feGaussianBlur in="d" stdDeviation="0.35"/>
+    </filter>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="5"/></filter>
+    <filter id="soft2" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="2"/></filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3" result="g"/>
+      <feColorMatrix in="g" type="matrix" values="0 0 0 0 0.45  0 0 0 0 0.38  0 0 0 0 0.3  0 0 0 0.09 0"/>
+    </filter>
+    <filter id="edge" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="5"/></filter>
+    <mask id="fade" maskUnits="userSpaceOnUse" x="0" y="0" width="400" height="260">
+      <rect x="7" y="7" width="386" height="246" rx="4" fill="#fff" filter="url(#edge)"/>
+    </mask>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#eaf5f1"/><stop offset="0.3" stop-color="#d3ebe8"/><stop offset="0.7" stop-color="#b3d9da"/><stop offset="1" stop-color="#a1ced2"/>
+    </linearGradient>
+    <linearGradient id="sand" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e6dcc2"/><stop offset="1" stop-color="#ead9b8"/>
+    </linearGradient>
+    <linearGradient id="ray" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.75"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="shell" cx="0.42" cy="0.38" r="0.7">
+      <stop offset="0" stop-color="#c8bd84"/><stop offset="0.6" stop-color="#a99f68"/><stop offset="1" stop-color="#8c8456"/>
+    </radialGradient>
+    <linearGradient id="rock" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#cdc5a6"/><stop offset="1" stop-color="#bdb393"/>
+    </linearGradient>
+    <radialGradient id="brain" cx="0.4" cy="0.3" r="0.75">
+      <stop offset="0" stop-color="#f2d08c"/><stop offset="1" stop-color="#d9ad62"/>
+    </radialGradient>
+    <radialGradient id="brain2" cx="0.4" cy="0.3" r="0.75">
+      <stop offset="0" stop-color="#cfe0a8"/><stop offset="1" stop-color="#a9c487"/>
+    </radialGradient>
+    <!-- 小鱼（朝左；原点 = 身体中心） -->
+    <path id="fishB" d="M-8,0 C-6,-4.4 0,-5.2 4,-3.4 L9,-6 L8,0 L9,6 L4,3.4 C0,5.2 -6,4.4 -8,0 Z"/>
+    <g id="fishY"><use href="#fishB" fill="#f2cd66"/><path d="M-1,-4.6 L2,-7.4 L3.6,-3.8 Z" fill="#eab64c"/><circle cx="-4.6" cy="-1" r="0.9" fill="#4f4a44"/></g>
+    <g id="fishO"><use href="#fishB" fill="#f19a62"/><path d="M-3.4,-4.2 C-2.4,-1.4 -2.4,1.4 -3.4,4.2 M1.6,-4.4 C2.6,-1.4 2.6,1.4 1.6,4.4" stroke="#fdf3e6" stroke-width="1.6" fill="none"/><circle cx="-5.4" cy="-1" r="0.9" fill="#4f4a44"/></g>
+    <g id="fishBl"><use href="#fishB" fill="#86b6dc"/><path d="M-6,0.6 C-2,2.6 3,2.4 6,0.6" stroke="#bcd9ee" stroke-width="1.2" fill="none"/><circle cx="-4.6" cy="-1" r="0.9" fill="#4f4a44"/></g>
+    <g id="fishP"><use href="#fishB" fill="#ef9fa6"/><path d="M-1,-4.6 L2,-7 L3.4,-3.8 Z" fill="#e4878f"/><circle cx="-4.6" cy="-1" r="0.9" fill="#4f4a44"/></g>
+    <g id="bubble"><circle r="2.2" fill="#f6fbfa" fill-opacity="0.35" stroke="#ffffff" stroke-width="0.6" stroke-opacity="0.8"/></g>
+  </defs>
+
+  <g mask="url(#fade)">
+    <!-- 海水 -->
+    <rect width="400" height="260" fill="url(#sea)"/>
+    <!-- 水面的波光 -->
+    <g filter="url(#soft2)" fill="#ffffff" opacity="0.55">
+      <ellipse cx="280" cy="10" rx="40" ry="2.4"/><ellipse cx="350" cy="16" rx="24" ry="2"/><ellipse cx="220" cy="18" rx="18" ry="1.6"/>
+    </g>
+    <!-- 从水面照下来的阳光 -->
+    <g filter="url(#soft)" opacity="0.55">
+      <polygon points="240,0 268,0 318,200 280,200" fill="url(#ray)"/>
+      <polygon points="300,0 318,0 380,170 356,170" fill="url(#ray)"/>
+      <polygon points="150,0 172,0 222,210 192,210" fill="url(#ray)"/>
+      <polygon points="40,40 60,40 120,220 96,220" fill="url(#ray)" opacity="0.7"/>
+    </g>
+
+    <g filter="url(#wc)">
+      <!-- 远处淡淡的礁石影子 -->
+      <path d="M0,176 C30,160 60,166 90,158 C120,150 150,164 180,160 C220,156 250,166 290,156 C330,148 360,160 400,152 L400,220 L0,220 Z" fill="#a9d0d0" opacity="0.55"/>
+      <!-- 躲在珊瑚后面的小鱼（游进游出） -->
+      <use href="#fishBl" transform="translate(88,166) scale(1.05)"/>
+      <use href="#fishY" transform="translate(216,170) scale(-1,1)"/>
+      <use href="#fishP" transform="translate(304,168) scale(0.95)"/>
+      <!-- 礁石底座 -->
+      <path d="M0,200 C10,184 30,182 48,190 C62,176 94,172 116,186 C132,192 148,182 170,190 C190,184 212,188 228,196 C248,186 270,182 290,190 C308,176 340,174 360,188 C374,192 390,182 400,186 L400,234 L0,234 Z" fill="url(#rock)"/>
+      <path d="M0,222 C30,214 60,220 96,212 C130,206 160,216 196,210 C236,204 270,214 310,206 C346,200 376,212 400,206 L400,234 L0,234 Z" fill="#b6ac8b" opacity="0.6"/>
+      <g stroke="#ada384" stroke-width="0.9" fill="none" opacity="0.7"><path d="M60,196 C70,204 72,212 70,220"/><path d="M180,198 C186,206 186,214 182,222"/><path d="M300,192 C310,200 312,210 308,218"/></g>
+      <g fill="#c9b9a0" opacity="0.7"><ellipse cx="86" cy="206" rx="6" ry="3"/><ellipse cx="270" cy="204" rx="7" ry="3"/><ellipse cx="380" cy="200" rx="5" ry="2.4"/></g>
+      <g fill="#dad2b6" opacity="0.8"><ellipse cx="34" cy="190" rx="12" ry="3"/><ellipse cx="98" cy="182" rx="14" ry="3"/><ellipse cx="236" cy="194" rx="12" ry="2.6"/><ellipse cx="330" cy="182" rx="14" ry="3"/></g>
+      <g fill="#b3aa88" opacity="0.6"><circle cx="70" cy="214" r="2"/><circle cx="150" cy="210" r="1.6"/><circle cx="246" cy="216" r="2"/><circle cx="330" cy="212" r="1.8"/><circle cx="20" cy="220" r="1.6"/><circle cx="380" cy="214" r="1.8"/></g>
+      <!-- 沙底 -->
+      <path d="M0,228 C60,222 120,228 200,224 C280,220 340,228 400,222 L400,260 L0,260 Z" fill="url(#sand)"/>
+      <g stroke="#dccaa6" stroke-width="0.9" fill="none" opacity="0.8"><path d="M30,244 C50,240 70,244 90,240"/><path d="M150,252 C170,248 190,252 210,248"/><path d="M250,240 C270,236 290,240 310,236"/></g>
+
+      <!-- 左边：扇形珊瑚 -->
+      <g>
+        <path d="M44,200 C20,184 14,148 24,120 C36,106 58,104 72,116 C86,136 80,178 52,200 Z" fill="#c9afd2" opacity="0.9"/>
+        <g stroke="#b392bf" stroke-width="1.1" fill="none" opacity="0.9">
+          <path d="M48,200 C40,174 30,144 26,124"/><path d="M48,200 C46,170 44,138 46,112"/><path d="M48,200 C54,172 62,140 70,120"/><path d="M48,200 C50,178 66,154 78,138"/>
+          <path d="M28,138 C40,142 56,138 72,128"/><path d="M26,158 C40,162 58,158 76,148"/><path d="M32,178 C42,180 56,178 66,170"/>
+        </g>
+      </g>
+      <!-- 左边：粉色分枝珊瑚 -->
+      <g stroke-linecap="round" fill="none">
+        <path d="M104,200 C102,182 96,168 86,154 M100,182 C108,168 116,158 126,150 M92,166 C84,160 78,150 76,140 M112,164 C112,154 116,144 118,134 M88,156 C90,146 92,138 90,130" stroke="#ea9682" stroke-width="5.6"/>
+        <path d="M86,154 L84,150 M126,150 L130,147 M76,140 L75,136 M118,134 L119,130 M90,130 L89,126" stroke="#f6b9a6" stroke-width="5"/>
+        <path d="M102,192 C100,180 95,170 88,160" stroke="#f4b0a0" stroke-width="1.6" opacity="0.7"/>
+      </g>
+      <!-- 黄色脑珊瑚 -->
+      <path d="M120,206 C120,180 172,178 174,206 Z" fill="url(#brain)"/>
+      <g stroke="#c9974e" stroke-width="1" fill="none" opacity="0.75"><path d="M126,202 C132,196 138,200 144,194 C150,190 156,196 164,192"/><path d="M130,196 C136,190 142,194 148,188 C154,186 160,190 166,198"/><path d="M124,206 C132,202 140,204 148,200 C156,198 162,202 170,204"/></g>
+      <!-- 白色小分枝珊瑚 -->
+      <g stroke="#f6e3d2" stroke-width="3.6" stroke-linecap="round" fill="none"><path d="M158,184 C156,174 150,166 146,160 M156,176 C162,170 164,164 166,158 M150,168 C148,162 150,156 148,152"/></g>
+
+      <!-- 中间：管状海绵 -->
+      <g>
+        <rect x="178" y="158" width="11" height="44" rx="5.5" fill="#eea36c"/><ellipse cx="183.5" cy="159.5" rx="4" ry="2" fill="#bf6f45"/>
+        <rect x="190" y="140" width="12" height="62" rx="6" fill="#f3b07a"/><ellipse cx="196" cy="141.5" rx="4.4" ry="2.1" fill="#bf6f45"/>
+        <rect x="203" y="166" width="10" height="36" rx="5" fill="#e99a62"/><ellipse cx="208" cy="167.4" rx="3.6" ry="1.8" fill="#bf6f45"/>
+        <path d="M192,148 L192,194" stroke="#f9cfa6" stroke-width="1.6" opacity="0.6"/>
+      </g>
+      <!-- 粉色小圆珊瑚 -->
+      <g fill="#f1a9a0"><circle cx="224" cy="200" r="6.4"/><circle cx="235" cy="198" r="5.4"/><circle cx="229" cy="191" r="5"/><circle cx="242" cy="201" r="4.4"/></g>
+      <g fill="#f7cbc2"><circle cx="222" cy="198" r="1.6"/><circle cx="233" cy="195" r="1.3"/><circle cx="228" cy="189" r="1.2"/></g>
+      <!-- 海草 -->
+      <g stroke="#86b783" stroke-width="2.4" fill="none" stroke-linecap="round">
+        <path d="M14,214 C10,198 18,186 12,170"/><path d="M20,214 C22,200 16,190 22,176"/>
+        <path d="M166,200 C162,186 170,176 164,162"/><path d="M250,204 C246,190 254,180 250,168"/><path d="M256,204 C260,192 254,184 260,174"/>
+        <path d="M388,200 C384,184 392,172 386,158"/><path d="M394,202 C396,190 390,180 396,170"/>
+      </g>
+
+      <!-- 右边：海葵 -->
+      <g>
+        <path d="M262,204 C262,194 288,194 288,204 Z" fill="#e8a0a4"/>
+        <g stroke="#f2b8b8" stroke-width="2.4" fill="none" stroke-linecap="round">
+          <path d="M264,196 C260,188 262,180 258,174"/><path d="M268,195 C266,186 270,178 268,170"/><path d="M274,194 C274,184 278,178 276,168"/><path d="M280,195 C282,186 280,178 284,172"/><path d="M285,197 C289,190 289,182 293,178"/>
+        </g>
+      </g>
+      <!-- 黄色小珊瑚 -->
+      <g fill="#f3d27e"><circle cx="294" cy="202" r="5.4"/><circle cx="302" cy="200" r="4.4"/><circle cx="298" cy="194" r="4"/></g>
+      <!-- 右边：鹿角珊瑚 -->
+      <g stroke-linecap="round" fill="none">
+        <path d="M326,200 C326,184 322,170 312,156 M324,180 C334,170 342,158 344,144 M318,166 C308,162 300,154 298,142 M334,170 C346,168 356,162 362,152 M314,158 C316,148 314,138 318,130" stroke="#f0ae8a" stroke-width="5.4"/>
+        <path d="M312,156 L310,152 M344,144 L345,139 M298,142 L297,137 M362,152 L365,148 M318,130 L319,125" stroke="#f8cbb0" stroke-width="4.8"/>
+      </g>
+      <!-- 右下：绿色脑珊瑚 -->
+      <path d="M344,208 C344,184 398,184 400,208 Z" fill="url(#brain2)"/>
+      <g stroke="#8fae6e" stroke-width="1" fill="none" opacity="0.75"><path d="M350,204 C356,198 362,202 368,196 C374,192 380,198 390,194"/><path d="M354,198 C360,192 366,196 372,190 C378,188 384,192 392,200"/></g>
+
+      <!-- 近处沙上的小珊瑚 -->
+      <g fill="#ef9f8c"><circle cx="40" cy="242" r="5"/><circle cx="48" cy="240" r="4"/><circle cx="44" cy="235" r="3.6"/></g>
+      <g stroke="#93bf8a" stroke-width="2.2" fill="none" stroke-linecap="round"><path d="M352,250 C348,240 354,232 350,224"/><path d="M358,250 C360,242 356,236 360,228"/></g>
+      <g fill="#c9afd2"><circle cx="272" cy="244" r="3.4"/><circle cx="278" cy="243" r="2.6"/></g>
+
+      <!-- 珊瑚上的阳光亮点 -->
+      <g fill="#fffbef" opacity="0.6"><ellipse cx="190" cy="146" rx="2" ry="4"/><ellipse cx="140" cy="186" rx="6" ry="2"/><ellipse cx="44" cy="124" rx="5" ry="2.4"/><ellipse cx="368" cy="190" rx="6" ry="2"/><ellipse cx="320" cy="134" rx="2" ry="3"/></g>
+
+      <!-- 在珊瑚前面游的彩色小鱼 -->
+      <use href="#fishY" transform="translate(66,170) scale(1.1)"/>
+      <use href="#fishO" transform="translate(140,148) scale(1.15)"/>
+      <use href="#fishBl" transform="translate(116,176) scale(-1.05,1.05)"/>
+      <use href="#fishP" transform="translate(168,134)"/>
+      <use href="#fishO" transform="translate(356,176) scale(-1.1,1.1)"/>
+      <use href="#fishY" transform="translate(342,124) scale(0.9)"/>
+      <use href="#fishBl" transform="translate(262,152) scale(0.9)"/>
+
+      <!-- 海龟（朝左游过来） -->
+      <g>
+        <!-- 远侧的鳍 -->
+        <path d="M244,86 C236,74 222,64 206,62 C214,70 224,80 236,92 Z" fill="#aab786"/>
+        <path d="M300,88 C306,80 314,76 320,76 C316,82 310,88 304,92 Z" fill="#aab786"/>
+        <!-- 头和脖子 -->
+        <path d="M232,96 C226,92 220,90 212,92 C204,94 200,100 204,105 C208,110 220,108 232,106 Z" fill="#bfcb9c"/>
+        <ellipse cx="209" cy="97.4" rx="1.6" ry="1.7" fill="#4f4a44"/>
+        <path d="M201,103 C204,104.6 208,104.6 211,103.4" stroke="#8f9a70" stroke-width="0.8" fill="none"/>
+        <g fill="#a3b07f"><circle cx="218" cy="95" r="1.6"/><circle cx="222" cy="101" r="1.4"/><circle cx="214" cy="104" r="1.1"/></g>
+        <!-- 龟壳 -->
+        <ellipse cx="266" cy="100" rx="40" ry="24" fill="url(#shell)" transform="rotate(-6 266 100)"/>
+        <g fill="#c9c08c" opacity="0.75" transform="rotate(-6 266 100)">
+          <path d="M248,92 L262,86 L276,92 L274,104 L258,106 L246,102 Z"/>
+          <path d="M280,92 L294,90 L300,100 L292,108 L278,104 Z"/>
+          <path d="M234,98 L244,94 L244,104 L236,108 Z"/>
+          <path d="M252,110 L268,108 L274,116 L256,118 Z"/>
+          <path d="M254,80 L270,79 L274,86 L258,86 Z"/>
+        </g>
+        <ellipse cx="266" cy="100" rx="40" ry="24" fill="none" stroke="#86804f" stroke-width="1.2" transform="rotate(-6 266 100)"/>
+        <ellipse cx="256" cy="88" rx="14" ry="5" fill="#fff" opacity="0.2" transform="rotate(-10 256 88)"/>
+        <!-- 近侧的鳍 -->
+        <path d="M244,112 C234,124 220,136 200,142 C208,130 222,118 236,106 Z" fill="#b8c494"/>
+        <g fill="#9ead7c"><circle cx="226" cy="128" r="1.6"/><circle cx="214" cy="135" r="1.3"/><circle cx="234" cy="120" r="1.3"/></g>
+        <path d="M298,114 C306,120 312,126 314,132 C306,130 298,126 292,120 Z" fill="#b8c494"/>
+      </g>
+
+      <!-- 气泡 -->
+      <use href="#bubble" transform="translate(196,84)"/><use href="#bubble" transform="translate(190,72) scale(0.7)"/><use href="#bubble" transform="translate(194,60) scale(0.5)"/>
+      <use href="#bubble" transform="translate(96,128) scale(0.7)"/><use href="#bubble" transform="translate(100,118) scale(0.5)"/>
+      <use href="#bubble" transform="translate(330,120) scale(0.6)"/><use href="#bubble" transform="translate(336,108) scale(0.45)"/>
+    </g>
+
+    <!-- 沙底的光斑 -->
+    <g filter="url(#soft2)" fill="#fff8e8" opacity="0.5">
+      <ellipse cx="250" cy="236" rx="16" ry="2.6"/><ellipse cx="310" cy="246" rx="12" ry="2.2"/><ellipse cx="180" cy="232" rx="10" ry="2"/><ellipse cx="80" cy="244" rx="12" ry="2"/>
+    </g>
+    <!-- 阴影 -->
+    <g filter="url(#soft2)" opacity="0.16" fill="#5f7a74">
+      <ellipse cx="270" cy="238" rx="44" ry="4"/><ellipse cx="200" cy="232" rx="190" ry="3"/>
+    </g>
+    <!-- 纸纹 -->
+    <rect width="400" height="260" filter="url(#grain)"/>
+  </g>
+</svg>

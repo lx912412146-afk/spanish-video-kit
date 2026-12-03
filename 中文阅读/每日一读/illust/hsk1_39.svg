@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 400 260" width="400" height="260">
+  <!-- 原创插图：今天我不忙（晚上的客厅：台灯亮着，电视在放电影，窗外是夜空，小桌上放着白天看的书；水彩风格，纯 SVG 手绘，无外部素材） -->
+  <defs>
+    <filter id="wc" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="7" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="3.2" xChannelSelector="R" yChannelSelector="G" result="d"/>
+      <feGaussianBlur in="d" stdDeviation="0.35"/>
+    </filter>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="5"/></filter>
+    <filter id="soft2" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="2"/></filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3" result="g"/>
+      <feColorMatrix in="g" type="matrix" values="0 0 0 0 0.45  0 0 0 0 0.38  0 0 0 0 0.3  0 0 0 0.09 0"/>
+    </filter>
+    <filter id="edge" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="5"/></filter>
+    <mask id="fade" maskUnits="userSpaceOnUse" x="0" y="0" width="400" height="260">
+      <rect x="7" y="7" width="386" height="246" rx="4" fill="#fff" filter="url(#edge)"/>
+    </mask>
+    <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#faefdf"/><stop offset="0.6" stop-color="#f3e0c6"/><stop offset="1" stop-color="#ead2b2"/>
+    </linearGradient>
+    <radialGradient id="lampglow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#fff4d8"/><stop offset="0.6" stop-color="#fff0cf" stop-opacity="0.5"/><stop offset="1" stop-color="#fff0cf" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="tvglow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#fde6c8" stop-opacity="0.9"/><stop offset="1" stop-color="#fde6c8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="dusk" x1="0" y1="0" x2="1" y2="0.4">
+      <stop offset="0" stop-color="#a98361" stop-opacity="0"/><stop offset="0.4" stop-color="#a98361" stop-opacity="0.05"/><stop offset="1" stop-color="#a98361" stop-opacity="0.22"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#dfc4a2"/><stop offset="1" stop-color="#d3b490"/>
+    </linearGradient>
+    <linearGradient id="night" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6d7fa3"/><stop offset="1" stop-color="#9aa9c4"/>
+    </linearGradient>
+    <linearGradient id="movie" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f6c9a8"/><stop offset="0.55" stop-color="#f3dcc0"/><stop offset="1" stop-color="#e9c9b9"/>
+    </linearGradient>
+    <linearGradient id="cab" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#cfa47b"/><stop offset="1" stop-color="#bb8f66"/>
+    </linearGradient>
+    <linearGradient id="sofa" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e09c80"/><stop offset="1" stop-color="#cf8468"/>
+    </linearGradient>
+    <linearGradient id="shade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f6e3be"/><stop offset="0.5" stop-color="#fff2d6"/><stop offset="1" stop-color="#efd6aa"/>
+    </linearGradient>
+    <linearGradient id="curtain" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#b4c9b0"/><stop offset="0.5" stop-color="#c8dac2"/><stop offset="1" stop-color="#aac1a6"/>
+    </linearGradient>
+  </defs>
+
+  <g mask="url(#fade)">
+    <!-- 墙和地板 -->
+    <rect width="400" height="260" fill="url(#wall)"/>
+    <rect width="400" height="260" fill="url(#dusk)"/>
+    <circle cx="64" cy="78" r="86" fill="url(#lampglow)"/>
+    <rect x="0" y="178" width="400" height="82" fill="url(#floor)"/>
+    <rect x="0" y="175" width="400" height="4" fill="#e3c8a6"/>
+    <g stroke="#c9a885" stroke-width="0.8" opacity="0.6">
+      <line x1="0" y1="194" x2="400" y2="194"/><line x1="0" y1="214" x2="400" y2="214"/>
+      <line x1="80" y1="179" x2="77" y2="194"/><line x1="230" y1="179" x2="227" y2="194"/><line x1="350" y1="179" x2="347" y2="194"/>
+    </g>
+
+    <rect x="0" y="178" width="400" height="82" fill="url(#dusk)"/>
+    <g filter="url(#wc)">
+      <!-- 窗外的夜空 -->
+      <rect x="318" y="44" width="66" height="90" fill="url(#night)"/>
+      <path d="M362,62 C354,62 349,69 349,75 C349,83 356,89 364,88 C359,85 356,80 356,75 C356,69 358,65 362,62 Z" fill="#fbefc4"/>
+      <g fill="#fdf3cf"><circle cx="332" cy="58" r="1.2"/><circle cx="344" cy="96" r="1"/><circle cx="374" cy="104" r="1.2"/><circle cx="328" cy="84" r="0.9"/><circle cx="372" cy="52" r="0.9"/></g>
+      <g fill="#8796b2" opacity="0.8"><rect x="318" y="112" width="20" height="22"/><rect x="340" y="104" width="22" height="30"/><rect x="364" y="116" width="20" height="18"/></g>
+      <g fill="#f6dc9e"><rect x="324" y="118" width="3" height="4"/><rect x="346" y="110" width="3" height="4"/><rect x="354" y="118" width="3" height="4"/><rect x="370" y="122" width="3" height="4"/></g>
+      <g fill="none" stroke="#ead2b0"><rect x="316" y="42" width="70" height="94" stroke-width="4"/><line x1="351" y1="42" x2="351" y2="136" stroke-width="3"/></g>
+      <rect x="310" y="134" width="82" height="5" rx="1" fill="#e3c6a0"/>
+      <!-- 窗帘 -->
+      <path d="M302,30 L320,30 C318,70 324,110 318,150 L300,150 C306,110 300,70 302,30 Z" fill="url(#curtain)"/>
+      <path d="M382,30 L400,30 L400,150 L384,150 C388,110 380,70 382,30 Z" fill="url(#curtain)"/>
+      <rect x="296" y="26" width="110" height="4" rx="2" fill="#c9a57e"/>
+
+      <!-- 电视的光 -->
+      <ellipse cx="220" cy="116" rx="80" ry="54" fill="url(#tvglow)" opacity="0.7"/>
+      <!-- 电视柜 -->
+      <rect x="146" y="150" width="148" height="30" rx="2" fill="url(#cab)"/>
+      <rect x="146" y="148" width="148" height="4" rx="1" fill="#dcb790"/>
+      <g fill="none" stroke="#b08460" stroke-width="1"><rect x="152" y="156" width="66" height="18" rx="1"/><rect x="222" y="156" width="66" height="18" rx="1"/></g>
+      <g fill="#a87c56"><rect x="180" y="164" width="10" height="2.4" rx="1"/><rect x="250" y="164" width="10" height="2.4" rx="1"/></g>
+      <rect x="152" y="180" width="5" height="5" fill="#a87c56"/><rect x="283" y="180" width="5" height="5" fill="#a87c56"/>
+      <!-- 电视：屏幕上是电影画面（只画柔和的色块） -->
+      <rect x="212" y="140" width="16" height="9" fill="#7d7268"/><rect x="200" y="146" width="40" height="3" rx="1" fill="#7d7268"/>
+      <rect x="160" y="80" width="120" height="64" rx="3" fill="#6b625a"/>
+      <rect x="164" y="84" width="112" height="56" rx="1.5" fill="url(#movie)"/>
+      <circle cx="244" cy="100" r="7" fill="#fbe7b8"/>
+      <path d="M164,124 C182,112 198,114 214,120 C230,110 252,108 276,118 L276,140 L164,140 Z" fill="#a9c3b8"/>
+      <path d="M164,132 C186,124 214,126 236,132 C252,128 266,128 276,131 L276,140 L164,140 Z" fill="#8fae9f"/>
+      <path d="M190,130 L196,118 L202,130 Z" fill="#7c9a8c"/>
+      <path d="M168,136 L184,90" stroke="#fff" stroke-width="2" opacity="0.15"/>
+
+      <!-- 落地灯（亮着） -->
+      <ellipse cx="64" cy="178" rx="14" ry="3" fill="#b8a690"/>
+      <rect x="62.6" y="84" width="2.8" height="94" fill="#a99880"/>
+      <ellipse cx="64" cy="78" rx="34" ry="24" fill="#fff6dc" opacity="0.7" filter="url(#soft)"/>
+      <path d="M46,62 L82,62 L90,90 L38,90 Z" fill="url(#shade)"/>
+      <path d="M38,90 L90,90" stroke="#e8cfa2" stroke-width="2"/>
+      <g filter="url(#soft)" opacity="0.6"><path d="M40,92 L88,92 L112,176 L16,176 Z" fill="#fff3d6"/></g>
+      <!-- 小边桌和书 -->
+      <ellipse cx="114" cy="146" rx="22" ry="5" fill="#d9b48b"/>
+      <rect x="112" y="150" width="4" height="28" fill="#b98f66"/>
+      <ellipse cx="114" cy="178" rx="12" ry="2.6" fill="#b98f66"/>
+      <path d="M100,140 L124,137 L128,143 L104,146.4 Z" fill="#9fb8cf"/>
+      <path d="M104,146.4 L128,143 L128,145 L104,148.4 Z" fill="#f4ecdc"/>
+      <path d="M100,140 L104,146.4 L104,148.4 L100,142 Z" fill="#87a2bb"/>
+      <path d="M116,138.6 L117,150 L118.6,148 L119.8,150 L119,138.2 Z" fill="#e08a6a"/>
+
+      <!-- 地毯 -->
+      <ellipse cx="210" cy="214" rx="150" ry="20" fill="#e9d6b9"/>
+      <ellipse cx="210" cy="214" rx="138" ry="16" fill="none" stroke="#dcc3a0" stroke-width="1.4"/>
+
+      <!-- 近处：沙发的靠背（从后面看） -->
+      <path d="M58,212 C58,204 62,200 70,200 L330,200 C338,200 342,204 342,212 L342,262 L58,262 Z" fill="url(#sofa)"/>
+      <path d="M36,222 C36,214 40,210 48,210 L66,210 C72,210 76,214 76,222 L76,262 L36,262 Z" fill="#d48a6e"/>
+      <path d="M324,222 C324,214 328,210 336,210 L354,210 C360,210 364,214 364,222 L364,262 L324,262 Z" fill="#d48a6e"/>
+      <path d="M70,203 L330,203" stroke="#eab29a" stroke-width="2" opacity="0.7"/>
+      <!-- 靠背上的抱枕 -->
+      <path d="M98,202 C96,190 102,184 114,184 L138,184 C148,184 152,190 150,202 Z" fill="#f1d9a8"/>
+      <path d="M250,202 C248,192 254,186 264,186 L284,186 C294,186 298,192 296,202 Z" fill="#b9cfc3"/>
+      <!-- 搭在沙发上的毯子 -->
+      <path d="M176,198 C190,196 212,196 226,198 L228,236 C214,240 194,240 178,236 Z" fill="#f3e6d0"/>
+      <g stroke="#e2cfae" stroke-width="1"><line x1="182" y1="206" x2="222" y2="206"/><line x1="181" y1="216" x2="224" y2="216"/><line x1="180" y1="226" x2="225" y2="226"/></g>
+      <!-- 扶手上的一碗爆米花 -->
+      <path d="M330,206 L360,206 C358,216 352,220 345,220 C338,220 332,216 330,206 Z" fill="#9fc0d6"/>
+      <ellipse cx="345" cy="206" rx="15" ry="3" fill="#b5d0e2"/>
+      <g fill="#fbf3dc"><circle cx="336" cy="204" r="3.2"/><circle cx="342" cy="202.4" r="3.4"/><circle cx="349" cy="203" r="3.2"/><circle cx="355" cy="204.4" r="2.8"/><circle cx="345" cy="199.6" r="3"/><circle cx="339" cy="200.4" r="2.4"/><circle cx="351" cy="199.8" r="2.4"/></g>
+      <g fill="#f3dca6"><circle cx="343" cy="203" r="1.2"/><circle cx="350" cy="201" r="1.1"/><circle cx="337" cy="202" r="1"/></g>
+    </g>
+
+    <!-- 阴影 -->
+    <g filter="url(#soft2)" opacity="0.2" fill="#7a5a3e">
+      <ellipse cx="220" cy="183" rx="80" ry="3"/><ellipse cx="114" cy="180" rx="14" ry="2"/><ellipse cx="64" cy="180" rx="16" ry="2.4"/>
+    </g>
+    <!-- 纸纹 -->
+    <rect width="400" height="260" filter="url(#grain)"/>
+  </g>
+</svg>

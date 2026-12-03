@@ -1,0 +1,153 @@
+{
+ "file": "hsk1_43.mp3",
+ "duration": 20.136,
+ "tempo": 0.75,
+ "tempo_before": 0.75,
+ "sentence_pause": 1.0,
+ "title_read": "在中国的一天。",
+ "title_variant": 0,
+ "loudness": {
+  "integrated_lufs": -16.45,
+  "sentence_max_dev_lu": 0.31,
+  "short_term_std_lu": 0.63,
+  "short_term_std_full_lu": 0.66,
+  "peak_dbfs": -1.94,
+  "buzz_hz": 5274.2,
+  "buzz_db": 5.2,
+  "comb_db": 0.12
+ },
+ "voice_cfg": {
+  "label": "Qwen3-TTS 克隆 ref_zh.wav（中文女声），0.75 倍速",
+  "engine": "worker",
+  "python": "self",
+  "script": "qwen3tts.py",
+  "mode": "clone",
+  "model_dir": "西班牙语/models/qwen3-base",
+  "language": "chinese",
+  "seed": 1234,
+  "num_threads": 4,
+  "dtype": "float32",
+  "ref_audio": "教学视频/第一册第1课/build/ref_zh.wav",
+  "ref_text": "同学们好，欢迎来到西班牙语课堂。今天我们一起学习发音、语法和课文，请大家跟着我认真练习。",
+  "lead_in": 0.5,
+  "sentence_pause": 0.8,
+  "tail": 1.2,
+  "clause_pause": 0.35,
+  "lufs": -16.0,
+  "kbps": 128,
+  "debuzz": [],
+  "max_s_per_char": 0.4,
+  "tempo": 0.75,
+  "pitch_cents": 0
+ },
+ "sentences": [
+  {
+   "k": 1,
+   "para": 0,
+   "start": 0.5,
+   "end": 2.063,
+   "parts": [
+    [
+     0.5,
+     2.063
+    ]
+   ],
+   "segments": [
+    "在中国的一天。"
+   ],
+   "text": "在中国的一天。",
+   "read": "在中国的一天。",
+   "asr_final": "在中国的一天"
+  },
+  {
+   "k": 2,
+   "para": 1,
+   "start": 3.063,
+   "end": 4.693,
+   "parts": [
+    [
+     3.063,
+     4.693
+    ]
+   ],
+   "segments": [
+    "今天我在中国。"
+   ],
+   "text": "今天我在中国。",
+   "read": "今天我在中国。",
+   "asr_final": "今天我在中国"
+  },
+  {
+   "k": 3,
+   "para": 1,
+   "start": 5.693,
+   "end": 8.196,
+   "parts": [
+    [
+     5.693,
+     8.196
+    ]
+   ],
+   "segments": [
+    "早上我去学校学习中文。"
+   ],
+   "text": "早上我去学校学习中文。",
+   "read": "早上我去学校学习中文。",
+   "asr_final": "早上我去学校学习中文"
+  },
+  {
+   "k": 4,
+   "para": 1,
+   "start": 9.196,
+   "end": 11.986,
+   "parts": [
+    [
+     9.196,
+     11.986
+    ]
+   ],
+   "segments": [
+    "中午我在饭店吃米饭和菜。"
+   ],
+   "text": "中午我在饭店吃米饭和菜。",
+   "read": "中午我在饭店吃米饭和菜。",
+   "asr_final": "中午我在饭店吃米饭和菜"
+  },
+  {
+   "k": 5,
+   "para": 1,
+   "start": 12.986,
+   "end": 15.766,
+   "parts": [
+    [
+     12.986,
+     15.766
+    ]
+   ],
+   "segments": [
+    "下午我和朋友去商店买水。"
+   ],
+   "text": "下午我和朋友去商店买水。",
+   "read": "下午我和朋友去商店买水。",
+   "asr_final": "下午我和朋友去商店买水"
+  },
+  {
+   "k": 6,
+   "para": 1,
+   "start": 16.766,
+   "end": 18.936,
+   "parts": [
+    [
+     16.766,
+     18.936
+    ]
+   ],
+   "segments": [
+    "晚上我给家人打电话。"
+   ],
+   "text": "晚上我给家人打电话。",
+   "read": "晚上我给家人打电话。",
+   "asr_final": "晚上我给家人打电话"
+  }
+ ]
+}

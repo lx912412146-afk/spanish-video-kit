@@ -1,0 +1,62 @@
+[
+ {
+  "text": "我去中国饭店。",
+  "ok": true,
+  "asr": "我去中国饭店",
+  "seed": 1234,
+  "same_seed_as_before": false,
+  "asr_same_as_before": null,
+  "len_now": 1.56,
+  "len_before": null
+ },
+ {
+  "text": "今天我和同学去中国饭店。",
+  "ok": true,
+  "asr": "今天我和同学去中国饭店",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 2.86,
+  "len_before": 2.86
+ },
+ {
+  "text": "我想吃米饭和鱼。",
+  "ok": true,
+  "asr": "我想吃米饭和鱼",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.89,
+  "len_before": 1.89
+ },
+ {
+  "text": "同学想吃面条。",
+  "ok": true,
+  "asr": "同学想吃面条",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.92,
+  "len_before": 1.92
+ },
+ {
+  "text": "我们还要两杯水。",
+  "ok": true,
+  "asr": "我们还要两杯水",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.58,
+  "len_before": 1.58
+ },
+ {
+  "text": "这顿饭很好吃。",
+  "ok": true,
+  "asr": "这顿饭很好吃",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.786,
+  "len_before": 1.786
+ }
+]

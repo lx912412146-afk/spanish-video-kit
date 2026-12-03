@@ -1,0 +1,263 @@
+{
+ "voice": "qwen3_M1F5_25_slow",
+ "file": "daily_a2_26.mp3",
+ "duration": 55.927,
+ "sentence_pause": 1.0,
+ "loudness": {
+  "integrated_lufs": -16.44,
+  "sentence_max_dev_lu": 0.34,
+  "short_term_std_lu": 0.96,
+  "short_term_std_full_lu": 0.95,
+  "peak_dbfs": -1.86,
+  "buzz_hz": 15000.0,
+  "buzz_db": 6.0,
+  "comb_db": -0.19
+ },
+ "voice_cfg": {
+  "label": "Qwen3-TTS 1.7B 克隆音色 M1F5_25，0.8 倍速、音高 +1 半音（2026-10-18 用户要求：语速慢到 0.8 倍、声音稍微高一些；合成后用 soxr 重采样 + ffmpeg atempo 处理，原始合成和 qwen3_M1F5_25 共用缓存；逗号停顿保持 0.28 秒、慢速电平改为 0.75 秒窗 ±6 dB：放慢后短时响度波动在 es02 上从 1.06 降到 0.95 LU（上限 1.0））。2026-11-10 分级阅读第二批：leveler_ladder 末尾加 0.4 秒 ±10 dB、0.3 秒 ±12 dB 两档（a2_18 加了一句以后，前三档的短时响度波动是 1.01–1.06 LU，0.4 秒 ±10 dB 降到 0.96 LU）；只有前面各档都不过才会用到，已通过的篇目结果不变",
+  "engine": "worker",
+  "python": "self",
+  "script": "qwen3tts.py",
+  "mode": "clone",
+  "model_dir": "西班牙语/models/qwen3-base",
+  "language": "spanish",
+  "seed": 1234,
+  "num_threads": 4,
+  "dtype": "float32",
+  "ref_audio": "西班牙语/配音选型/参考音色/M1F5_25.wav",
+  "lead_in": 0.5,
+  "sentence_pause": 1.0,
+  "tail": 1.2,
+  "clause_pause": 0.28,
+  "lufs": -16.0,
+  "kbps": 128,
+  "debuzz": [],
+  "tempo": 0.8,
+  "pitch_cents": 100,
+  "leveler_win": 0.5,
+  "leveler_rng": 8.0,
+  "safe_short_term": 0.97,
+  "leveler_ladder": [
+   [
+    0.75,
+    8.0
+   ],
+   [
+    0.5,
+    8.0
+   ],
+   [
+    0.4,
+    10.0
+   ],
+   [
+    0.3,
+    12.0
+   ]
+  ]
+ },
+ "sentences": [
+  {
+   "k": 1,
+   "para": 1,
+   "start": 0.5,
+   "end": 2.47,
+   "parts": [
+    [
+     0.5,
+     2.47
+    ]
+   ],
+   "segments": [
+    "El perro de mi vecino."
+   ],
+   "text": "El perro de mi vecino.",
+   "read": "El perro de mi vecino."
+  },
+  {
+   "k": 2,
+   "para": 2,
+   "start": 3.47,
+   "end": 7.788,
+   "parts": [
+    [
+     3.47,
+     7.788
+    ]
+   ],
+   "segments": [
+    "Mi vecino Luis tiene un perro pequeño y marrón llamado Coco."
+   ],
+   "text": "Mi vecino Luis tiene un perro pequeño y marrón llamado Coco.",
+   "read": "Mi vecino Luis tiene un perro pequeño y marrón llamado Coco."
+  },
+  {
+   "k": 3,
+   "para": 2,
+   "start": 8.788,
+   "end": 12.457,
+   "parts": [
+    [
+     8.788,
+     12.457
+    ]
+   ],
+   "segments": [
+    "Entre su jardín y el mío hay una cerca de madera."
+   ],
+   "text": "Entre su jardín y el mío hay una cerca de madera.",
+   "read": "Entre su jardín y el mío hay una cerca de madera."
+  },
+  {
+   "k": 4,
+   "para": 2,
+   "start": 13.457,
+   "end": 17.707,
+   "parts": [
+    [
+     13.457,
+     17.707
+    ]
+   ],
+   "segments": [
+    "Coco tiene una caseta junto a unas flores de color amarillo."
+   ],
+   "text": "Coco tiene una caseta junto a unas flores de color amarillo.",
+   "read": "Coco tiene una caseta junto a unas flores de color amarillo."
+  },
+  {
+   "k": 5,
+   "para": 2,
+   "start": 18.707,
+   "end": 24.598,
+   "parts": [
+    [
+     18.707,
+     19.847
+    ],
+    [
+     20.127,
+     21.668
+    ],
+    [
+     21.948,
+     24.598
+    ]
+   ],
+   "segments": [
+    "Cada mañana,",
+    "cuando salgo de casa,",
+    "corre hasta la cerca y mueve la cola."
+   ],
+   "text": "Cada mañana, cuando salgo de casa, corre hasta la cerca y mueve la cola.",
+   "read": "Cada mañana, cuando salgo de casa, corre hasta la cerca y mueve la cola."
+  },
+  {
+   "k": 6,
+   "para": 3,
+   "start": 25.598,
+   "end": 29.848,
+   "parts": [
+    [
+     25.598,
+     29.848
+    ]
+   ],
+   "segments": [
+    "La semana pasada Luis tuvo que viajar y yo cuidé a Coco."
+   ],
+   "text": "La semana pasada Luis tuvo que viajar y yo cuidé a Coco.",
+   "read": "La semana pasada Luis tuvo que viajar y yo cuidé a Coco."
+  },
+  {
+   "k": 7,
+   "para": 3,
+   "start": 30.848,
+   "end": 33.678,
+   "parts": [
+    [
+     30.848,
+     33.678
+    ]
+   ],
+   "segments": [
+    "Por la mañana le ponía comida y agua."
+   ],
+   "text": "Por la mañana le ponía comida y agua.",
+   "read": "Por la mañana le ponía comida y agua."
+  },
+  {
+   "k": 8,
+   "para": 3,
+   "start": 34.678,
+   "end": 38.514,
+   "parts": [
+    [
+     34.678,
+     38.514
+    ]
+   ],
+   "segments": [
+    "Por la tarde jugábamos en su jardín con una pelota roja."
+   ],
+   "text": "Por la tarde jugábamos en su jardín con una pelota roja.",
+   "read": "Por la tarde jugábamos en su jardín con una pelota roja."
+  },
+  {
+   "k": 9,
+   "para": 3,
+   "start": 39.514,
+   "end": 43.684,
+   "parts": [
+    [
+     39.514,
+     43.684
+    ]
+   ],
+   "segments": [
+    "Coco me traía la pelota una y otra vez y nunca se cansaba."
+   ],
+   "text": "Coco me traía la pelota una y otra vez y nunca se cansaba.",
+   "read": "Coco me traía la pelota una y otra vez y nunca se cansaba."
+  },
+  {
+   "k": 10,
+   "para": 3,
+   "start": 44.684,
+   "end": 49.277,
+   "parts": [
+    [
+     44.684,
+     46.327
+    ],
+    [
+     46.607,
+     49.277
+    ]
+   ],
+   "segments": [
+    "Cuando Luis volvió,",
+    "Coco corrió hacia él muy contento."
+   ],
+   "text": "Cuando Luis volvió, Coco corrió hacia él muy contento.",
+   "read": "Cuando Luis volvió, Coco corrió hacia él muy contento."
+  },
+  {
+   "k": 11,
+   "para": 3,
+   "start": 50.277,
+   "end": 54.727,
+   "parts": [
+    [
+     50.277,
+     54.727
+    ]
+   ],
+   "segments": [
+    "Desde entonces Coco también me espera cada tarde junto a la cerca."
+   ],
+   "text": "Desde entonces Coco también me espera cada tarde junto a la cerca.",
+   "read": "Desde entonces Coco también me espera cada tarde junto a la cerca."
+  }
+ ]
+}

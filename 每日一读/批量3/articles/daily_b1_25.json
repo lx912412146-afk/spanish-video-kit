@@ -1,0 +1,141 @@
+{
+ "id": "daily_b1_25",
+ "level": "B1",
+ "no": 25,
+ "title_es": "Los festivales de verano",
+ "title_zh": "夏天的音乐节",
+ "slogan": "每日一读 积少成多",
+ "voice": "qwen3_M1F5_25",
+ "_说明": "西班牙语每日一读 B1 第 25 篇。原创短文。现在时、简单过去时 fui、pasamos、me gustó、bailé、volví 叙述去年的经过，过去未完成时 dormíamos、se encendían、colgaban、se ponía 写当时的情景；现在虚拟式 es importante que lleves、aunque haga；条件式 me encantaría；现在进行时 estoy contando；连接语 además、aunque、mientras；固定说法 al atardecer、ponerse el sol、contar los días。10 句，146 词。人名只有 Raúl，译作劳尔。festival de música 译作“音乐节”；pueblo 译作“小镇”；tienda 在第 7 句是第 3 句 tienda de campaña 的省略，指帐篷，不是商店；prado 是“草地”，hierba 是“草”；第 5 句 largas hileras de bombillas 是头顶挂着的一长排一长排小灯泡，对应插图里的灯串，不用第一批已选过的 guirnalda de luces；grupos desconocidos 是“不知名的乐队”；第 8 句 lleves 是泛指的“你”；第 9 句 refresca 是“天气变凉”。第 8 句 agua, 是列举（agua, gorra y crema solar），不停顿；第 3 句 prado, 后面是补充说明，照常停顿。插图里黄昏、草地上亮着灯的舞台、头顶的灯串、远处的几顶帐篷都在正文里出现；正文不写人群，只写我和朋友。叙述者是男性：cansado pero feliz 用阳性。标题词 festivales 在正文里是单数 festival，第 1 句第三个词就出现，排在最前；celebrarse 原文是 se celebra 里的 celebra，hilera 原文是 hileras，cálido 原文是 cálida，ponerse el sol 原文是 se ponía el sol，contar los días 原文是 contando los días。",
+ "no_pause_commas": {
+  "8": [
+   {
+    "after": "agua,",
+    "why": "列举：agua, gorra y crema solar（A, B y C）"
+   }
+  ]
+ },
+ "vocab": [
+  [
+   "festival",
+   "音乐节",
+   "festival"
+  ],
+  [
+   "celebrarse",
+   "举办",
+   "celebra"
+  ],
+  [
+   "tienda de campaña",
+   "帐篷",
+   "tiendas de campaña"
+  ],
+  [
+   "prado",
+   "草地",
+   "prado"
+  ],
+  [
+   "al atardecer",
+   "傍晚时",
+   "Al atardecer"
+  ],
+  [
+   "hierba",
+   "草",
+   "hierba"
+  ],
+  [
+   "hilera",
+   "一排",
+   "hileras"
+  ],
+  [
+   "bombilla",
+   "灯泡",
+   "bombillas"
+  ],
+  [
+   "cálido",
+   "温暖的",
+   "cálida"
+  ],
+  [
+   "desconocido",
+   "不知名的",
+   "desconocidos"
+  ],
+  [
+   "ponerse el sol",
+   "日落",
+   "se ponía el sol"
+  ],
+  [
+   "crema solar",
+   "防晒霜",
+   "crema solar"
+  ],
+  [
+   "refrescar",
+   "变凉快",
+   "refresca"
+  ],
+  [
+   "contar los días",
+   "数着日子",
+   "contando los días"
+  ],
+  [
+   "faltar",
+   "剩下",
+   "faltan"
+  ]
+ ],
+ "paras": [
+  [
+   {
+    "es": "Mi festival de música favorito es uno pequeño que se celebra cada verano cerca de mi pueblo.",
+    "zh": "我最喜欢的音乐节规模不大，每年夏天在我家乡的小镇附近举办。"
+   },
+   {
+    "es": "El año pasado fui con mi amigo Raúl y pasamos allí todo el fin de semana.",
+    "zh": "去年，我和朋友劳尔一起去了，在那里度过了整个周末。"
+   },
+   {
+    "es": "Dormíamos en una de las tiendas de campaña que había al fondo del prado, lejos de la música.",
+    "zh": "草地尽头搭着几顶帐篷，我们就睡在其中一顶里，远离音乐声。"
+   },
+   {
+    "es": "Al atardecer se encendían las luces de colores del escenario, montado sobre la hierba.",
+    "zh": "傍晚时分，搭在草地上的舞台亮起了五颜六色的灯光。"
+   },
+   {
+    "es": "Sobre nuestras cabezas colgaban largas hileras de bombillas que daban una luz cálida.",
+    "zh": "我们头顶上挂着一长串一长串的小灯泡，洒下温暖的光。"
+   }
+  ],
+  [
+   {
+    "es": "Lo que más me gustó fue escuchar a grupos desconocidos mientras se ponía el sol.",
+    "zh": "我最喜欢的，是在夕阳西下时听那些不知名的乐队演奏。"
+   },
+   {
+    "es": "Además, bailé hasta muy tarde y volví a la tienda cansado pero feliz.",
+    "zh": "而且，我一直跳舞跳到很晚，回到帐篷时又累又开心。"
+   },
+   {
+    "es": "Si piensas ir a un festival, es importante que lleves agua, gorra y crema solar.",
+    "zh": "如果你打算去音乐节，一定要带上水、帽子和防晒霜。"
+   },
+   {
+    "es": "Aunque de día haga mucho calor, por la noche refresca bastante.",
+    "zh": "即使白天很热，到了晚上也会凉快不少。"
+   },
+   {
+    "es": "El próximo verano me encantaría volver, y ya estoy contando los días que faltan.",
+    "zh": "明年夏天我很想再去，现在已经在数着剩下的日子了。"
+   }
+  ]
+ ]
+}

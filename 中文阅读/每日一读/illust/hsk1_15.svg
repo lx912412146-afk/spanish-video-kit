@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 400 260" width="400" height="260">
+  <!-- 原创插图：下午回到家，墙上日历圈着星期三（格里画小茶杯和月亮：今晚去喝茶），矮柜上一把茶壶和小盆栽（水彩风格，纯 SVG 手绘，无外部素材） -->
+  <defs>
+    <filter id="wc" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="7" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="3.2" xChannelSelector="R" yChannelSelector="G" result="d"/>
+      <feGaussianBlur in="d" stdDeviation="0.35"/>
+    </filter>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="5"/></filter>
+    <filter id="soft2" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="2"/></filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3" result="g"/>
+      <feColorMatrix in="g" type="matrix" values="0 0 0 0 0.45  0 0 0 0 0.38  0 0 0 0 0.3  0 0 0 0.09 0"/>
+    </filter>
+    <filter id="edge" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="5"/></filter>
+    <mask id="fade" maskUnits="userSpaceOnUse" x="0" y="0" width="400" height="260">
+      <rect x="7" y="7" width="386" height="246" rx="4" fill="#fff" filter="url(#edge)"/>
+    </mask>
+    <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbf3e6"/><stop offset="0.6" stop-color="#f8e9d6"/><stop offset="1" stop-color="#f4dfc8"/>
+    </linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d3e5ec"/><stop offset="0.6" stop-color="#ecefe6"/><stop offset="1" stop-color="#fae7c6"/>
+    </linearGradient>
+    <radialGradient id="sunglow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#fff3d2" stop-opacity="1"/><stop offset="1" stop-color="#fde7b8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ead2b4"/><stop offset="1" stop-color="#e2c4a2"/>
+    </linearGradient>
+    <linearGradient id="cab" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#dcb990"/><stop offset="1" stop-color="#cda37a"/>
+    </linearGradient>
+    <linearGradient id="clay" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#b8694c"/><stop offset="0.45" stop-color="#d48a69"/><stop offset="1" stop-color="#ad6146"/>
+    </linearGradient>
+    <linearGradient id="cup" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#e8e1d5"/><stop offset="0.45" stop-color="#fcfaf5"/><stop offset="1" stop-color="#e2d9cb"/>
+    </linearGradient>
+    <linearGradient id="bag" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6f9cbd"/><stop offset="0.42" stop-color="#90b8d4"/><stop offset="1" stop-color="#6893b3"/>
+    </linearGradient>
+    <linearGradient id="pot" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#d4835c"/><stop offset="0.45" stop-color="#e59b74"/><stop offset="1" stop-color="#c8734d"/>
+    </linearGradient>
+    <path id="leaf" d="M0,0 C4,-5.5 12,-5.5 16,0 C12,5.5 4,5.5 0,0 Z"/>
+  </defs>
+
+  <g mask="url(#fade)">
+    <!-- 墙面和地板 -->
+    <rect width="400" height="260" fill="url(#wall)"/>
+    <rect x="0" y="206" width="400" height="54" fill="url(#floor)"/>
+    <g stroke="#d7b893" stroke-width="0.8" opacity="0.7">
+      <line x1="0" y1="222" x2="400" y2="222"/><line x1="0" y1="240" x2="400" y2="240"/>
+      <line x1="60" y1="206" x2="57" y2="222"/><line x1="300" y1="222" x2="297" y2="240"/><line x1="160" y1="240" x2="158" y2="260"/>
+    </g>
+    <rect x="0" y="203" width="400" height="4" fill="#e7cfb0"/>
+
+    <g filter="url(#wc)">
+      <!-- 下午的窗户 -->
+      <rect x="276" y="30" width="96" height="104" fill="url(#sky)"/>
+      <circle cx="350" cy="96" r="28" fill="url(#sunglow)"/>
+      <circle cx="350" cy="96" r="8.5" fill="#fbdc98"/>
+      <g filter="url(#soft2)" fill="#ffffff" opacity="0.85">
+        <ellipse cx="302" cy="54" rx="14" ry="4.2"/><ellipse cx="312" cy="51" rx="9" ry="4.2"/>
+      </g>
+      <g fill="#c9dcb2" opacity="0.95"><circle cx="286" cy="128" r="11"/><circle cx="302" cy="131" r="9"/><circle cx="364" cy="129" r="9"/></g>
+      <g fill="#ead9c8"><rect x="318" y="114" width="28" height="20"/><path d="M315,116 L332,106 L349,116 Z" fill="#e6b49a"/></g>
+      <g fill="#f6eee2"><rect x="324" y="120" width="4" height="5"/><rect x="335" y="120" width="4" height="5"/></g>
+      <g fill="none" stroke="#f3e5d0" stroke-linejoin="round">
+        <rect x="276" y="30" width="96" height="104" stroke-width="6"/>
+        <line x1="324" y1="30" x2="324" y2="134" stroke-width="4"/>
+      </g>
+      <rect x="268" y="132" width="112" height="7" rx="1.5" fill="#ecd7bb"/>
+      <g filter="url(#soft)" opacity="0.4">
+        <path d="M278,138 L370,138 L300,204 L200,204 Z" fill="#fff0cf"/>
+      </g>
+
+      <!-- 墙上的日历：只画格子，星期三那一格圈出来；周一、周二已经划掉 -->
+      <g transform="translate(0,53) scale(1,0.82) translate(0,-53)">
+      <path d="M170,53 L136,62 M170,53 L204,62" stroke="#c9a57c" stroke-width="0.9"/>
+      <circle cx="170" cy="53" r="1.6" fill="#a9825b"/>
+      <rect x="126" y="62" width="92" height="98" rx="2" fill="#c9ab88" opacity="0.35" filter="url(#soft2)" transform="translate(2,2)"/>
+      <rect x="126" y="62" width="88" height="96" rx="2" fill="#fcf9f2"/>
+      <rect x="126" y="60" width="88" height="6" rx="1.5" fill="#d98b62"/>
+      <g fill="#f3e2cc"><circle cx="138" cy="63" r="1.3"/><circle cx="150" cy="63" r="1.3"/><circle cx="162" cy="63" r="1.3"/><circle cx="178" cy="63" r="1.3"/><circle cx="190" cy="63" r="1.3"/><circle cx="202" cy="63" r="1.3"/></g>
+      <!-- 日历上面的小画 -->
+      <rect x="132" y="70" width="76" height="19" fill="#eef3ec"/>
+      <path d="M132,89 L132,82 C144,76 154,76 164,80 C174,74 190,74 208,82 L208,89 Z" fill="#bcd6b0"/>
+      <path d="M132,89 L132,86 C148,82 166,84 180,86 C190,83 200,83 208,85 L208,89 Z" fill="#9fc296"/>
+      <circle cx="194" cy="76" r="3" fill="#f3cf8e"/>
+      <!-- 表头色带，没有字 -->
+      <rect x="132" y="91" width="76" height="5" fill="#ead6bd"/>
+      <!-- 周末两列浅红色 -->
+      <rect x="186.3" y="96" width="21.7" height="57" fill="#f8ddd5"/>
+      <!-- 格子 7 列 5 行 -->
+      <g stroke="#d9cbb6" stroke-width="0.7">
+        <line x1="132" y1="96" x2="208" y2="96"/><line x1="132" y1="107.4" x2="208" y2="107.4"/><line x1="132" y1="118.8" x2="208" y2="118.8"/><line x1="132" y1="130.2" x2="208" y2="130.2"/><line x1="132" y1="141.6" x2="208" y2="141.6"/><line x1="132" y1="153" x2="208" y2="153"/>
+        <line x1="132" y1="96" x2="132" y2="153"/><line x1="142.9" y1="96" x2="142.9" y2="153"/><line x1="153.7" y1="96" x2="153.7" y2="153"/><line x1="164.6" y1="96" x2="164.6" y2="153"/>
+        <line x1="175.4" y1="96" x2="175.4" y2="153"/><line x1="186.3" y1="96" x2="186.3" y2="153"/><line x1="197.1" y1="96" x2="197.1" y2="153"/><line x1="208" y1="96" x2="208" y2="153"/>
+      </g>
+      <!-- 本周：周一、周二划掉，星期三（第三列）圈出，格子里画一只小茶杯和一弯小月亮：今晚去喝茶 -->
+      <g stroke="#b59d80" stroke-width="1.2" stroke-linecap="round">
+        <line x1="134.5" y1="128" x2="140.5" y2="121"/><line x1="145.3" y1="128" x2="151.3" y2="121"/>
+      </g>
+      <rect x="153.7" y="118.8" width="10.9" height="11.4" fill="#fbe3c4"/>
+      <ellipse cx="158" cy="129" rx="4.4" ry="0.9" fill="#8fb7a6"/>
+      <path d="M154.4,122.8 L161.6,122.8 C161.6,126.8 159.9,128.4 158,128.4 C156.1,128.4 154.4,126.8 154.4,122.8 Z" fill="#7fae9c"/>
+      <ellipse cx="158" cy="122.8" rx="3.6" ry="1" fill="#cfe3d8"/>
+      <circle cx="162.3" cy="121.4" r="1.9" fill="#e9b65a"/>
+      <circle cx="163.2" cy="120.6" r="1.6" fill="#fbe3c4"/>
+      <ellipse cx="159.2" cy="124.5" rx="7.8" ry="7.6" fill="none" stroke="#e0624f" stroke-width="1.4"/>
+
+      </g>
+
+      <!-- 地上的书包：放学回家了 -->
+      <path d="M52,212 L50,180 C50,172 58,166 70,166 C82,166 90,172 90,180 L88,212 Z" fill="url(#bag)"/>
+      <path d="M62,167 C62,160 78,160 78,167" stroke="#5d87a6" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <path d="M56,212 L56,194 C56,190 62,188 70,188 C78,188 84,190 84,194 L84,212 Z" fill="#a9cbe0"/>
+      <path d="M59,195 C62,192 66,191 70,191 C74,191 78,192 81,195" stroke="#e6f1f7" stroke-width="1.1" stroke-dasharray="2.2 1.5" fill="none"/>
+      <path d="M70,191 L70,198" stroke="#f0d08a" stroke-width="2" stroke-linecap="round"/>
+      <ellipse cx="58" cy="182" rx="3" ry="8" fill="#fff" opacity="0.2"/>
+      <rect x="50" y="208" width="40" height="5" rx="2" fill="#5f88a7"/>
+
+      <g transform="translate(0,14)">
+      <!-- 矮柜 -->
+      <rect x="104" y="172" width="156" height="34" fill="url(#cab)"/>
+      <rect x="98" y="166" width="168" height="7" rx="1.5" fill="#e2c39c"/>
+      <path d="M98,167 L266,167" stroke="#efd8b8" stroke-width="1.4"/>
+      <g fill="none" stroke="#bd936a" stroke-width="1.1"><rect x="110" y="177" width="70" height="24" rx="2"/><rect x="184" y="177" width="70" height="24" rx="2"/></g>
+      <g fill="#b98d63"><circle cx="174" cy="189" r="1.8"/><circle cx="190" cy="189" r="1.8"/></g>
+      <rect x="108" y="206" width="6" height="4" fill="#b98d63"/><rect x="250" y="206" width="6" height="4" fill="#b98d63"/>
+      <!-- 茶壶（空着，只是摆设） -->
+      <g transform="translate(6,6)">
+      <path d="M176,143 C184,142 186,152 179,156" stroke="#ad6146" stroke-width="2.8" fill="none" stroke-linecap="round"/>
+      <path d="M146,150 C141,148 138,143 137,138" stroke="#c07756" stroke-width="3.6" fill="none" stroke-linecap="round"/>
+      <path d="M144,148 C144,139 151,134 160,134 C169,134 176,139 176,148 C176,155 170,160 160,160 C150,160 144,155 144,148 Z" fill="url(#clay)"/>
+      <ellipse cx="160" cy="135.5" rx="9" ry="2.4" fill="#c27a5a"/>
+      <circle cx="160" cy="131.6" r="2.4" fill="#ad6146"/>
+      <ellipse cx="152" cy="144" rx="2.4" ry="5" fill="#fff" opacity="0.28"/>
+      </g>
+      <!-- 矮柜上的小盆栽 -->
+      <path d="M216,152 L234,152 L231,166 L219,166 Z" fill="url(#pot)"/>
+      <rect x="214" y="149" width="22" height="4" rx="1" fill="#e09a70"/>
+      <g fill="#6aa357">
+        <use href="#leaf" transform="translate(225,149) rotate(-95) scale(0.95)"/><use href="#leaf" transform="translate(224,149) rotate(-135) scale(0.85)"/>
+        <use href="#leaf" transform="translate(226,149) rotate(-50) scale(0.85)"/><use href="#leaf" transform="translate(222,150) rotate(-165) scale(0.7)"/><use href="#leaf" transform="translate(228,150) rotate(-15) scale(0.7)"/>
+      </g>
+      <g fill="#8cc170"><use href="#leaf" transform="translate(225,143) rotate(-110) scale(0.6)"/><use href="#leaf" transform="translate(225,143) rotate(-70) scale(0.6)"/></g>
+
+      </g>
+
+      <!-- 窗下的大盆栽 -->
+      <path d="M318,206 L358,206 L353,244 L323,244 Z" fill="url(#pot)"/>
+      <rect x="314" y="201" width="48" height="7" rx="2" fill="#dc9067"/>
+      <g stroke="#6f9f52" stroke-width="1.6" fill="none" stroke-linecap="round">
+        <path d="M338,202 C336,186 330,172 322,162"/><path d="M338,202 C340,184 346,170 354,160"/><path d="M338,202 C338,188 338,176 337,164"/>
+      </g>
+      <g fill="#6aa357">
+        <use href="#leaf" transform="translate(322,162) rotate(-130) scale(1.2)"/><use href="#leaf" transform="translate(354,160) rotate(-50) scale(1.2)"/>
+        <use href="#leaf" transform="translate(337,164) rotate(-95) scale(1.15)"/><use href="#leaf" transform="translate(330,180) rotate(-165) scale(1.05)"/>
+        <use href="#leaf" transform="translate(346,178) rotate(-15) scale(1.05)"/><use href="#leaf" transform="translate(334,192) rotate(170) scale(0.95)"/>
+        <use href="#leaf" transform="translate(342,192) rotate(10) scale(0.95)"/>
+      </g>
+      <g fill="#8cc170">
+        <use href="#leaf" transform="translate(326,170) rotate(-150) scale(0.9)"/><use href="#leaf" transform="translate(350,168) rotate(-30) scale(0.9)"/><use href="#leaf" transform="translate(337,176) rotate(-80) scale(0.85)"/>
+      </g>
+    </g>
+
+    <!-- 地面阴影 -->
+    <g filter="url(#soft2)" opacity="0.18" fill="#8a6a4a">
+      <ellipse cx="182" cy="223" rx="86" ry="3.5"/><ellipse cx="70" cy="213" rx="24" ry="3"/><ellipse cx="338" cy="246" rx="24" ry="3"/>
+    </g>
+    <!-- 纸纹 -->
+    <rect width="400" height="260" filter="url(#grain)"/>
+  </g>
+</svg>

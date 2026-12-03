@@ -1,0 +1,205 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 400 260" width="400" height="260">
+  <!-- 原创插图：楼房之间的社区菜园（四个木框菜畦、长叶生菜、绿色浇水壶；水彩风格，纯 SVG 手绘，无外部素材） -->
+  <defs>
+    <filter id="wc" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="7" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="3.2" xChannelSelector="R" yChannelSelector="G" result="d"/>
+      <feGaussianBlur in="d" stdDeviation="0.35"/>
+    </filter>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="5"/></filter>
+    <filter id="soft2" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="2"/></filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3" result="g"/>
+      <feColorMatrix in="g" type="matrix" values="0 0 0 0 0.45  0 0 0 0 0.38  0 0 0 0 0.3  0 0 0 0.09 0"/>
+    </filter>
+    <filter id="edge" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="5"/></filter>
+    <mask id="fade" maskUnits="userSpaceOnUse" x="0" y="0" width="400" height="260">
+      <rect x="7" y="7" width="386" height="246" rx="4" fill="#fff" filter="url(#edge)"/>
+    </mask>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#dde9ec"/><stop offset="0.55" stop-color="#ebeee6"/><stop offset="1" stop-color="#f6eddc"/>
+    </linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e8dcc0"/><stop offset="1" stop-color="#dccaa6"/>
+    </linearGradient>
+    <linearGradient id="bldL" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f1dcc6"/><stop offset="1" stop-color="#e6c9ae"/>
+    </linearGradient>
+    <linearGradient id="bldR" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ecd0bc"/><stop offset="1" stop-color="#e0bba2"/>
+    </linearGradient>
+    <linearGradient id="bldM" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f2e8dc"/><stop offset="1" stop-color="#e9dccb"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#dbe6e6"/><stop offset="1" stop-color="#c5d3d4"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c99d74"/><stop offset="1" stop-color="#b3865f"/>
+    </linearGradient>
+    <linearGradient id="can" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7ea866"/><stop offset="0.5" stop-color="#a3c88a"/><stop offset="1" stop-color="#719b5b"/>
+    </linearGradient>
+    <radialGradient id="warm" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#fff6e2" stop-opacity="0.8"/><stop offset="1" stop-color="#fff6e2" stop-opacity="0"/>
+    </radialGradient>
+    <path id="leaf" d="M0,0 C4,-5.5 12,-5.5 16,0 C12,5.5 4,5.5 0,0 Z"/>
+    <!-- 长叶生菜（罗马生菜）：竖着长的长叶片、叶尖微卷（原点 = 根部） -->
+    <path id="lleaf" d="M0,0 C-3,-4 -5.4,-10 -5.4,-16 C-5.8,-19 -4.6,-20.6 -5,-22.6 C-4,-25 -2.4,-24.6 -1.6,-26.2 C-0.4,-27.2 0.8,-26.4 1.8,-26.6 C3.2,-26 3.4,-24.6 4.8,-23.6 C5.4,-21.6 5.2,-19.6 5.6,-17.6 C5.6,-11 3.2,-4 0,0 Z"/>
+    <g id="lettuce">
+      <g fill="#9ac771" stroke="#7eac5a" stroke-width="0.7"><use href="#lleaf" transform="rotate(-30) scale(0.86)"/><use href="#lleaf" transform="rotate(30) scale(0.86)"/></g>
+      <g fill="#b2d684" stroke="#88b763" stroke-width="0.7"><use href="#lleaf" transform="rotate(-15) scale(0.98)"/><use href="#lleaf" transform="rotate(15) scale(0.98)"/></g>
+      <g fill="#cde6a0" stroke="#98c470" stroke-width="0.7"><use href="#lleaf" transform="rotate(-3) scale(1.02)"/><use href="#lleaf" transform="rotate(5) scale(0.9)"/></g>
+      <g stroke="#eef6d6" stroke-width="0.8" fill="none" stroke-linecap="round">
+        <path d="M0,-1 L-10.4,-18.6 M0,-1 L10.4,-18.6 M0,-1 L-6.2,-22.4 M0,-1 L6.2,-22.4 M0,-1 L-1.2,-24"/>
+      </g>
+    </g>
+    <!-- 欧芹 -->
+    <g id="pars">
+      <path d="M0,0 L-5,-5 M0,0 L-1,-7 M0,0 L3,-7 M0,0 L6,-4" stroke="#5f8f48" stroke-width="0.9" fill="none"/>
+      <g fill="#5a9648"><circle cx="-6.5" cy="-5" r="2.4"/><circle cx="-4.6" cy="-8.6" r="2.6"/><circle cx="-1.4" cy="-10.6" r="2.6"/><circle cx="2.2" cy="-10.4" r="2.6"/><circle cx="5.2" cy="-7.8" r="2.5"/><circle cx="6.8" cy="-4.4" r="2.2"/><circle cx="0.4" cy="-6.6" r="2.8"/><circle cx="-3" cy="-4.6" r="2.2"/><circle cx="3.6" cy="-4.2" r="2.2"/></g>
+      <g fill="#7fb862"><circle cx="-4" cy="-9.2" r="1.3"/><circle cx="1.6" cy="-11" r="1.3"/><circle cx="5" cy="-8.4" r="1.1"/><circle cx="-6.2" cy="-5.6" r="1"/><circle cx="-0.6" cy="-7.4" r="1.1"/></g>
+    </g>
+    <!-- 蚕豆苗：灰绿的小叶、白花黑斑、豆荚 -->
+    <g id="haba">
+      <path d="M0,0 C-1,-10 1,-22 0,-34" stroke="#6d9a58" stroke-width="1.7" fill="none"/>
+      <g fill="#8db486">
+        <use href="#leaf" transform="translate(0,-8) rotate(-150) scale(0.62)"/><use href="#leaf" transform="translate(0,-10) rotate(-30) scale(0.62)"/>
+        <use href="#leaf" transform="translate(0,-18) rotate(-145) scale(0.6)"/><use href="#leaf" transform="translate(0,-20) rotate(-35) scale(0.6)"/>
+        <use href="#leaf" transform="translate(0,-28) rotate(-130) scale(0.55)"/><use href="#leaf" transform="translate(0,-29) rotate(-50) scale(0.55)"/>
+        <use href="#leaf" transform="translate(0,-33) rotate(-90) scale(0.5)"/>
+      </g>
+      <g fill="#a6c79c"><use href="#leaf" transform="translate(0,-14) rotate(-160) scale(0.45)"/><use href="#leaf" transform="translate(0,-24) rotate(-20) scale(0.45)"/></g>
+      <g><ellipse cx="2.6" cy="-15" rx="2.1" ry="1.4" fill="#fbf7ef"/><circle cx="3.2" cy="-15" r="0.65" fill="#5c4c4a"/>
+        <ellipse cx="-2.6" cy="-24" rx="2.1" ry="1.4" fill="#fbf7ef"/><circle cx="-3.2" cy="-24" r="0.65" fill="#5c4c4a"/></g>
+      <path d="M1,-11 C5,-9 7,-4 6.2,0.5 C4.6,-2 3,-6 0.8,-8.5 Z" fill="#79a95a"/>
+      <path d="M-1,-19 C-5,-17 -6.6,-12 -6,-8 C-4.4,-10.5 -2.8,-14 -0.8,-16.5 Z" fill="#83b263"/>
+    </g>
+    <g id="tuft"><path d="M0,0 C-1,-3 -3,-5 -5,-6 M0,0 C0,-3 0,-6 1,-8 M0,0 C1,-3 3,-5 5,-5" stroke="#97ab74" stroke-width="0.9" fill="none" stroke-linecap="round"/></g>
+  </defs>
+
+  <g mask="url(#fade)">
+    <!-- 天空和地面 -->
+    <rect width="400" height="260" fill="url(#sky)"/>
+    <rect x="0" y="140" width="400" height="120" fill="url(#ground)"/>
+    <g filter="url(#soft2)" fill="#ffffff" opacity="0.7">
+      <ellipse cx="300" cy="10" rx="18" ry="4"/>
+    </g>
+
+    <g filter="url(#wc)">
+      <!-- 后面的楼：左、中（远）、右 -->
+      <rect x="116" y="86" width="152" height="58" fill="url(#bldM)"/>
+      <rect x="112" y="82" width="160" height="5" fill="#e6d8c6"/>
+      <g fill="#dde3df" opacity="0.9">
+        <rect x="128" y="96" width="9" height="11"/><rect x="150" y="96" width="9" height="11"/><rect x="172" y="96" width="9" height="11"/><rect x="194" y="96" width="9" height="11"/><rect x="216" y="96" width="9" height="11"/><rect x="238" y="96" width="9" height="11"/>
+        <rect x="128" y="116" width="9" height="11"/><rect x="150" y="116" width="9" height="11"/><rect x="172" y="116" width="9" height="11"/><rect x="194" y="116" width="9" height="11"/><rect x="216" y="116" width="9" height="11"/><rect x="238" y="116" width="9" height="11"/>
+      </g>
+
+      <rect x="6" y="62" width="112" height="82" fill="url(#bldL)"/>
+      <rect x="2" y="57" width="120" height="6" rx="1" fill="#dfc2a6"/>
+      <g fill="url(#glass)" stroke="#f6ecdd" stroke-width="1.4">
+        <rect x="20" y="73" width="15" height="17"/><rect x="54" y="73" width="15" height="17"/><rect x="88" y="73" width="15" height="17"/>
+        <rect x="20" y="101" width="15" height="17"/><rect x="54" y="101" width="15" height="17"/><rect x="88" y="101" width="15" height="17"/>
+      </g>
+      <g fill="#dcbb9c"><rect x="16" y="90" width="23" height="3"/><rect x="50" y="90" width="23" height="3"/><rect x="84" y="90" width="23" height="3"/><rect x="16" y="118" width="23" height="3"/><rect x="84" y="118" width="23" height="3"/></g>
+      <g stroke="#cfae90" stroke-width="0.8">
+        <line x1="17" y1="84" x2="38" y2="84"/><line x1="51" y1="84" x2="72" y2="84"/><line x1="85" y1="84" x2="106" y2="84"/>
+        <line x1="17" y1="112" x2="38" y2="112"/><line x1="85" y1="112" x2="106" y2="112"/>
+      </g>
+      <!-- 左楼阳台上的小花盆 -->
+      <path d="M57,85 L66,85 L65,90 L58,90 Z" fill="#d98b62"/><circle cx="59" cy="83" r="2.6" fill="#86b76a"/><circle cx="63.5" cy="82" r="2.8" fill="#7aae60"/>
+
+      <rect x="266" y="20" width="134" height="124" fill="url(#bldR)"/>
+      <rect x="262" y="15" width="138" height="6" rx="1" fill="#d9b49b"/>
+      <g fill="url(#glass)" stroke="#f4e6d8" stroke-width="1.4">
+        <rect x="280" y="31" width="15" height="18"/><rect x="312" y="31" width="15" height="18"/><rect x="344" y="31" width="15" height="18"/><rect x="376" y="31" width="15" height="18"/>
+        <rect x="280" y="60" width="15" height="18"/><rect x="312" y="60" width="15" height="18"/><rect x="344" y="60" width="15" height="18"/><rect x="376" y="60" width="15" height="18"/>
+        <rect x="280" y="89" width="15" height="18"/><rect x="312" y="89" width="15" height="18"/><rect x="344" y="89" width="15" height="18"/><rect x="376" y="89" width="15" height="18"/>
+        <rect x="280" y="118" width="15" height="16"/><rect x="312" y="118" width="15" height="16"/><rect x="344" y="118" width="15" height="16"/><rect x="376" y="118" width="15" height="16"/>
+      </g>
+      <g fill="#d3ab91"><rect x="276" y="49" width="23" height="3"/><rect x="340" y="49" width="23" height="3"/><rect x="308" y="78" width="23" height="3"/><rect x="372" y="78" width="23" height="3"/><rect x="276" y="107" width="23" height="3"/><rect x="340" y="107" width="23" height="3"/></g>
+      <g stroke="#c99f86" stroke-width="0.8">
+        <line x1="277" y1="43" x2="298" y2="43"/><line x1="341" y1="43" x2="362" y2="43"/><line x1="309" y1="72" x2="330" y2="72"/><line x1="373" y1="72" x2="394" y2="72"/><line x1="277" y1="101" x2="298" y2="101"/><line x1="341" y1="101" x2="362" y2="101"/>
+      </g>
+      <!-- 右楼阳台上的绿植 -->
+      <g><path d="M313,73 L322,73 L321,78 L314,78 Z" fill="#d98b62"/><circle cx="315" cy="71" r="2.8" fill="#86b76a"/><circle cx="320" cy="70" r="3" fill="#74a95c"/>
+        <path d="M282,102 L291,102 L290,107 L283,107 Z" fill="#cf8560"/><circle cx="284.5" cy="100" r="2.6" fill="#7aae60"/><circle cx="289" cy="99.5" r="2.8" fill="#8cbc6e"/>
+        <path d="M346,44 L355,44 L354,49 L347,49 Z" fill="#d98b62"/><circle cx="348.5" cy="42" r="2.6" fill="#8cbc6e"/><circle cx="353" cy="41.5" r="2.8" fill="#74a95c"/></g>
+
+      <!-- 楼脚下的矮树篱 -->
+      <g>
+        <ellipse cx="20" cy="142" rx="22" ry="8" fill="#a3bf89"/><ellipse cx="58" cy="143" rx="24" ry="7.5" fill="#99b77f"/><ellipse cx="98" cy="142" rx="22" ry="8" fill="#a8c48e"/>
+        <ellipse cx="140" cy="143" rx="22" ry="6.5" fill="#b3cb98"/><ellipse cx="184" cy="143" rx="24" ry="6" fill="#aac593"/><ellipse cx="228" cy="143" rx="22" ry="6.5" fill="#b3cb98"/>
+        <ellipse cx="270" cy="142" rx="22" ry="8" fill="#a3bf89"/><ellipse cx="312" cy="143" rx="24" ry="7.5" fill="#99b77f"/><ellipse cx="354" cy="142" rx="22" ry="8" fill="#a8c48e"/><ellipse cx="394" cy="143" rx="20" ry="7" fill="#9ebb84"/>
+        <g fill="#c2d7a8" opacity="0.8"><ellipse cx="14" cy="138" rx="8" ry="3"/><ellipse cx="94" cy="138" rx="8" ry="3"/><ellipse cx="180" cy="140" rx="8" ry="2.5"/><ellipse cx="266" cy="138" rx="8" ry="3"/><ellipse cx="350" cy="138" rx="8" ry="3"/></g>
+      </g>
+
+      <!-- 菜畦之间浅色的碎石小路 -->
+      <path d="M176,150 L222,150 L250,260 L148,260 Z" fill="#efe4cc" opacity="0.75"/>
+      <path d="M0,178 L400,178 L400,184 L0,184 Z" fill="#efe4cc" opacity="0.6"/>
+      <g fill="#cdb894" opacity="0.7"><circle cx="190" cy="196" r="0.9"/><circle cx="212" cy="182" r="0.8"/><circle cx="178" cy="250" r="1"/><circle cx="226" cy="246" r="1"/><circle cx="196" cy="166" r="0.8"/><circle cx="60" cy="246" r="1"/><circle cx="330" cy="244" r="1"/><circle cx="120" cy="180" r="0.8"/></g>
+
+      <!-- 后排左：蚕豆 -->
+      <use href="#haba" transform="translate(97,155)"/><use href="#haba" transform="translate(116,155) scale(1.05)"/><use href="#haba" transform="translate(135,155)"/><use href="#haba" transform="translate(154,155) scale(0.95)"/>
+      <polygon points="86,149 172,149 170,159 76,159" fill="#dab88f"/>
+      <polygon points="89,151.2 169.6,151.2 167.6,157.4 80,157.4" fill="#8e6a4c"/>
+      <use href="#haba" transform="translate(106,157) scale(0.9)"/><use href="#haba" transform="translate(126,157) scale(0.95)"/><use href="#haba" transform="translate(145,157) scale(0.9)"/>
+      <rect x="76" y="159" width="94" height="13" fill="url(#wood)"/>
+      <line x1="76" y1="165.5" x2="170" y2="165.5" stroke="#a7794f" stroke-width="0.8" opacity="0.8"/>
+      <polygon points="170,159 172.5,149 172.5,161 170,172" fill="#a57a55"/>
+
+      <!-- 后排右：生菜 -->
+      <polygon points="228,149 314,149 324,159 230,159" fill="#dab88f"/>
+      <polygon points="231,151.2 311,151.2 320,157.4 233,157.4" fill="#8e6a4c"/>
+      <use href="#lettuce" transform="translate(246,157) scale(0.56)"/><use href="#lettuce" transform="translate(266,157) scale(0.58)"/><use href="#lettuce" transform="translate(286,157) scale(0.56)"/><use href="#lettuce" transform="translate(306,157) scale(0.58)"/>
+      <rect x="230" y="159" width="94" height="13" fill="url(#wood)"/>
+      <line x1="230" y1="165.5" x2="324" y2="165.5" stroke="#a7794f" stroke-width="0.8" opacity="0.8"/>
+      <polygon points="230,159 227.5,149 227.5,161 230,172" fill="#a57a55"/>
+
+      <!-- 前排左：欧芹，插着一把小铲子 -->
+      <polygon points="47,186 163,186 158,205 28,205" fill="#dab88f"/>
+      <polygon points="50.5,188.6 159.8,188.6 155.6,202.6 32.5,202.6" fill="#8e6a4c"/>
+      <g fill="#9d7858" opacity="0.6"><ellipse cx="70" cy="194" rx="14" ry="2"/><ellipse cx="128" cy="198" rx="16" ry="2"/></g>
+      <use href="#pars" transform="translate(60,193)"/><use href="#pars" transform="translate(80,193) scale(1.05)"/><use href="#pars" transform="translate(100,193)"/><use href="#pars" transform="translate(120,193) scale(1.05)"/><use href="#pars" transform="translate(140,193)"/>
+      <use href="#pars" transform="translate(47,201) scale(1.2)"/><use href="#pars" transform="translate(70,201) scale(1.25)"/><use href="#pars" transform="translate(93,201) scale(1.2)"/><use href="#pars" transform="translate(116,201) scale(1.25)"/><use href="#pars" transform="translate(136,201) scale(1.15)"/>
+      <!-- 小铲子 -->
+      <path d="M151,199 L156,185" stroke="#b58a5e" stroke-width="2.6" stroke-linecap="round"/>
+      <path d="M148.2,198 L154,200.5 L151.4,205.5 C149.8,206.2 147.6,205.2 147,203.6 Z" fill="#a9b5b4"/>
+      <rect x="28" y="205" width="130" height="18" fill="url(#wood)"/>
+      <line x1="28" y1="214" x2="158" y2="214" stroke="#a7794f" stroke-width="0.9" opacity="0.8"/>
+      <g stroke="#a7794f" stroke-width="0.7" opacity="0.6"><line x1="72" y1="205" x2="72" y2="214"/><line x1="118" y1="214" x2="118" y2="223"/></g>
+      <polygon points="158,205 163,186 163,202 158,223" fill="#a57a55"/>
+
+      <!-- 前排右：生菜 -->
+      <polygon points="237,186 353,186 372,205 242,205" fill="#dab88f"/>
+      <polygon points="240,188.6 350.2,188.6 367.6,202.6 245.4,202.6" fill="#8e6a4c"/>
+      <use href="#lettuce" transform="translate(262,201) scale(0.82)"/><use href="#lettuce" transform="translate(291,201) scale(0.86)"/><use href="#lettuce" transform="translate(320,201) scale(0.82)"/><use href="#lettuce" transform="translate(349,201) scale(0.8)"/>
+      <rect x="242" y="205" width="130" height="18" fill="url(#wood)"/>
+      <line x1="242" y1="214" x2="372" y2="214" stroke="#a7794f" stroke-width="0.9" opacity="0.8"/>
+      <g stroke="#a7794f" stroke-width="0.7" opacity="0.6"><line x1="290" y1="205" x2="290" y2="214"/><line x1="332" y1="214" x2="332" y2="223"/></g>
+      <polygon points="242,205 237,186 237,202 242,223" fill="#a57a55"/>
+
+      <!-- 绿色浇水壶 -->
+      <path d="M190,222 C180,218 174,211 170,203" stroke="#7ea866" stroke-width="4.2" fill="none" stroke-linecap="round"/>
+      <path d="M165,199 L173,197 L174,205 L167,205 Z" fill="#6f995a"/>
+      <path d="M187,215 C187,210 190,209 194,209 L210,209 C214,209 217,210 217,215 L216,236 C216,238 214,239 212,239 L192,239 C190,239 188,238 188,236 Z" fill="url(#can)"/>
+      <path d="M194,209 C194,197 210,197 210,209" stroke="#719b5b" stroke-width="3.2" fill="none"/>
+      <rect x="188" y="226" width="28" height="2.6" fill="#b3d39b" opacity="0.8"/>
+      <ellipse cx="195" cy="219" rx="2.4" ry="6" fill="#fff" opacity="0.35"/>
+
+      <!-- 草丛 -->
+      <use href="#tuft" transform="translate(16,232)"/><use href="#tuft" transform="translate(178,176)"/><use href="#tuft" transform="translate(386,232) scale(0.9)"/><use href="#tuft" transform="translate(234,250)"/><use href="#tuft" transform="translate(12,170)"/><use href="#tuft" transform="translate(388,172)"/>
+    </g>
+
+    <!-- 下午的暖光 -->
+    <ellipse cx="200" cy="200" rx="150" ry="50" fill="url(#warm)" opacity="0.5"/>
+
+    <!-- 地面阴影 -->
+    <g filter="url(#soft2)" opacity="0.2" fill="#8a6a4a">
+      <ellipse cx="128" cy="173.5" rx="52" ry="3"/><ellipse cx="280" cy="173.5" rx="52" ry="3"/>
+      <ellipse cx="96" cy="225" rx="72" ry="4"/><ellipse cx="310" cy="225" rx="72" ry="4"/><ellipse cx="203" cy="240" rx="18" ry="2.5"/>
+    </g>
+    <!-- 纸纹 -->
+    <rect width="400" height="260" filter="url(#grain)"/>
+  </g>
+</svg>

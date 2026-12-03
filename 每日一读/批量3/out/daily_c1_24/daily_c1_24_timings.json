@@ -1,0 +1,261 @@
+{
+ "voice": "qwen3_M1F5_25",
+ "file": "daily_c1_24.mp3",
+ "duration": 59.29,
+ "sentence_pause": 1.0,
+ "loudness": {
+  "integrated_lufs": -16.49,
+  "sentence_max_dev_lu": 0.38,
+  "short_term_std_lu": 0.87,
+  "short_term_std_full_lu": 0.89,
+  "peak_dbfs": -1.81,
+  "buzz_hz": 8819.8,
+  "buzz_db": 5.6,
+  "comb_db": -0.57
+ },
+ "voice_cfg": {
+  "label": "Qwen3-TTS 1.7B（克隆合成音色 Supertonic 3 M1+F5 0.25：更细、稍高的西语男声；真人感最强，2026-10-15 自然度机测 4.26，Supertonic 约 3.4）。2026-11-10 分级阅读第二批（原速）：加 safe_short_term 0.97 和 leveler_ladder，短时响度波动超过安全线时只对这一篇依次加强慢速电平再试（同 qwen3_M1F5_25_slow；默认一档 1.0 秒 ±4 dB 不变，已通过的篇目结果不变）。2026-11-24 每日一读第二批：leveler_ladder 末尾也加 0.4 秒 ±10 dB、0.3 秒 ±12 dB 两档（同 qwen3_M1F5_25_slow；B1-16 在句间 0.8 秒、前四档的短时响度波动是 1.11—1.00 LU）；只有前面各档都不过才会用到，已通过的篇目结果不变",
+  "engine": "worker",
+  "python": "self",
+  "script": "qwen3tts.py",
+  "mode": "clone",
+  "model_dir": "西班牙语/models/qwen3-base",
+  "language": "spanish",
+  "seed": 1234,
+  "num_threads": 4,
+  "dtype": "float32",
+  "ref_audio": "西班牙语/配音选型/参考音色/M1F5_25.wav",
+  "lead_in": 0.5,
+  "sentence_pause": 1.0,
+  "tail": 1.2,
+  "clause_pause": 0.28,
+  "lufs": -16.0,
+  "kbps": 128,
+  "debuzz": [],
+  "safe_short_term": 0.97,
+  "leveler_ladder": [
+   [
+    0.75,
+    6.0
+   ],
+   [
+    0.75,
+    8.0
+   ],
+   [
+    0.5,
+    8.0
+   ],
+   [
+    0.4,
+    10.0
+   ],
+   [
+    0.3,
+    12.0
+   ]
+  ],
+  "leveler_win": 1.0,
+  "leveler_rng": 4.0
+ },
+ "sentences": [
+  {
+   "k": 1,
+   "para": 1,
+   "start": 0.5,
+   "end": 1.93,
+   "parts": [
+    [
+     0.5,
+     1.93
+    ]
+   ],
+   "segments": [
+    "El valor de la gratitud."
+   ],
+   "text": "El valor de la gratitud.",
+   "read": "El valor de la gratitud."
+  },
+  {
+   "k": 2,
+   "para": 2,
+   "start": 2.93,
+   "end": 9.47,
+   "parts": [
+    [
+     2.93,
+     5.71
+    ],
+    [
+     5.99,
+     7.31
+    ],
+    [
+     7.59,
+     9.47
+    ]
+   ],
+   "segments": [
+    "La primera luz entra por la ventana y alcanza,",
+    "sobre la repisa,",
+    "una tarjeta todavía en blanco."
+   ],
+   "text": "La primera luz entra por la ventana y alcanza, sobre la repisa, una tarjeta todavía en blanco.",
+   "read": "La primera luz entra por la ventana y alcanza, sobre la repisa, una tarjeta todavía en blanco."
+  },
+  {
+   "k": 3,
+   "para": 2,
+   "start": 10.47,
+   "end": 14.26,
+   "parts": [
+    [
+     10.47,
+     14.26
+    ]
+   ],
+   "segments": [
+    "La acompañan una margarita recién cortada y una taza de té."
+   ],
+   "text": "La acompañan una margarita recién cortada y una taza de té.",
+   "read": "La acompañan una margarita recién cortada y una taza de té."
+  },
+  {
+   "k": 4,
+   "para": 2,
+   "start": 15.26,
+   "end": 21.12,
+   "parts": [
+    [
+     15.26,
+     16.78
+    ],
+    [
+     17.06,
+     21.12
+    ]
+   ],
+   "segments": [
+    "Quiero escribir a Rosa,",
+    "la vecina que me cuidaba de niño cuando mis padres trabajaban hasta tarde."
+   ],
+   "text": "Quiero escribir a Rosa, la vecina que me cuidaba de niño cuando mis padres trabajaban hasta tarde.",
+   "read": "Quiero escribir a Rosa, la vecina que me cuidaba de niño cuando mis padres trabajaban hasta tarde."
+  },
+  {
+   "k": 5,
+   "para": 2,
+   "start": 22.12,
+   "end": 28.85,
+   "parts": [
+    [
+     22.12,
+     24.63
+    ],
+    [
+     24.91,
+     28.85
+    ]
+   ],
+   "segments": [
+    "Nunca le di las gracias como se merecía,",
+    "y ahora cualquier frase me parece demasiado pequeña para lo que le debo."
+   ],
+   "text": "Nunca le di las gracias como se merecía, y ahora cualquier frase me parece demasiado pequeña para lo que le debo.",
+   "read": "Nunca le di las gracias como se merecía, y ahora cualquier frase me parece demasiado pequeña para lo que le debo."
+  },
+  {
+   "k": 6,
+   "para": 3,
+   "start": 29.85,
+   "end": 35.63,
+   "parts": [
+    [
+     29.85,
+     33.07
+    ],
+    [
+     33.35,
+     35.63
+    ]
+   ],
+   "segments": [
+    "A menudo reducimos la gratitud a una mera cortesía,",
+    "pero es ante todo una manera de mirar."
+   ],
+   "text": "A menudo reducimos la gratitud a una mera cortesía, pero es ante todo una manera de mirar.",
+   "read": "A menudo reducimos la gratitud a una mera cortesía, pero es ante todo una manera de mirar."
+  },
+  {
+   "k": 7,
+   "para": 3,
+   "start": 36.63,
+   "end": 43.9,
+   "parts": [
+    [
+     36.63,
+     39.84
+    ],
+    [
+     40.12,
+     42.0
+    ],
+    [
+     42.28,
+     43.9
+    ]
+   ],
+   "segments": [
+    "Agradecer supone admitir que nadie se hace a sí mismo:",
+    "somos, en gran medida,",
+    "lo que otros nos han dado."
+   ],
+   "text": "Agradecer supone admitir que nadie se hace a sí mismo: somos, en gran medida, lo que otros nos han dado.",
+   "read": "Agradecer supone admitir que nadie se hace a sí mismo: somos, en gran medida, lo que otros nos han dado."
+  },
+  {
+   "k": 8,
+   "para": 3,
+   "start": 44.9,
+   "end": 51.32,
+   "parts": [
+    [
+     44.9,
+     46.89
+    ],
+    [
+     47.17,
+     51.32
+    ]
+   ],
+   "segments": [
+    "Tal vez por ello cuesta expresarla:",
+    "reconocer una deuda que nunca podremos saldar del todo exige cierta humildad."
+   ],
+   "text": "Tal vez por ello cuesta expresarla: reconocer una deuda que nunca podremos saldar del todo exige cierta humildad.",
+   "read": "Tal vez por ello cuesta expresarla: reconocer una deuda que nunca podremos saldar del todo exige cierta humildad."
+  },
+  {
+   "k": 9,
+   "para": 3,
+   "start": 52.32,
+   "end": 58.09,
+   "parts": [
+    [
+     52.32,
+     55.42
+    ],
+    [
+     55.7,
+     58.09
+    ]
+   ],
+   "segments": [
+    "Esta vez no esperaré hasta encontrar la frase perfecta:",
+    "le escribiré antes de que se enfríe el té."
+   ],
+   "text": "Esta vez no esperaré hasta encontrar la frase perfecta: le escribiré antes de que se enfríe el té.",
+   "read": "Esta vez no esperaré hasta encontrar la frase perfecta: le escribiré antes de que se enfríe el té."
+  }
+ ]
+}

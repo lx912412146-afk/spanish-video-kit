@@ -1,0 +1,130 @@
+{
+ "id": "daily_b2_23",
+ "level": "B2",
+ "no": 23,
+ "title_es": "Los coches eléctricos",
+ "title_zh": "电动汽车",
+ "slogan": "每日一读 积少成多",
+ "voice": "qwen3_M1F5_25",
+ "_说明": "西班牙语每日一读 B2 第 23 篇。原创短文。语法：简单过去时与过去未完成时叙述（cambié、estaba preocupado）、soler + 原形（Suelo cargarlo）、现在完成时（me he quedado）、强调结构 Lo que más me sorprendió fue、自复被动（se necesitan、se produjera）、关系形容词 cuya、过去虚拟式 + 条件式的假设句（si … se produjera …, … sería）、no basta con、条件式（deberíamos）；连接语 sin duda、no obstante、además、por lo tanto、ya que。9 句，133 词。第一人称叙述者为男性（estaba preocupado）。不提任何品牌和厂家；coche de gasolina 译作“燃油车”；autonomía 在这里是电动车的“续航能力”，不是“自主”；quedarse sin batería 译作“电量耗尽”；humo 指汽车尾气，译作“尾气”；第 2 句树荫下的充电桩、第 3 句街对面的公园和插图里树下的充电桩、马路对面的公园草地和树对应。第 5 句原为 apenas se oye el motor，oye 和 el 元音连读，改为 el motor apenas se oye，动词放到句末；第 7 句原想用 cuya extracción daña el entorno，daña 和 el 元音连读，改为 tiene un fuerte impacto ambiental。标题词 coches eléctricos 在第 6 句原样出现，排在词汇表最前。第 6 句 ya que 前的逗号隔开原因从句，照常停顿。全篇没有名词列举，no_pause_commas 为空。审校改动：第 3 句 al fondo de la calle（街道尽头）改为 al otro lado de la calle（街对面），因为插图是街道的侧面，公园在马路对面，不在街道尽头；同一句加主语 yo（Mientras se carga, yo paseo），避免第三人称的 se carga 后面紧跟第一人称的 paseo 被识别成第三人称。词汇 al fondo de 随之删去，补第 8 句的 ventaja（优势），排在 carbón 后面。",
+ "no_pause_commas": {},
+ "vocab": [
+  [
+   "coche eléctrico",
+   "电动汽车",
+   "coches eléctricos"
+  ],
+  [
+   "de segunda mano",
+   "二手的",
+   "de segunda mano"
+  ],
+  [
+   "cargar",
+   "充电",
+   "cargarlo"
+  ],
+  [
+   "punto de recarga",
+   "充电桩",
+   "punto de recarga"
+  ],
+  [
+   "a la sombra de",
+   "在阴凉处",
+   "a la sombra de"
+  ],
+  [
+   "autonomía",
+   "续航能力",
+   "autonomía"
+  ],
+  [
+   "quedarse sin",
+   "用完",
+   "quedado sin"
+  ],
+  [
+   "sin duda",
+   "毫无疑问",
+   "Sin duda"
+  ],
+  [
+   "ya que",
+   "因为，既然",
+   "ya que"
+  ],
+  [
+   "emitir",
+   "排放",
+   "emiten"
+  ],
+  [
+   "humo",
+   "尾气，烟",
+   "humo"
+  ],
+  [
+   "extracción",
+   "开采",
+   "extracción"
+  ],
+  [
+   "carbón",
+   "煤",
+   "carbón"
+  ],
+  [
+   "ventaja",
+   "优势",
+   "ventaja"
+  ],
+  [
+   "bastar con",
+   "只需，足够",
+   "basta con"
+  ]
+ ],
+ "paras": [
+  [
+   {
+    "es": "Hace unos meses cambié mi viejo coche de gasolina por uno eléctrico de segunda mano.",
+    "zh": "几个月前，我把那辆旧的燃油车换成了一辆二手电动车。"
+   },
+   {
+    "es": "Suelo cargarlo en un punto de recarga situado a la sombra de un árbol.",
+    "zh": "我一般在树荫下的一个充电桩给它充电。"
+   },
+   {
+    "es": "Mientras se carga, yo paseo por el parque que hay al otro lado de la calle.",
+    "zh": "充电的时候，我就去街对面的公园散散步。"
+   },
+   {
+    "es": "Al principio estaba preocupado por la autonomía, pero nunca me he quedado sin batería.",
+    "zh": "起初我担心它的续航能力，但我从来没有遇到过电量耗尽的情况。"
+   },
+   {
+    "es": "Lo que más me sorprendió fue el silencio: el motor apenas se oye.",
+    "zh": "最让我惊讶的是它的安静：几乎听不到发动机的声音。"
+   }
+  ],
+  [
+   {
+    "es": "Sin duda, los coches eléctricos mejoran la calidad del aire urbano, ya que no emiten humo.",
+    "zh": "毫无疑问，电动汽车不排放尾气，能改善城市的空气质量。"
+   },
+   {
+    "es": "No obstante, para fabricar sus baterías se necesitan minerales escasos cuya extracción tiene un fuerte impacto ambiental.",
+    "zh": "然而，制造电池需要稀缺的矿物，而开采这些矿物会对环境造成严重的影响。"
+   },
+   {
+    "es": "Además, si la electricidad se produjera quemando carbón, la ventaja sería mucho menor.",
+    "zh": "此外，如果电是靠烧煤发出来的，它的优势就会小得多。"
+   },
+   {
+    "es": "Por lo tanto, no basta con cambiar de motor: también deberíamos usar menos el coche.",
+    "zh": "因此，光是换一种发动机还不够：我们还应该少开车。"
+   }
+  ]
+ ]
+}

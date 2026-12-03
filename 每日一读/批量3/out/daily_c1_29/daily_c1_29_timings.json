@@ -1,0 +1,286 @@
+{
+ "voice": "qwen3_M1F5_25",
+ "file": "daily_c1_29.mp3",
+ "duration": 62.7,
+ "sentence_pause": 1.0,
+ "loudness": {
+  "integrated_lufs": -16.43,
+  "sentence_max_dev_lu": 0.39,
+  "short_term_std_lu": 0.89,
+  "short_term_std_full_lu": 0.9,
+  "peak_dbfs": -1.8,
+  "buzz_hz": 8781.0,
+  "buzz_db": 5.8,
+  "comb_db": -0.52
+ },
+ "voice_cfg": {
+  "label": "Qwen3-TTS 1.7B（克隆合成音色 Supertonic 3 M1+F5 0.25：更细、稍高的西语男声；真人感最强，2026-10-15 自然度机测 4.26，Supertonic 约 3.4）。2026-11-10 分级阅读第二批（原速）：加 safe_short_term 0.97 和 leveler_ladder，短时响度波动超过安全线时只对这一篇依次加强慢速电平再试（同 qwen3_M1F5_25_slow；默认一档 1.0 秒 ±4 dB 不变，已通过的篇目结果不变）。2026-11-24 每日一读第二批：leveler_ladder 末尾也加 0.4 秒 ±10 dB、0.3 秒 ±12 dB 两档（同 qwen3_M1F5_25_slow；B1-16 在句间 0.8 秒、前四档的短时响度波动是 1.11—1.00 LU）；只有前面各档都不过才会用到，已通过的篇目结果不变",
+  "engine": "worker",
+  "python": "self",
+  "script": "qwen3tts.py",
+  "mode": "clone",
+  "model_dir": "西班牙语/models/qwen3-base",
+  "language": "spanish",
+  "seed": 1234,
+  "num_threads": 4,
+  "dtype": "float32",
+  "ref_audio": "西班牙语/配音选型/参考音色/M1F5_25.wav",
+  "lead_in": 0.5,
+  "sentence_pause": 1.0,
+  "tail": 1.2,
+  "clause_pause": 0.28,
+  "lufs": -16.0,
+  "kbps": 128,
+  "debuzz": [],
+  "safe_short_term": 0.97,
+  "leveler_ladder": [
+   [
+    0.75,
+    6.0
+   ],
+   [
+    0.75,
+    8.0
+   ],
+   [
+    0.5,
+    8.0
+   ],
+   [
+    0.4,
+    10.0
+   ],
+   [
+    0.3,
+    12.0
+   ]
+  ],
+  "leveler_win": 1.0,
+  "leveler_rng": 4.0
+ },
+ "sentences": [
+  {
+   "k": 1,
+   "para": 1,
+   "start": 0.5,
+   "end": 2.01,
+   "parts": [
+    [
+     0.5,
+     2.01
+    ]
+   ],
+   "segments": [
+    "El patrimonio inmaterial."
+   ],
+   "text": "El patrimonio inmaterial.",
+   "read": "El patrimonio inmaterial."
+  },
+  {
+   "k": 2,
+   "para": 2,
+   "start": 3.01,
+   "end": 11.26,
+   "parts": [
+    [
+     3.01,
+     4.18
+    ],
+    [
+     4.46,
+     6.14
+    ],
+    [
+     6.42,
+     11.26
+    ]
+   ],
+   "segments": [
+    "En casa de mi tía,",
+    "sobre una mesa de madera,",
+    "hay una guitarra, unas castañuelas, un abanico abierto y un mantón bordado."
+   ],
+   "text": "En casa de mi tía, sobre una mesa de madera, hay una guitarra, unas castañuelas, un abanico abierto y un mantón bordado.",
+   "read": "En casa de mi tía, sobre una mesa de madera, hay una guitarra, unas castañuelas, un abanico abierto y un mantón bordado."
+  },
+  {
+   "k": 3,
+   "para": 2,
+   "start": 12.26,
+   "end": 17.92,
+   "parts": [
+    [
+     12.26,
+     14.98
+    ],
+    [
+     15.26,
+     17.92
+    ]
+   ],
+   "segments": [
+    "Ella bailó media vida en las fiestas del pueblo,",
+    "y hoy transmite su saber a las niñas del barrio."
+   ],
+   "text": "Ella bailó media vida en las fiestas del pueblo, y hoy transmite su saber a las niñas del barrio.",
+   "read": "Ella bailó media vida en las fiestas del pueblo, y hoy transmite su saber a las niñas del barrio."
+  },
+  {
+   "k": 4,
+   "para": 2,
+   "start": 18.92,
+   "end": 25.02,
+   "parts": [
+    [
+     18.92,
+     21.57
+    ],
+    [
+     21.85,
+     25.02
+    ]
+   ],
+   "segments": [
+    "Cuando abre el abanico con un golpe de muñeca,",
+    "yo comprendo que ese gesto no lo enseña ningún libro."
+   ],
+   "text": "Cuando abre el abanico con un golpe de muñeca, yo comprendo que ese gesto no lo enseña ningún libro.",
+   "read": "Cuando abre el abanico con un golpe de muñeca, yo comprendo que ese gesto no lo enseña ningún libro."
+  },
+  {
+   "k": 5,
+   "para": 3,
+   "start": 26.02,
+   "end": 30.65,
+   "parts": [
+    [
+     26.02,
+     28.09
+    ],
+    [
+     28.37,
+     30.65
+    ]
+   ],
+   "segments": [
+    "Estos objetos caben en una vitrina,",
+    "pero lo que les da sentido no cabe en ninguna."
+   ],
+   "text": "Estos objetos caben en una vitrina, pero lo que les da sentido no cabe en ninguna.",
+   "read": "Estos objetos caben en una vitrina, pero lo que les da sentido no cabe en ninguna."
+  },
+  {
+   "k": 6,
+   "para": 3,
+   "start": 31.65,
+   "end": 37.58,
+   "parts": [
+    [
+     31.65,
+     34.55
+    ],
+    [
+     34.83,
+     37.58
+    ]
+   ],
+   "segments": [
+    "El patrimonio inmaterial carece de soporte físico:",
+    "su único archivo es el cuerpo de quien lo practica."
+   ],
+   "text": "El patrimonio inmaterial carece de soporte físico: su único archivo es el cuerpo de quien lo practica.",
+   "read": "El patrimonio inmaterial carece de soporte físico: su único archivo es el cuerpo de quien lo practica."
+  },
+  {
+   "k": 7,
+   "para": 3,
+   "start": 38.58,
+   "end": 44.91,
+   "parts": [
+    [
+     38.58,
+     40.1
+    ],
+    [
+     40.38,
+     42.9
+    ],
+    [
+     43.18,
+     44.91
+    ]
+   ],
+   "segments": [
+    "Por eso es tan frágil:",
+    "si una generación dejara de transmitirlo,",
+    "se perdería sin remedio."
+   ],
+   "text": "Por eso es tan frágil: si una generación dejara de transmitirlo, se perdería sin remedio.",
+   "read": "Por eso es tan frágil: si una generación dejara de transmitirlo, se perdería sin remedio."
+  },
+  {
+   "k": 8,
+   "para": 3,
+   "start": 45.91,
+   "end": 53.37,
+   "parts": [
+    [
+     45.91,
+     48.99
+    ],
+    [
+     49.27,
+     50.33
+    ],
+    [
+     50.61,
+     51.99
+    ],
+    [
+     52.27,
+     53.37
+    ]
+   ],
+   "segments": [
+    "Además, cada intérprete deja su propio sello,",
+    "y la tradición,",
+    "a medida que se hereda,",
+    "se renueva."
+   ],
+   "text": "Además, cada intérprete deja su propio sello, y la tradición, a medida que se hereda, se renueva.",
+   "read": "Además, cada intérprete deja su propio sello, y la tradición, a medida que se hereda, se renueva."
+  },
+  {
+   "k": 9,
+   "para": 3,
+   "start": 54.37,
+   "end": 61.5,
+   "parts": [
+    [
+     54.37,
+     56.48
+    ],
+    [
+     56.76,
+     58.14
+    ],
+    [
+     58.42,
+     59.56
+    ],
+    [
+     59.84,
+     61.5
+    ]
+   ],
+   "segments": [
+    "Algún día el abanico quedará quieto;",
+    "lo importante es que,",
+    "para entonces,",
+    "otras manos sepan abrirlo."
+   ],
+   "text": "Algún día el abanico quedará quieto; lo importante es que, para entonces, otras manos sepan abrirlo.",
+   "read": "Algún día el abanico quedará quieto; lo importante es que, para entonces, otras manos sepan abrirlo."
+  }
+ ]
+}

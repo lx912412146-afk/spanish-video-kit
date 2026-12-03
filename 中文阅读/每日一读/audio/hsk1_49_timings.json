@@ -1,0 +1,158 @@
+{
+ "file": "hsk1_49.mp3",
+ "duration": 20.9,
+ "tempo": 0.73,
+ "tempo_before": 0.73,
+ "sentence_pause": 1.0,
+ "title_read": "我喜欢我的学校。",
+ "title_variant": 0,
+ "loudness": {
+  "integrated_lufs": -16.42,
+  "sentence_max_dev_lu": 0.44,
+  "short_term_std_lu": 0.54,
+  "short_term_std_full_lu": 0.56,
+  "peak_dbfs": -2.22,
+  "buzz_hz": 3656.2,
+  "buzz_db": 6.6,
+  "comb_db": -0.06
+ },
+ "voice_cfg": {
+  "label": "Qwen3-TTS 克隆 ref_zh.wav（中文女声），0.75 倍速",
+  "engine": "worker",
+  "python": "self",
+  "script": "qwen3tts.py",
+  "mode": "clone",
+  "model_dir": "西班牙语/models/qwen3-base",
+  "language": "chinese",
+  "seed": 1234,
+  "num_threads": 4,
+  "dtype": "float32",
+  "ref_audio": "教学视频/第一册第1课/build/ref_zh.wav",
+  "ref_text": "同学们好，欢迎来到西班牙语课堂。今天我们一起学习发音、语法和课文，请大家跟着我认真练习。",
+  "lead_in": 0.5,
+  "sentence_pause": 0.8,
+  "tail": 1.2,
+  "clause_pause": 0.35,
+  "lufs": -16.0,
+  "kbps": 128,
+  "debuzz": [],
+  "max_s_per_char": 0.4,
+  "tempo": 0.73,
+  "pitch_cents": 0
+ },
+ "sentences": [
+  {
+   "k": 1,
+   "para": 0,
+   "start": 0.5,
+   "end": 2.26,
+   "parts": [
+    [
+     0.5,
+     2.26
+    ]
+   ],
+   "segments": [
+    "我喜欢我的学校。"
+   ],
+   "text": "我喜欢我的学校。",
+   "read": "我喜欢我的学校。",
+   "asr_final": "我喜欢我的学校"
+  },
+  {
+   "k": 2,
+   "para": 1,
+   "start": 3.26,
+   "end": 5.131,
+   "parts": [
+    [
+     3.26,
+     5.131
+    ]
+   ],
+   "segments": [
+    "我很喜欢我的学校。"
+   ],
+   "text": "我很喜欢我的学校。",
+   "read": "我很喜欢我的学校。",
+   "asr_final": "我很喜欢我的学校"
+  },
+  {
+   "k": 3,
+   "para": 1,
+   "start": 6.131,
+   "end": 8.781,
+   "parts": [
+    [
+     6.131,
+     8.781
+    ]
+   ],
+   "segments": [
+    "学校里有很多老师和学生。"
+   ],
+   "text": "学校里有很多老师和学生。",
+   "read": "学校里有很多老师和学生。",
+   "asr_final": "学校里有很多老师和学生"
+  },
+  {
+   "k": 4,
+   "para": 1,
+   "start": 9.781,
+   "end": 12.131,
+   "parts": [
+    [
+     9.781,
+     12.131
+    ]
+   ],
+   "segments": [
+    "我的朋友也在这里学习。"
+   ],
+   "text": "我的朋友也在这里学习。",
+   "read": "我的朋友也在这里学习。",
+   "asr_final": "我的朋友也在这里学习"
+  },
+  {
+   "k": 5,
+   "para": 1,
+   "start": 13.131,
+   "end": 16.06,
+   "parts": [
+    [
+     13.131,
+     14.95
+    ],
+    [
+     15.3,
+     16.06
+    ]
+   ],
+   "segments": [
+    "我们每天一起上课、",
+    "吃饭。"
+   ],
+   "text": "我们每天一起上课、吃饭。",
+   "read": "我们每天一起上课、吃饭。",
+   "asr_final": "我们每天一起上课吃饭"
+  },
+  {
+   "k": 6,
+   "para": 1,
+   "start": 17.06,
+   "end": 19.7,
+   "parts": [
+    [
+     17.06,
+     19.7
+    ]
+   ],
+   "segments": [
+    "我在学校认识了很多朋友。"
+   ],
+   "text": "我在学校认识了很多朋友。",
+   "read": "我在学校认识了很多朋友。",
+   "asr_final": "我在学校认识了很多朋友"
+  }
+ ]
+}

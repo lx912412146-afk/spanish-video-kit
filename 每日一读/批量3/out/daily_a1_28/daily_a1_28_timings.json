@@ -1,0 +1,302 @@
+{
+ "voice": "qwen3_M1F5_25_slow",
+ "file": "daily_a1_28.mp3",
+ "duration": 60.892,
+ "sentence_pause": 1.0,
+ "loudness": {
+  "integrated_lufs": -16.45,
+  "sentence_max_dev_lu": 0.71,
+  "short_term_std_lu": 0.95,
+  "short_term_std_full_lu": 0.96,
+  "peak_dbfs": -1.43,
+  "buzz_hz": 6410.9,
+  "buzz_db": 4.8,
+  "comb_db": -0.26
+ },
+ "voice_cfg": {
+  "label": "Qwen3-TTS 1.7B 克隆音色 M1F5_25，0.8 倍速、音高 +1 半音（2026-10-18 用户要求：语速慢到 0.8 倍、声音稍微高一些；合成后用 soxr 重采样 + ffmpeg atempo 处理，原始合成和 qwen3_M1F5_25 共用缓存；逗号停顿保持 0.28 秒、慢速电平改为 0.75 秒窗 ±6 dB：放慢后短时响度波动在 es02 上从 1.06 降到 0.95 LU（上限 1.0））。2026-11-10 分级阅读第二批：leveler_ladder 末尾加 0.4 秒 ±10 dB、0.3 秒 ±12 dB 两档（a2_18 加了一句以后，前三档的短时响度波动是 1.01–1.06 LU，0.4 秒 ±10 dB 降到 0.96 LU）；只有前面各档都不过才会用到，已通过的篇目结果不变",
+  "engine": "worker",
+  "python": "self",
+  "script": "qwen3tts.py",
+  "mode": "clone",
+  "model_dir": "西班牙语/models/qwen3-base",
+  "language": "spanish",
+  "seed": 1234,
+  "num_threads": 4,
+  "dtype": "float32",
+  "ref_audio": "西班牙语/配音选型/参考音色/M1F5_25.wav",
+  "lead_in": 0.5,
+  "sentence_pause": 1.0,
+  "tail": 1.2,
+  "clause_pause": 0.28,
+  "lufs": -16.0,
+  "kbps": 128,
+  "debuzz": [],
+  "tempo": 0.8,
+  "pitch_cents": 100,
+  "leveler_win": 0.5,
+  "leveler_rng": 8.0,
+  "safe_short_term": 0.97,
+  "leveler_ladder": [
+   [
+    0.75,
+    8.0
+   ],
+   [
+    0.5,
+    8.0
+   ],
+   [
+    0.4,
+    10.0
+   ],
+   [
+    0.3,
+    12.0
+   ]
+  ]
+ },
+ "sentences": [
+  {
+   "k": 1,
+   "para": 1,
+   "start": 0.5,
+   "end": 1.73,
+   "parts": [
+    [
+     0.5,
+     1.73
+    ]
+   ],
+   "segments": [
+    "Mi escritorio."
+   ],
+   "text": "Mi escritorio.",
+   "read": "Mi escritorio."
+  },
+  {
+   "k": 2,
+   "para": 2,
+   "start": 2.73,
+   "end": 5.82,
+   "parts": [
+    [
+     2.73,
+     5.82
+    ]
+   ],
+   "segments": [
+    "Mi escritorio está delante de la ventana."
+   ],
+   "text": "Mi escritorio está delante de la ventana.",
+   "read": "Mi escritorio está delante de la ventana."
+  },
+  {
+   "k": 3,
+   "para": 2,
+   "start": 6.82,
+   "end": 11.55,
+   "parts": [
+    [
+     6.82,
+     9.17
+    ],
+    [
+     9.45,
+     11.55
+    ]
+   ],
+   "segments": [
+    "Es blanco y no es muy grande,",
+    "pero para mí es perfecto."
+   ],
+   "text": "Es blanco y no es muy grande, pero para mí es perfecto.",
+   "read": "Es blanco y no es muy grande, pero para mí es perfecto."
+  },
+  {
+   "k": 4,
+   "para": 2,
+   "start": 12.55,
+   "end": 15.03,
+   "parts": [
+    [
+     12.55,
+     15.03
+    ]
+   ],
+   "segments": [
+    "A la izquierda hay una lámpara verde."
+   ],
+   "text": "A la izquierda hay una lámpara verde.",
+   "read": "A la izquierda hay una lámpara verde."
+  },
+  {
+   "k": 5,
+   "para": 2,
+   "start": 16.03,
+   "end": 20.2,
+   "parts": [
+    [
+     16.03,
+     20.2
+    ]
+   ],
+   "segments": [
+    "A la derecha hay tres libros con un cuaderno azul encima."
+   ],
+   "text": "A la derecha hay tres libros con un cuaderno azul encima.",
+   "read": "A la derecha hay tres libros con un cuaderno azul encima."
+  },
+  {
+   "k": 6,
+   "para": 2,
+   "start": 21.2,
+   "end": 25.09,
+   "parts": [
+    [
+     21.2,
+     25.09
+    ]
+   ],
+   "segments": [
+    "Al lado de la lámpara hay un bote con lápices para dibujar."
+   ],
+   "text": "Al lado de la lámpara hay un bote con lápices para dibujar.",
+   "read": "Al lado de la lámpara hay un bote con lápices para dibujar."
+  },
+  {
+   "k": 7,
+   "para": 2,
+   "start": 26.09,
+   "end": 31.11,
+   "parts": [
+    [
+     26.09,
+     31.11
+    ]
+   ],
+   "segments": [
+    "En una esquina del escritorio hay una maceta blanca con una planta pequeña."
+   ],
+   "text": "En una esquina del escritorio hay una maceta blanca con una planta pequeña.",
+   "read": "En una esquina del escritorio hay una maceta blanca con una planta pequeña."
+  },
+  {
+   "k": 8,
+   "para": 3,
+   "start": 32.11,
+   "end": 36.59,
+   "parts": [
+    [
+     32.11,
+     34.78
+    ],
+    [
+     35.06,
+     36.59
+    ]
+   ],
+   "segments": [
+    "Aquí hago los deberes cada tarde,",
+    "después de clase."
+   ],
+   "text": "Aquí hago los deberes cada tarde, después de clase.",
+   "read": "Aquí hago los deberes cada tarde, después de clase."
+  },
+  {
+   "k": 9,
+   "para": 3,
+   "start": 37.59,
+   "end": 41.214,
+   "parts": [
+    [
+     37.59,
+     39.334
+    ],
+    [
+     39.614,
+     41.214
+    ]
+   ],
+   "segments": [
+    "Cuando estoy cansado,",
+    "miro por la ventana."
+   ],
+   "text": "Cuando estoy cansado, miro por la ventana.",
+   "read": "Cuando estoy cansado, miro por la ventana."
+  },
+  {
+   "k": 10,
+   "para": 3,
+   "start": 42.214,
+   "end": 45.444,
+   "parts": [
+    [
+     42.214,
+     45.444
+    ]
+   ],
+   "segments": [
+    "Veo el cielo azul y los árboles de la calle."
+   ],
+   "text": "Veo el cielo azul y los árboles de la calle.",
+   "read": "Veo el cielo azul y los árboles de la calle."
+  },
+  {
+   "k": 11,
+   "para": 3,
+   "start": 46.444,
+   "end": 50.143,
+   "parts": [
+    [
+     46.444,
+     50.143
+    ]
+   ],
+   "segments": [
+    "Riego la planta con un poco de agua una vez a la semana."
+   ],
+   "text": "Riego la planta con un poco de agua una vez a la semana.",
+   "read": "Riego la planta con un poco de agua una vez a la semana."
+  },
+  {
+   "k": 12,
+   "para": 3,
+   "start": 51.143,
+   "end": 55.093,
+   "parts": [
+    [
+     51.143,
+     52.823
+    ],
+    [
+     53.103,
+     55.093
+    ]
+   ],
+   "segments": [
+    "Antes de dormir,",
+    "guardo todo en su sitio."
+   ],
+   "text": "Antes de dormir, guardo todo en su sitio.",
+   "read": "Antes de dormir, guardo todo en su sitio."
+  },
+  {
+   "k": 13,
+   "para": 3,
+   "start": 56.093,
+   "end": 59.693,
+   "parts": [
+    [
+     56.093,
+     59.693
+    ]
+   ],
+   "segments": [
+    "Un escritorio ordenado me ayuda a estudiar mejor."
+   ],
+   "text": "Un escritorio ordenado me ayuda a estudiar mejor.",
+   "read": "Un escritorio ordenado me ayuda a estudiar mejor."
+  }
+ ]
+}

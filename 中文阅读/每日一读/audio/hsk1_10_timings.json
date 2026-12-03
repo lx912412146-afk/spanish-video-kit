@@ -1,0 +1,162 @@
+{
+ "file": "hsk1_10.mp3",
+ "duration": 18.832,
+ "tempo": 0.75,
+ "tempo_before": 0.75,
+ "sentence_pause": 1.0,
+ "title_read": "今天的天气。",
+ "loudness": {
+  "integrated_lufs": -16.41,
+  "sentence_max_dev_lu": 0.15,
+  "short_term_std_lu": 0.63,
+  "short_term_std_full_lu": 0.68,
+  "peak_dbfs": -1.94,
+  "buzz_hz": 5993.4,
+  "buzz_db": 6.1,
+  "comb_db": 0.63
+ },
+ "voice_cfg": {
+  "label": "Qwen3-TTS 克隆 ref_zh.wav（中文女声），0.75 倍速",
+  "engine": "worker",
+  "python": "self",
+  "script": "qwen3tts.py",
+  "mode": "clone",
+  "model_dir": "西班牙语/models/qwen3-base",
+  "language": "chinese",
+  "seed": 1234,
+  "num_threads": 4,
+  "dtype": "float32",
+  "ref_audio": "教学视频/第一册第1课/build/ref_zh.wav",
+  "ref_text": "同学们好，欢迎来到西班牙语课堂。今天我们一起学习发音、语法和课文，请大家跟着我认真练习。",
+  "lead_in": 0.5,
+  "sentence_pause": 0.8,
+  "tail": 1.2,
+  "clause_pause": 0.35,
+  "lufs": -16.0,
+  "kbps": 128,
+  "debuzz": [],
+  "max_s_per_char": 0.4,
+  "tempo": 0.75,
+  "pitch_cents": 0
+ },
+ "sentences": [
+  {
+   "k": 1,
+   "para": 0,
+   "start": 0.5,
+   "end": 1.82,
+   "parts": [
+    [
+     0.5,
+     1.82
+    ]
+   ],
+   "segments": [
+    "今天的天气。"
+   ],
+   "text": "今天的天气。",
+   "read": "今天的天气。",
+   "asr_final": "今天的天气"
+  },
+  {
+   "k": 2,
+   "para": 1,
+   "start": 2.82,
+   "end": 4.468,
+   "parts": [
+    [
+     2.82,
+     4.468
+    ]
+   ],
+   "segments": [
+    "今天天气很好。"
+   ],
+   "text": "今天天气很好。",
+   "read": "今天天气很好。",
+   "asr_final": "今天天气很好"
+  },
+  {
+   "k": 3,
+   "para": 1,
+   "start": 5.468,
+   "end": 8.408,
+   "parts": [
+    [
+     5.468,
+     6.828
+    ],
+    [
+     7.178,
+     8.408
+    ]
+   ],
+   "segments": [
+    "天气很热，",
+    "太阳很大。"
+   ],
+   "text": "天气很热，太阳很大。",
+   "read": "天气很热，太阳很大。",
+   "asr_final": "天气很热太阳很大"
+  },
+  {
+   "k": 4,
+   "para": 1,
+   "start": 9.408,
+   "end": 11.108,
+   "parts": [
+    [
+     9.408,
+     11.108
+    ]
+   ],
+   "segments": [
+    "我和朋友去公园。"
+   ],
+   "text": "我和朋友去公园。",
+   "read": "我和朋友去公园。",
+   "asr_final": "我和朋友去公园"
+  },
+  {
+   "k": 5,
+   "para": 1,
+   "start": 12.108,
+   "end": 15.008,
+   "parts": [
+    [
+     12.108,
+     13.848
+    ],
+    [
+     14.198,
+     15.008
+    ]
+   ],
+   "segments": [
+    "我们在公园里看书、",
+    "说话。"
+   ],
+   "text": "我们在公园里看书、说话。",
+   "read": "我们在公园里看书、说话。",
+   "asr_final": "我们在公园里看书说话"
+  },
+  {
+   "k": 6,
+   "para": 1,
+   "start": 16.008,
+   "end": 17.632,
+   "parts": [
+    [
+     16.008,
+     17.632
+    ]
+   ],
+   "segments": [
+    "我们今天很高兴。"
+   ],
+   "text": "我们今天很高兴。",
+   "read": "我们今天很高兴。",
+   "asr_final": "我们今天很高兴"
+  }
+ ]
+}

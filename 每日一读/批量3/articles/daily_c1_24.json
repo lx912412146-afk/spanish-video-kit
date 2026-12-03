@@ -1,0 +1,126 @@
+{
+ "id": "daily_c1_24",
+ "level": "C1",
+ "no": 24,
+ "title_es": "El valor de la gratitud",
+ "title_zh": "感恩的价值",
+ "slogan": "每日一读 积少成多",
+ "voice": "qwen3_M1F5_25",
+ "_说明": "西班牙语每日一读 C1 第 24 篇。原创短文。主要语法：过去未完成时表过去的习惯（me cuidaba de niño），reducir A a B，suponer + 原形，hacerse a sí mismo，现在完成时（lo que otros nos han dado），costar + 原形（cuesta expresarla），将来时表决心（no esperaré、le escribiré），antes de que + 现在虚拟式。8 句，139 词。第一人称叙述者是男性（de niño）。特别判断：人名只用一个 Rosa，译作“罗莎”。插图里的卡片是空白的：第 1 句写 todavía en blanco，第 8 句用将来时说“趁茶还没凉就写”，画面里的卡片仍是空白。第 1 句 repisa 前文已有 por la ventana，指窗台；第 4 句 se merecía 的主语是罗莎；第 6 句 nadie se hace a sí mismo 指“没有人全凭自己成就”；第 7 句 expresarla 的 la 指 la gratitud。全篇没有名词列举，no_pause_commas 为 {}。gratitud 第二批 c1_14 已收过，但它是本篇标题的核心词，仍收在最前；valor 太基础，没有收。插图里窗台上的空白卡片、一朵雏菊、一杯茶和窗外的晨光对应第 1、2 句。审校改动（朗读识别）：第 8 句 no esperaré a encontrar 改为 no esperaré hasta encontrar。esperaré 的词尾元音和介词 a 连读容易吞掉 a，而 no esperaré encontrar（“不指望找到”）也合语法、意思却变了，和第二批 c1_18 的 esperara a 是同一类；esperar hasta + 原形同样自然，意思和译文不变，词数不变，仍是 139 词。",
+ "no_pause_commas": {},
+ "vocab": [
+  [
+   "gratitud",
+   "感激",
+   "gratitud"
+  ],
+  [
+   "primera luz",
+   "晨光",
+   "primera luz"
+  ],
+  [
+   "repisa",
+   "窗台",
+   "repisa"
+  ],
+  [
+   "margarita",
+   "雏菊",
+   "margarita"
+  ],
+  [
+   "recién cortado",
+   "刚剪下的",
+   "recién cortada"
+  ],
+  [
+   "merecer",
+   "应得",
+   "merecía"
+  ],
+  [
+   "deber",
+   "亏欠",
+   "debo"
+  ],
+  [
+   "reducir",
+   "简化为",
+   "reducimos"
+  ],
+  [
+   "mero",
+   "单纯的",
+   "mera"
+  ],
+  [
+   "cortesía",
+   "礼貌",
+   "cortesía"
+  ],
+  [
+   "ante todo",
+   "首先",
+   "ante todo"
+  ],
+  [
+   "en gran medida",
+   "很大程度上",
+   "en gran medida"
+  ],
+  [
+   "costar",
+   "难以",
+   "cuesta"
+  ],
+  [
+   "deuda",
+   "债",
+   "deuda"
+  ],
+  [
+   "saldar",
+   "偿清",
+   "saldar"
+  ]
+ ],
+ "paras": [
+  [
+   {
+    "es": "La primera luz entra por la ventana y alcanza, sobre la repisa, una tarjeta todavía en blanco.",
+    "zh": "第一缕晨光透过窗户，照在窗台上一张仍是空白的卡片上。"
+   },
+   {
+    "es": "La acompañan una margarita recién cortada y una taza de té.",
+    "zh": "卡片旁边是一朵刚剪下的雏菊和一杯茶。"
+   },
+   {
+    "es": "Quiero escribir a Rosa, la vecina que me cuidaba de niño cuando mis padres trabajaban hasta tarde.",
+    "zh": "我想给罗莎写几句话，她是我小时候的邻居，那时父母常常工作到很晚，都是她照看我。"
+   },
+   {
+    "es": "Nunca le di las gracias como se merecía, y ahora cualquier frase me parece demasiado pequeña para lo que le debo.",
+    "zh": "我从没有像她应得的那样好好谢过她，而现在，比起我欠她的情分，任何一句话都显得太单薄了。"
+   }
+  ],
+  [
+   {
+    "es": "A menudo reducimos la gratitud a una mera cortesía, pero es ante todo una manera de mirar.",
+    "zh": "我们常常把感恩简化为一种单纯的礼貌，但它首先是一种看待世界的方式。"
+   },
+   {
+    "es": "Agradecer supone admitir que nadie se hace a sí mismo: somos, en gran medida, lo que otros nos han dado.",
+    "zh": "感恩意味着承认，没有人是全凭自己成就的：在很大程度上，我们就是他人所给予我们的一切。"
+   },
+   {
+    "es": "Tal vez por ello cuesta expresarla: reconocer una deuda que nunca podremos saldar del todo exige cierta humildad.",
+    "zh": "也许正因如此，感激之情才难以说出口：承认一笔永远无法完全偿清的债，需要几分谦卑。"
+   },
+   {
+    "es": "Esta vez no esperaré hasta encontrar la frase perfecta: le escribiré antes de que se enfríe el té.",
+    "zh": "这一次，我不再等着找到完美的句子：趁茶还没凉，我就给她写。"
+   }
+  ]
+ ]
+}

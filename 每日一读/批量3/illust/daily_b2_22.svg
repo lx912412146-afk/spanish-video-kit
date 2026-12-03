@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 400 260" width="400" height="260">
+  <!-- 原创插图：市场摊位上一箱箱应季蔬果和一块空白的小黑板（水彩风格，纯 SVG 手绘，无外部素材） -->
+  <defs>
+    <filter id="wc" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="7" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="3.2" xChannelSelector="R" yChannelSelector="G" result="d"/>
+      <feGaussianBlur in="d" stdDeviation="0.35"/>
+    </filter>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="5"/></filter>
+    <filter id="soft2" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="2"/></filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3" result="g"/>
+      <feColorMatrix in="g" type="matrix" values="0 0 0 0 0.45  0 0 0 0 0.38  0 0 0 0 0.3  0 0 0 0.09 0"/>
+    </filter>
+    <filter id="edge" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="5"/></filter>
+    <mask id="fade" maskUnits="userSpaceOnUse" x="0" y="0" width="400" height="260">
+      <rect x="7" y="7" width="386" height="246" rx="4" fill="#fff" filter="url(#edge)"/>
+    </mask>
+    <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbf3e6"/><stop offset="0.6" stop-color="#f8e9d6"/><stop offset="1" stop-color="#f4dfc8"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ead2b4"/><stop offset="1" stop-color="#e2c4a2"/>
+    </linearGradient>
+    <linearGradient id="counter" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c99d74"/><stop offset="1" stop-color="#b3865f"/>
+    </linearGradient>
+    <linearGradient id="crate" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e3c196"/><stop offset="1" stop-color="#d4ad80"/>
+    </linearGradient>
+    <linearGradient id="board" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6a786d"/><stop offset="1" stop-color="#58665c"/>
+    </linearGradient>
+    <radialGradient id="tom" cx="0.38" cy="0.35" r="0.7">
+      <stop offset="0" stop-color="#f69a86"/><stop offset="0.55" stop-color="#e9604f"/><stop offset="1" stop-color="#cf4338"/>
+    </radialGradient>
+    <radialGradient id="ora" cx="0.38" cy="0.35" r="0.7">
+      <stop offset="0" stop-color="#fdd08a"/><stop offset="0.55" stop-color="#f6a845"/><stop offset="1" stop-color="#e88d2e"/>
+    </radialGradient>
+    <radialGradient id="pepG" cx="0.38" cy="0.35" r="0.75">
+      <stop offset="0" stop-color="#c3df98"/><stop offset="0.55" stop-color="#86b95c"/><stop offset="1" stop-color="#649a45"/>
+    </radialGradient>
+    <radialGradient id="pumG" cx="0.4" cy="0.35" r="0.72">
+      <stop offset="0" stop-color="#eea866"/><stop offset="0.6" stop-color="#d9823c"/><stop offset="1" stop-color="#c06a2c"/>
+    </radialGradient>
+    <radialGradient id="beam" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#fffaf0" stop-opacity="0.9"/><stop offset="1" stop-color="#fffaf0" stop-opacity="0"/>
+    </radialGradient>
+    <g id="tomato"><circle r="7" fill="url(#tom)"/><path d="M-3.5,-6 L0,-4.2 L3.5,-6 L1.6,-3.6 L4.5,-2.6 L0,-3 L-4.5,-2.6 L-1.6,-3.6 Z" fill="#5f9a4c"/><ellipse cx="-2.4" cy="-1.6" rx="1.8" ry="1.1" fill="#fff" opacity="0.55"/></g>
+    <g id="orange"><circle r="7" fill="url(#ora)"/><g fill="#e0852c" opacity="0.45"><circle cx="2.5" cy="2" r="0.45"/><circle cx="-1" cy="3.5" r="0.45"/><circle cx="3.6" cy="-1.4" r="0.45"/><circle cx="0.6" cy="0.4" r="0.4"/><circle cx="-3.4" cy="1.6" r="0.4"/></g><circle cx="0.4" cy="-6.2" r="1" fill="#8a8a4a"/><ellipse cx="-2.4" cy="-2" rx="1.8" ry="1.1" fill="#fff" opacity="0.5"/></g>
+    <g id="pep">
+      <path d="M-6,-5 C-7,-8.5 -3,-9.2 0,-7.6 C3,-9.2 7,-8.5 6,-5 C7.6,0 6.2,6 3,7.6 C1.6,8.4 0.6,7.4 0,6.5 C-0.6,7.4 -1.6,8.4 -3,7.6 C-6.2,6 -7.6,0 -6,-5 Z" fill="url(#pepG)"/>
+      <path d="M0,-7.6 C0,-9.4 1,-10.8 2.8,-11.2" stroke="#6b8a4a" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+      <path d="M-0.2,-6 C-0.8,-1 -0.6,3 0,6.4" stroke="#5a8c40" stroke-width="0.7" fill="none" opacity="0.6"/>
+      <ellipse cx="-3.2" cy="-2" rx="1.2" ry="3" fill="#fff" opacity="0.35"/>
+    </g>
+    <g id="pump">
+      <ellipse rx="15" ry="11" fill="url(#pumG)"/>
+      <g fill="none" stroke="#b9652a" stroke-width="0.9" opacity="0.7"><ellipse rx="9.5" ry="10.8"/><ellipse rx="3.6" ry="11"/></g>
+      <path d="M0,-10 C0,-13 1,-15 3.4,-16" stroke="#8a6a44" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+      <ellipse cx="-6.5" cy="-4" rx="3" ry="2" fill="#fff" opacity="0.3"/>
+    </g>
+    <!-- 木箱：原点在箱子左上角，宽 70 -->
+    <g id="crateBack"><rect x="3" y="-10" width="64" height="6" fill="#c9a274"/><rect x="0" y="-12" width="5" height="12" fill="#c69d70"/><rect x="65" y="-12" width="5" height="12" fill="#c69d70"/></g>
+    <g id="crateFront">
+      <rect width="70" height="24" fill="url(#crate)"/>
+      <rect y="11" width="70" height="2.4" fill="#b8905f" opacity="0.8"/>
+      <rect width="5" height="24" fill="#c9a274"/><rect x="65" width="5" height="24" fill="#c9a274"/>
+      <rect x="27" y="4" width="16" height="4.4" rx="2.2" fill="#a57a55"/>
+      <path d="M8,18 L30,18 M40,20 L60,20" stroke="#c79e70" stroke-width="0.6"/>
+    </g>
+  </defs>
+
+  <g mask="url(#fade)">
+    <!-- 市场里的墙和地面 -->
+    <rect width="400" height="260" fill="url(#wall)"/>
+    <rect x="0" y="234" width="400" height="26" fill="url(#floor)"/>
+    <g stroke="#d7b893" stroke-width="0.8" opacity="0.7"><line x1="0" y1="247" x2="400" y2="247"/><line x1="80" y1="247" x2="76" y2="260"/><line x1="230" y1="247" x2="227" y2="260"/><line x1="350" y1="247" x2="348" y2="260"/></g>
+    <!-- 早晨从右上方照进来的光 -->
+    <g filter="url(#soft)" opacity="0.55">
+      <path d="M330,0 L400,0 L300,190 L210,190 Z" fill="#fffaf0"/>
+    </g>
+
+    <g filter="url(#wc)">
+      <!-- 摊位的横梁、布檐和立柱 -->
+      <rect x="12" y="50" width="7" height="200" fill="#c9a57c"/><rect x="381" y="50" width="7" height="200" fill="#c9a57c"/>
+      <rect x="4" y="47" width="392" height="6" rx="1.5" fill="#cfa97e"/>
+      <path d="M8,53 L392,53 L392,66 C385,72 375,72 368,66 C361,72 351,72 344,66 C337,72 327,72 320,66 C313,72 303,72 296,66 C289,72 279,72 272,66 C265,72 255,72 248,66 C241,72 231,72 224,66 C217,72 207,72 200,66 C193,72 183,72 176,66 C169,72 159,72 152,66 C145,72 135,72 128,66 C121,72 111,72 104,66 C97,72 87,72 80,66 C73,72 63,72 56,66 C49,72 39,72 32,66 C25,72 15,72 8,66 Z" fill="#f4ecdc"/>
+      <g fill="#bcd2b4">
+        <path d="M8,53 L32,53 L32,66 C25,72 15,72 8,66 Z"/><path d="M56,53 L80,53 L80,66 C73,72 63,72 56,66 Z"/><path d="M104,53 L128,53 L128,66 C121,72 111,72 104,66 Z"/>
+        <path d="M152,53 L176,53 L176,66 C169,72 159,72 152,66 Z"/><path d="M200,53 L224,53 L224,66 C217,72 207,72 200,66 Z"/><path d="M248,53 L272,53 L272,66 C265,72 255,72 248,66 Z"/>
+        <path d="M296,53 L320,53 L320,66 C313,72 303,72 296,66 Z"/><path d="M344,53 L368,53 L368,66 C361,72 351,72 344,66 Z"/>
+      </g>
+
+      <!-- 后面的木架：空藤篮和一摞纸袋 -->
+      <rect x="40" y="114" width="320" height="5" rx="1" fill="#d6b48c"/>
+      <path d="M52,119 L58,128 M348,119 L342,128" stroke="#c9a57c" stroke-width="2"/>
+      <path d="M70,98 L104,98 L100,114 L74,114 Z" fill="#dcbf8f"/>
+      <g stroke="#c6a573" stroke-width="0.8"><line x1="72" y1="103" x2="102" y2="103"/><line x1="73" y1="108" x2="101" y2="108"/><line x1="80" y1="98" x2="81" y2="114"/><line x1="87" y1="98" x2="87" y2="114"/><line x1="94" y1="98" x2="93" y2="114"/></g>
+      <path d="M74,98 C74,88 100,88 100,98" stroke="#cfae7c" stroke-width="2" fill="none"/>
+      <path d="M300,100 L330,100 L327,114 L303,114 Z" fill="#dcbf8f"/>
+      <g stroke="#c6a573" stroke-width="0.8"><line x1="302" y1="105" x2="328" y2="105"/><line x1="303" y1="109.5" x2="327" y2="109.5"/><line x1="310" y1="100" x2="310" y2="114"/><line x1="320" y1="100" x2="320" y2="114"/></g>
+      <g><rect x="200" y="104" width="30" height="10" fill="#e6cfa8"/><rect x="202" y="100" width="28" height="4.4" fill="#ecd8b6"/><rect x="201" y="96" width="28" height="4.4" fill="#e3caa0"/></g>
+
+      <!-- 柜台 -->
+      <rect x="10" y="180" width="380" height="9" fill="#dab88f"/>
+      <rect x="14" y="189" width="372" height="47" fill="url(#counter)"/>
+      <g stroke="#a7794f" stroke-width="0.9" opacity="0.7">
+        <line x1="60" y1="189" x2="60" y2="236"/><line x1="106" y1="189" x2="106" y2="236"/><line x1="152" y1="189" x2="152" y2="236"/><line x1="198" y1="189" x2="198" y2="236"/>
+        <line x1="244" y1="189" x2="244" y2="236"/><line x1="290" y1="189" x2="290" y2="236"/><line x1="336" y1="189" x2="336" y2="236"/>
+      </g>
+      <rect x="14" y="189" width="372" height="3" fill="#a98058" opacity="0.6"/>
+
+      <!-- 一号箱：番茄 -->
+      <use href="#crateBack" transform="translate(24,160)"/>
+      <use href="#tomato" transform="translate(48,141)"/><use href="#tomato" transform="translate(59,140)"/><use href="#tomato" transform="translate(70,142)"/>
+      <use href="#tomato" transform="translate(37,149)"/><use href="#tomato" transform="translate(48.5,150)"/><use href="#tomato" transform="translate(60,148.5)"/><use href="#tomato" transform="translate(71.5,150)"/><use href="#tomato" transform="translate(83,149)"/>
+      <use href="#tomato" transform="translate(31,157)"/><use href="#tomato" transform="translate(42.5,158)"/><use href="#tomato" transform="translate(54,157)"/><use href="#tomato" transform="translate(65.5,158)"/><use href="#tomato" transform="translate(77,157)"/><use href="#tomato" transform="translate(88,158)"/>
+      <use href="#crateFront" transform="translate(24,160)"/>
+
+      <!-- 二号箱：青椒 -->
+      <use href="#crateBack" transform="translate(102,160)"/>
+      <use href="#pep" transform="translate(126,142) rotate(-12)"/><use href="#pep" transform="translate(139,141) rotate(8)"/><use href="#pep" transform="translate(152,143) rotate(-4)"/>
+      <use href="#pep" transform="translate(115,150) rotate(10)"/><use href="#pep" transform="translate(128,150) rotate(-6)"/><use href="#pep" transform="translate(141,149) rotate(14)"/><use href="#pep" transform="translate(154,150) rotate(-10)"/><use href="#pep" transform="translate(165,151) rotate(6)"/>
+      <use href="#pep" transform="translate(110,158) rotate(-8)"/><use href="#pep" transform="translate(122,158) rotate(6)"/><use href="#pep" transform="translate(134,157.5) rotate(-14)"/><use href="#pep" transform="translate(147,158) rotate(4)"/><use href="#pep" transform="translate(160,158) rotate(-6)"/>
+      <use href="#crateFront" transform="translate(102,160)"/>
+
+      <!-- 三号箱：橙子 -->
+      <use href="#crateBack" transform="translate(180,160)"/>
+      <use href="#orange" transform="translate(204,141)"/><use href="#orange" transform="translate(215,140)"/><use href="#orange" transform="translate(226,142)"/>
+      <use href="#orange" transform="translate(193,149)"/><use href="#orange" transform="translate(204.5,150)"/><use href="#orange" transform="translate(216,148.5)"/><use href="#orange" transform="translate(227.5,150)"/><use href="#orange" transform="translate(239,149)"/>
+      <use href="#orange" transform="translate(187,157)"/><use href="#orange" transform="translate(198.5,158)"/><use href="#orange" transform="translate(210,157)"/><use href="#orange" transform="translate(221.5,158)"/><use href="#orange" transform="translate(233,157)"/><use href="#orange" transform="translate(244,158)"/>
+      <g fill="#6aa357"><path d="M215,133.5 C218,129 223,128.5 226,130 C223,133 219,134 215,133.5 Z"/><path d="M227.5,143 C231,140 235,140.5 237,142.5 C234,144.5 230.5,144.5 227.5,143 Z"/></g>
+      <use href="#crateFront" transform="translate(180,160)"/>
+
+      <!-- 四号箱：南瓜 -->
+      <use href="#crateBack" transform="translate(258,160)"/>
+      <use href="#pump" transform="translate(293,140) scale(0.92)"/>
+      <use href="#pump" transform="translate(276,153)"/><use href="#pump" transform="translate(310,153) scale(0.96)"/>
+      <use href="#crateFront" transform="translate(258,160)"/>
+
+      <!-- 箱子旁边的小黑板（空白） -->
+      <path d="M343,170 L339,184 M371,170 L375,184" stroke="#a98058" stroke-width="2.4" stroke-linecap="round"/>
+      <rect x="339" y="128" width="36" height="44" rx="1.5" fill="#c49a6c"/>
+      <rect x="342.5" y="131.5" width="29" height="37" fill="url(#board)"/>
+      <path d="M346,160 C352,158 360,159 367,157" stroke="#9aa79b" stroke-width="1.4" fill="none" opacity="0.25"/>
+      <rect x="341" y="168" width="32" height="2.6" fill="#b58a5e"/>
+      <rect x="350" y="166.2" width="7" height="1.8" rx="0.9" fill="#f4efe4"/>
+    </g>
+
+    <!-- 阴影 -->
+    <g filter="url(#soft2)" opacity="0.2" fill="#8a6a4a">
+      <ellipse cx="62" cy="185" rx="38" ry="2.5"/><ellipse cx="140" cy="185" rx="38" ry="2.5"/><ellipse cx="218" cy="185" rx="38" ry="2.5"/><ellipse cx="296" cy="185" rx="38" ry="2.5"/><ellipse cx="359" cy="185" rx="20" ry="2"/>
+      <ellipse cx="200" cy="238" rx="190" ry="3.5"/>
+    </g>
+    <!-- 纸纹 -->
+    <rect width="400" height="260" filter="url(#grain)"/>
+  </g>
+</svg>

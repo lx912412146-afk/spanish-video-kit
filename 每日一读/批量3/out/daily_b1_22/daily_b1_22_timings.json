@@ -1,0 +1,280 @@
+{
+ "voice": "qwen3_M1F5_25",
+ "file": "daily_b1_22.mp3",
+ "duration": 60.53,
+ "sentence_pause": 1.0,
+ "loudness": {
+  "integrated_lufs": -16.45,
+  "sentence_max_dev_lu": 0.36,
+  "short_term_std_lu": 0.92,
+  "short_term_std_full_lu": 0.94,
+  "peak_dbfs": -1.74,
+  "buzz_hz": 5474.9,
+  "buzz_db": 5.6,
+  "comb_db": -0.62
+ },
+ "voice_cfg": {
+  "label": "Qwen3-TTS 1.7B（克隆合成音色 Supertonic 3 M1+F5 0.25：更细、稍高的西语男声；真人感最强，2026-10-15 自然度机测 4.26，Supertonic 约 3.4）。2026-11-10 分级阅读第二批（原速）：加 safe_short_term 0.97 和 leveler_ladder，短时响度波动超过安全线时只对这一篇依次加强慢速电平再试（同 qwen3_M1F5_25_slow；默认一档 1.0 秒 ±4 dB 不变，已通过的篇目结果不变）。2026-11-24 每日一读第二批：leveler_ladder 末尾也加 0.4 秒 ±10 dB、0.3 秒 ±12 dB 两档（同 qwen3_M1F5_25_slow；B1-16 在句间 0.8 秒、前四档的短时响度波动是 1.11—1.00 LU）；只有前面各档都不过才会用到，已通过的篇目结果不变",
+  "engine": "worker",
+  "python": "self",
+  "script": "qwen3tts.py",
+  "mode": "clone",
+  "model_dir": "西班牙语/models/qwen3-base",
+  "language": "spanish",
+  "seed": 1234,
+  "num_threads": 4,
+  "dtype": "float32",
+  "ref_audio": "西班牙语/配音选型/参考音色/M1F5_25.wav",
+  "lead_in": 0.5,
+  "sentence_pause": 1.0,
+  "tail": 1.2,
+  "clause_pause": 0.28,
+  "lufs": -16.0,
+  "kbps": 128,
+  "debuzz": [],
+  "safe_short_term": 0.97,
+  "leveler_ladder": [
+   [
+    0.75,
+    6.0
+   ],
+   [
+    0.75,
+    8.0
+   ],
+   [
+    0.5,
+    8.0
+   ],
+   [
+    0.4,
+    10.0
+   ],
+   [
+    0.3,
+    12.0
+   ]
+  ],
+  "leveler_win": 1.0,
+  "leveler_rng": 4.0
+ },
+ "sentences": [
+  {
+   "k": 1,
+   "para": 1,
+   "start": 0.5,
+   "end": 1.89,
+   "parts": [
+    [
+     0.5,
+     1.89
+    ]
+   ],
+   "segments": [
+    "Adoptar un animal."
+   ],
+   "text": "Adoptar un animal.",
+   "read": "Adoptar un animal."
+  },
+  {
+   "k": 2,
+   "para": 2,
+   "start": 2.89,
+   "end": 6.58,
+   "parts": [
+    [
+     2.89,
+     6.58
+    ]
+   ],
+   "segments": [
+    "El invierno pasado decidí adoptar un perro en lugar de comprarlo."
+   ],
+   "text": "El invierno pasado decidí adoptar un perro en lugar de comprarlo.",
+   "read": "El invierno pasado decidí adoptar un perro en lugar de comprarlo."
+  },
+  {
+   "k": 3,
+   "para": 2,
+   "start": 7.58,
+   "end": 11.32,
+   "parts": [
+    [
+     7.58,
+     11.32
+    ]
+   ],
+   "segments": [
+    "Un sábado fui a una protectora de animales a las afueras de la ciudad."
+   ],
+   "text": "Un sábado fui a una protectora de animales a las afueras de la ciudad.",
+   "read": "Un sábado fui a una protectora de animales a las afueras de la ciudad."
+  },
+  {
+   "k": 4,
+   "para": 2,
+   "start": 12.32,
+   "end": 16.76,
+   "parts": [
+    [
+     12.32,
+     16.76
+    ]
+   ],
+   "segments": [
+    "En el patio había varias casetas de madera, un comedero y un árbol enorme."
+   ],
+   "text": "En el patio había varias casetas de madera, un comedero y un árbol enorme.",
+   "read": "En el patio había varias casetas de madera, un comedero y un árbol enorme."
+  },
+  {
+   "k": 5,
+   "para": 2,
+   "start": 17.76,
+   "end": 23.07,
+   "parts": [
+    [
+     17.76,
+     20.39
+    ],
+    [
+     20.67,
+     23.07
+    ]
+   ],
+   "segments": [
+    "Bajo el árbol dormía una perrita marrón,",
+    "y un gato gris la observaba de cerca."
+   ],
+   "text": "Bajo el árbol dormía una perrita marrón, y un gato gris la observaba de cerca.",
+   "read": "Bajo el árbol dormía una perrita marrón, y un gato gris la observaba de cerca."
+  },
+  {
+   "k": 6,
+   "para": 2,
+   "start": 24.07,
+   "end": 29.55,
+   "parts": [
+    [
+     24.07,
+     29.55
+    ]
+   ],
+   "segments": [
+    "Un voluntario me contó que la perrita se llamaba Canela y llevaba meses esperando una familia."
+   ],
+   "text": "Un voluntario me contó que la perrita se llamaba Canela y llevaba meses esperando una familia.",
+   "read": "Un voluntario me contó que la perrita se llamaba Canela y llevaba meses esperando una familia."
+  },
+  {
+   "k": 7,
+   "para": 3,
+   "start": 30.55,
+   "end": 34.53,
+   "parts": [
+    [
+     30.55,
+     31.94
+    ],
+    [
+     32.22,
+     34.53
+    ]
+   ],
+   "segments": [
+    "Nada más acercarme,",
+    "se despertó y empezó a mover la cola."
+   ],
+   "text": "Nada más acercarme, se despertó y empezó a mover la cola.",
+   "read": "Nada más acercarme, se despertó y empezó a mover la cola."
+  },
+  {
+   "k": 8,
+   "para": 3,
+   "start": 35.53,
+   "end": 40.24,
+   "parts": [
+    [
+     35.53,
+     37.66
+    ],
+    [
+     37.94,
+     40.24
+    ]
+   ],
+   "segments": [
+    "En ese momento supe que era ella,",
+    "y pocos días después me la llevé a casa."
+   ],
+   "text": "En ese momento supe que era ella, y pocos días después me la llevé a casa.",
+   "read": "En ese momento supe que era ella, y pocos días después me la llevé a casa."
+  },
+  {
+   "k": 9,
+   "para": 3,
+   "start": 41.24,
+   "end": 47.73,
+   "parts": [
+    [
+     41.24,
+     41.98
+    ],
+    [
+     42.26,
+     45.2
+    ],
+    [
+     45.48,
+     47.73
+    ]
+   ],
+   "segments": [
+    "Sin embargo,",
+    "adoptar un animal es una gran responsabilidad,",
+    "así que es importante que lo pienses bien."
+   ],
+   "text": "Sin embargo, adoptar un animal es una gran responsabilidad, así que es importante que lo pienses bien.",
+   "read": "Sin embargo, adoptar un animal es una gran responsabilidad, así que es importante que lo pienses bien."
+  },
+  {
+   "k": 10,
+   "para": 3,
+   "start": 48.73,
+   "end": 53.43,
+   "parts": [
+    [
+     48.73,
+     53.43
+    ]
+   ],
+   "segments": [
+    "Estoy convencido de que no hace falta comprar un animal cuando hay tantos esperando un hogar."
+   ],
+   "text": "Estoy convencido de que no hace falta comprar un animal cuando hay tantos esperando un hogar.",
+   "read": "Estoy convencido de que no hace falta comprar un animal cuando hay tantos esperando un hogar."
+  },
+  {
+   "k": 11,
+   "para": 3,
+   "start": 54.43,
+   "end": 59.33,
+   "parts": [
+    [
+     54.43,
+     57.09
+    ],
+    [
+     57.37,
+     59.33
+    ]
+   ],
+   "segments": [
+    "Ahora Canela me espera cada tarde en la puerta,",
+    "y ya no sabría vivir sin ella."
+   ],
+   "text": "Ahora Canela me espera cada tarde en la puerta, y ya no sabría vivir sin ella.",
+   "read": "Ahora Canela me espera cada tarde en la puerta, y ya no sabría vivir sin ella."
+  }
+ ]
+}

@@ -1,0 +1,153 @@
+{
+ "file": "hsk1_31.mp3",
+ "duration": 17.543,
+ "tempo": 0.75,
+ "tempo_before": 0.75,
+ "sentence_pause": 1.0,
+ "title_read": "我的学校。",
+ "title_variant": 0,
+ "loudness": {
+  "integrated_lufs": -16.27,
+  "sentence_max_dev_lu": 0.21,
+  "short_term_std_lu": 0.54,
+  "short_term_std_full_lu": 0.54,
+  "peak_dbfs": -1.89,
+  "buzz_hz": 3929.4,
+  "buzz_db": 6.6,
+  "comb_db": 0.32
+ },
+ "voice_cfg": {
+  "label": "Qwen3-TTS 克隆 ref_zh.wav（中文女声），0.75 倍速",
+  "engine": "worker",
+  "python": "self",
+  "script": "qwen3tts.py",
+  "mode": "clone",
+  "model_dir": "西班牙语/models/qwen3-base",
+  "language": "chinese",
+  "seed": 1234,
+  "num_threads": 4,
+  "dtype": "float32",
+  "ref_audio": "教学视频/第一册第1课/build/ref_zh.wav",
+  "ref_text": "同学们好，欢迎来到西班牙语课堂。今天我们一起学习发音、语法和课文，请大家跟着我认真练习。",
+  "lead_in": 0.5,
+  "sentence_pause": 0.8,
+  "tail": 1.2,
+  "clause_pause": 0.35,
+  "lufs": -16.0,
+  "kbps": 128,
+  "debuzz": [],
+  "max_s_per_char": 0.4,
+  "tempo": 0.75,
+  "pitch_cents": 0
+ },
+ "sentences": [
+  {
+   "k": 1,
+   "para": 0,
+   "start": 0.5,
+   "end": 1.45,
+   "parts": [
+    [
+     0.5,
+     1.45
+    ]
+   ],
+   "segments": [
+    "我的学校。"
+   ],
+   "text": "我的学校。",
+   "read": "我的学校。",
+   "asr_final": "我的学校"
+  },
+  {
+   "k": 2,
+   "para": 1,
+   "start": 2.45,
+   "end": 3.901,
+   "parts": [
+    [
+     2.45,
+     3.901
+    ]
+   ],
+   "segments": [
+    "我的学校很大。"
+   ],
+   "text": "我的学校很大。",
+   "read": "我的学校很大。",
+   "asr_final": "我的学校很大"
+  },
+  {
+   "k": 3,
+   "para": 1,
+   "start": 4.901,
+   "end": 7.161,
+   "parts": [
+    [
+     4.901,
+     7.161
+    ]
+   ],
+   "segments": [
+    "学校里有很多学生。"
+   ],
+   "text": "学校里有很多学生。",
+   "read": "学校里有很多学生。",
+   "asr_final": "学校里有很多学生"
+  },
+  {
+   "k": 4,
+   "para": 1,
+   "start": 8.161,
+   "end": 10.021,
+   "parts": [
+    [
+     8.161,
+     10.021
+    ]
+   ],
+   "segments": [
+    "我的教室在二楼。"
+   ],
+   "text": "我的教室在二楼。",
+   "read": "我的教室在二楼。",
+   "asr_final": "我的教室在二楼"
+  },
+  {
+   "k": 5,
+   "para": 1,
+   "start": 11.021,
+   "end": 13.321,
+   "parts": [
+    [
+     11.021,
+     13.321
+    ]
+   ],
+   "segments": [
+    "老师在教室里教中文。"
+   ],
+   "text": "老师在教室里教中文。",
+   "read": "老师在教室里教中文。",
+   "asr_final": "老师在教室里教中文"
+  },
+  {
+   "k": 6,
+   "para": 1,
+   "start": 14.321,
+   "end": 16.343,
+   "parts": [
+    [
+     14.321,
+     16.343
+    ]
+   ],
+   "segments": [
+    "我喜欢在学校学习。"
+   ],
+   "text": "我喜欢在学校学习。",
+   "read": "我喜欢在学校学习。",
+   "asr_final": "我喜欢在学校学习"
+  }
+ ]
+}

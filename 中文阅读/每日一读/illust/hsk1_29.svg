@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 400 260" width="400" height="260">
+  <!-- 原创插图：我的生日——家里的生日餐桌：一个草莓奶油蛋糕（不插蜡烛）、四个小碟子和叉子、派对小帽、礼物盒、气球、彩旗和纸屑（水彩风格，纯 SVG 手绘，无外部素材，无文字数字） -->
+  <defs>
+    <filter id="wc" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="7" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="3.2" xChannelSelector="R" yChannelSelector="G" result="d"/>
+      <feGaussianBlur in="d" stdDeviation="0.35"/>
+    </filter>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="5"/></filter>
+    <filter id="soft2" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="2"/></filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3" result="g"/>
+      <feColorMatrix in="g" type="matrix" values="0 0 0 0 0.45  0 0 0 0 0.38  0 0 0 0 0.3  0 0 0 0.09 0"/>
+    </filter>
+    <filter id="edge" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="5"/></filter>
+    <mask id="fade" maskUnits="userSpaceOnUse" x="0" y="0" width="400" height="260">
+      <rect x="7" y="7" width="386" height="246" rx="4" fill="#fff" filter="url(#edge)"/>
+    </mask>
+    <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbf3e6"/><stop offset="0.6" stop-color="#f8e9d6"/><stop offset="1" stop-color="#f4dfc8"/>
+    </linearGradient>
+    <linearGradient id="cloth" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f5eadb"/><stop offset="1" stop-color="#efe0cb"/>
+    </linearGradient>
+    <linearGradient id="cake" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#efe5d3"/><stop offset="0.42" stop-color="#fffbf3"/><stop offset="1" stop-color="#e8dcc6"/>
+    </linearGradient>
+    <linearGradient id="stand" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#e4ddd0"/><stop offset="0.42" stop-color="#fdfaf4"/><stop offset="1" stop-color="#d9d1c3"/>
+    </linearGradient>
+    <radialGradient id="balR" cx="0.36" cy="0.32" r="0.7"><stop offset="0" stop-color="#f9c9bd"/><stop offset="0.6" stop-color="#ee9f90"/><stop offset="1" stop-color="#e08a7a"/></radialGradient>
+    <radialGradient id="balG" cx="0.36" cy="0.32" r="0.7"><stop offset="0" stop-color="#d6e8dc"/><stop offset="0.6" stop-color="#a5c6b4"/><stop offset="1" stop-color="#8fb3a0"/></radialGradient>
+    <radialGradient id="balY" cx="0.36" cy="0.32" r="0.7"><stop offset="0" stop-color="#fbe8b6"/><stop offset="0.6" stop-color="#f3cf7e"/><stop offset="1" stop-color="#e8bd62"/></radialGradient>
+    <g id="berry"><path d="M0,-4 C3.2,-4.4 5,-2 4.2,0.8 C3.4,3.6 1.4,5.6 0,6.4 C-1.4,5.6 -3.4,3.6 -4.2,0.8 C-5,-2 -3.2,-4.4 0,-4 Z" fill="#e2564d"/><g fill="#f7dc8a"><circle cx="-1.6" cy="-0.6" r="0.45"/><circle cx="1.5" cy="-0.4" r="0.45"/><circle cx="0" cy="1.6" r="0.45"/><circle cx="-1.8" cy="2.6" r="0.4"/><circle cx="1.7" cy="2.6" r="0.4"/></g><path d="M-3,-4 L0,-2.6 L3,-4 L1.4,-5.4 L0,-4.4 L-1.4,-5.4 Z" fill="#6aa357"/></g>
+    <g id="dish"><ellipse rx="22" ry="6.4" fill="#e2dacb"/><ellipse cy="-0.5" rx="20" ry="5.4" fill="#fdfaf4"/><ellipse rx="13" ry="3.2" fill="#f2ede3"/><ellipse cy="-0.5" rx="20" ry="5.4" fill="none" stroke="#efb3a6" stroke-width="0.9"/></g>
+    <g id="fork"><rect x="-0.7" y="0" width="1.4" height="14" rx="0.7"/><path d="M-1.6,-4 L-1.6,0.6 L1.6,0.6 L1.6,-4 M0,-4 L0,0.6" stroke-width="0.8" fill="none"/></g>
+  </defs>
+
+  <g mask="url(#fade)">
+    <!-- 墙 -->
+    <rect width="400" height="260" fill="url(#wall)"/>
+
+    <g filter="url(#wc)">
+      <!-- 彩旗 -->
+      <path d="M104,60 Q172,88 240,54" stroke="#c9a77f" stroke-width="0.9" fill="none"/>
+      <path d="M110.8,62.6 L122.4,66.4 L117.2,78.1 Z" fill="#9fbfae"/><path d="M126.8,67.7 L138.4,70.2 L133.2,82.5 Z" fill="#e7c27a"/><path d="M142.9,70.9 L154.5,72.2 L149.3,85.2 Z" fill="#f0a89a"/><path d="M158.9,72.5 L170.5,72.6 L165.3,86.1 Z" fill="#9fb8cc"/><path d="M175.0,72.3 L186.6,71.1 L181.4,85.4 Z" fill="#e59b74"/><path d="M191.0,70.4 L202.6,68.0 L197.4,82.8 Z" fill="#9fbfae"/><path d="M207.1,66.8 L218.6,63.1 L213.5,78.6 Z" fill="#e7c27a"/><path d="M223.1,61.5 L234.7,56.6 L229.5,72.6 Z" fill="#f0a89a"/>
+      <path d="M238,54 Q318,86 398,40" stroke="#c9a77f" stroke-width="0.9" fill="none"/>
+      <path d="M244.4,56.4 L255.6,60.1 L250.8,72.4 Z" fill="#e59b74"/><path d="M259.6,61.2 L270.8,63.8 L266.0,76.6 Z" fill="#9fbfae"/><path d="M274.8,64.6 L286.0,66.2 L281.2,79.5 Z" fill="#e7c27a"/>
+      <path d="M290.0,66.6 L301.2,67.1 L296.4,80.9 Z" fill="#9fb8cc"/><path d="M305.2,67.1 L316.4,66.6 L311.6,81.0 Z" fill="#f0a89a"/><path d="M320.4,66.3 L331.6,64.7 L326.8,79.6 Z" fill="#e59b74"/>
+      <path d="M335.6,64.0 L346.8,61.5 L342.0,76.8 Z" fill="#9fbfae"/><path d="M350.8,60.4 L362.0,56.8 L357.2,72.6 Z" fill="#e7c27a"/><path d="M366.0,55.3 L377.2,50.6 L372.4,67.1 Z" fill="#9fb8cc"/>
+      <path d="M381.2,48.8 L392.4,43.1 L387.6,60.1 Z" fill="#f0a89a"/>
+
+      <!-- 桌子（桌布） -->
+      <rect x="0" y="150" width="400" height="110" fill="url(#cloth)"/>
+      <rect x="0" y="148" width="400" height="3.4" fill="#ead9c0"/>
+      <g fill="#efc9bf" opacity="0.6">
+        <circle cx="20" cy="164" r="1.6"/><circle cx="60" cy="200" r="1.6"/><circle cx="34" cy="232" r="1.6"/><circle cx="120" cy="244" r="1.6"/><circle cx="140" cy="166" r="1.6"/>
+        <circle cx="262" cy="244" r="1.6"/><circle cx="300" cy="160" r="1.6"/><circle cx="350" cy="236" r="1.6"/><circle cx="384" cy="196" r="1.6"/><circle cx="230" cy="236" r="1.6"/>
+      </g>
+
+      <!-- 气球和绳子 -->
+      <g stroke="#b8a48c" stroke-width="0.8" fill="none">
+        <path d="M336,122 C340,140 344,152 348,168"/><path d="M360,110 C356,132 352,150 349,168"/><path d="M374,128 C366,146 356,158 350,168"/>
+      </g>
+      <ellipse cx="336" cy="104" rx="14" ry="17" fill="url(#balR)"/><path d="M333,121 L339,121 L336,124 Z" fill="#e08a7a"/>
+      <ellipse cx="360" cy="92" rx="14" ry="17" fill="url(#balG)"/><path d="M357,109 L363,109 L360,112 Z" fill="#8fb3a0"/>
+      <ellipse cx="374" cy="111" rx="12" ry="15" fill="url(#balY)"/><path d="M371.4,126 L376.6,126 L374,129 Z" fill="#e8bd62"/>
+      <g fill="#ffffff" opacity="0.55"><ellipse cx="330" cy="96" rx="3" ry="5" transform="rotate(20 330 96)"/><ellipse cx="354" cy="84" rx="3" ry="5" transform="rotate(20 354 84)"/><ellipse cx="369" cy="104" rx="2.6" ry="4.4" transform="rotate(20 369 104)"/></g>
+
+      <!-- 彩色纸屑 -->
+      <rect x="324" y="185" width="3.4" height="1.6" rx="0.6" fill="#f0a89a" transform="rotate(-10 324 185)"/><rect x="170" y="248" width="3.4" height="1.6" rx="0.6" fill="#e59b74" transform="rotate(23 170 248)"/>
+      <circle cx="101" cy="190" r="1.3" fill="#9fb8cc"/><circle cx="283" cy="199" r="1.3" fill="#9fbfae"/><rect x="302" y="208" width="3.4" height="1.6" rx="0.6" fill="#f0a89a" transform="rotate(9 302 208)"/>
+      <rect x="263" y="185" width="3.4" height="1.6" rx="0.6" fill="#e7c27a" transform="rotate(44 263 185)"/><circle cx="168" cy="236" r="1.3" fill="#f0a89a"/><circle cx="131" cy="186" r="1.3" fill="#9fb8cc"/>
+      <rect x="56" y="244" width="3.4" height="1.6" rx="0.6" fill="#e7c27a" transform="rotate(-27 56 244)"/><rect x="88" y="200" width="3.4" height="1.6" rx="0.6" fill="#e59b74" transform="rotate(-40 88 200)"/>
+      <circle cx="188" cy="244" r="1.3" fill="#9fbfae"/><rect x="335" y="236" width="3.4" height="1.6" rx="0.6" fill="#9fbfae" transform="rotate(-59 335 236)"/><rect x="380" y="166" width="3.4" height="1.6" rx="0.6" fill="#9fb8cc" transform="rotate(-43 380 166)"/>
+      <rect x="23" y="238" width="3.4" height="1.6" rx="0.6" fill="#e59b74" transform="rotate(37 23 238)"/><rect x="372" y="214" width="3.4" height="1.6" rx="0.6" fill="#e59b74" transform="rotate(5 372 214)"/><circle cx="246" cy="250" r="1.3" fill="#9fb8cc"/>
+
+      <!-- 派对小帽 -->
+      <path d="M38,184 L52,150 L66,184 Z" fill="#9fb8cc"/>
+      <path d="M38,184 C46,188 58,188 66,184" stroke="#8aa7bd" stroke-width="1.4" fill="none"/>
+      <g fill="#fbf3e2"><circle cx="49" cy="166" r="1.6"/><circle cx="56" cy="174" r="1.6"/><circle cx="46" cy="178" r="1.6"/><circle cx="54" cy="160" r="1.3"/></g>
+      <circle cx="52" cy="149" r="3.6" fill="#f3cf7e"/>
+      <path d="M70,190 L82,162 L94,190 Z" fill="#f0a89a"/>
+      <path d="M70,190 C77,193.6 87,193.6 94,190" stroke="#e08a7a" stroke-width="1.4" fill="none"/>
+      <g stroke="#fbf3e2" stroke-width="1.6"><path d="M74,182 L88,176"/><path d="M77,174 L86,170"/></g>
+      <circle cx="82" cy="161" r="3.2" fill="#9fbfae"/>
+
+      <!-- 小碟子和叉子（四份） -->
+      <use href="#dish" transform="translate(118,170) scale(0.9)"/>
+      <use href="#fork" transform="translate(98,170) rotate(-70) scale(0.9)" fill="#c2bbb2" stroke="#c2bbb2"/>
+      <use href="#dish" transform="translate(288,172) scale(0.9)"/>
+      <use href="#fork" transform="translate(308,170) rotate(70) scale(0.9)" fill="#c2bbb2" stroke="#c2bbb2"/>
+      <use href="#dish" transform="translate(92,226) scale(1.2)"/>
+      <use href="#fork" transform="translate(120,222) rotate(62) scale(1.15)" fill="#c2bbb2" stroke="#c2bbb2"/>
+      <use href="#dish" transform="translate(310,228) scale(1.2)"/>
+      <use href="#fork" transform="translate(282,226) rotate(-62) scale(1.15)" fill="#c2bbb2" stroke="#c2bbb2"/>
+
+      <!-- 礼物盒 -->
+      <path d="M326,176 L334,170 L376,170 L368,176 Z" fill="#a9c8b6"/>
+      <path d="M326,176 L368,176 L368,206 L326,206 Z" fill="#9fbfae"/>
+      <path d="M368,176 L376,170 L376,200 L368,206 Z" fill="#8aae9a"/>
+      <rect x="344" y="176" width="6" height="30" fill="#f6dba0"/>
+      <path d="M371,173 L373,171.4 L373,201.4 L371,203 Z" fill="#ecca88"/>
+      <path d="M340,176 L348,170 L354,170 L346,176 Z" fill="#f6dba0"/>
+      <path d="M348,172 C340,162 334,166 346,173 M350,172 C358,162 364,166 352,173" stroke="#ecca88" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+      <circle cx="349" cy="172" r="2.4" fill="#ecca88"/>
+
+      <!-- 蛋糕架 -->
+      <ellipse cx="200" cy="226" rx="24" ry="5.4" fill="#e2dacb"/>
+      <path d="M193,206 L207,206 L205,224 L195,224 Z" fill="url(#stand)"/>
+      <ellipse cx="200" cy="205" rx="58" ry="14" fill="#e6dfd2"/>
+      <ellipse cx="200" cy="203.6" rx="55" ry="12.4" fill="#fdfaf4"/>
+      <!-- 蛋糕 -->
+      <path d="M154,172 L246,172 L246,200 C246,208.6 154,208.6 154,200 Z" fill="url(#cake)"/>
+      <path d="M154,186 C154,194.6 246,194.6 246,186 L246,191 C246,199.6 154,199.6 154,191 Z" fill="#f2b8b0"/>
+      <path d="M154,186 C154,194.6 246,194.6 246,186" stroke="#e9a69c" stroke-width="0.8" fill="none"/>
+      <ellipse cx="200" cy="172" rx="46" ry="12" fill="#fffaf2"/>
+      <g fill="#f8efe0"><circle cx="157.1" cy="169.6" r="2.8"/><circle cx="160.4" cy="167.2" r="2.8"/><circle cx="165.6" cy="165.1" r="2.8"/><circle cx="172.6" cy="163.4" r="2.8"/><circle cx="180.9" cy="162.1" r="2.8"/><circle cx="190.2" cy="161.3" r="2.8"/><circle cx="200.0" cy="161.0" r="2.8"/><circle cx="209.8" cy="161.3" r="2.8"/><circle cx="219.1" cy="162.1" r="2.8"/><circle cx="227.4" cy="163.4" r="2.8"/><circle cx="234.4" cy="165.1" r="2.8"/><circle cx="239.6" cy="167.2" r="2.8"/><circle cx="242.9" cy="169.6" r="2.8"/></g>
+      <ellipse cx="200" cy="171" rx="20" ry="4.6" fill="#fdf3e6"/>
+      <use href="#berry" transform="translate(202.1,160.5) scale(1.15)"/><use href="#berry" transform="translate(179.5,162.6) scale(1.15)"/><use href="#berry" transform="translate(223.1,163.3) scale(1.15)"/>
+      <use href="#berry" transform="translate(172.3,168.0) scale(1.15)"/><use href="#berry" transform="translate(226.7,168.9) scale(1.15)"/><use href="#berry" transform="translate(186.0,172.6) scale(1.15)"/>
+      <use href="#berry" transform="translate(210.2,173.1) scale(1.15)"/>
+      <g fill="#fffdf8"><circle cx="246.0" cy="172.0" r="3.4"/><circle cx="244.8" cy="174.7" r="3.4"/><circle cx="241.4" cy="177.2" r="3.4"/><circle cx="236.0" cy="179.5" r="3.4"/><circle cx="228.7" cy="181.4" r="3.4"/><circle cx="220.0" cy="182.8" r="3.4"/><circle cx="210.2" cy="183.7" r="3.4"/><circle cx="200.0" cy="184.0" r="3.4"/><circle cx="189.8" cy="183.7" r="3.4"/><circle cx="180.0" cy="182.8" r="3.4"/><circle cx="171.3" cy="181.4" r="3.4"/><circle cx="164.0" cy="179.5" r="3.4"/><circle cx="158.6" cy="177.2" r="3.4"/><circle cx="155.2" cy="174.7" r="3.4"/><circle cx="154.0" cy="172.0" r="3.4"/></g>
+      <g fill="#eadfcb"><circle cx="245" cy="174" r="1"/><circle cx="236" cy="181" r="1"/><circle cx="220" cy="184.4" r="1"/><circle cx="200" cy="185.6" r="1"/><circle cx="180" cy="184.4" r="1"/><circle cx="164" cy="181" r="1"/><circle cx="155" cy="174" r="1"/></g>
+      <path d="M160,190 L160,200" stroke="#ffffff" stroke-width="2.4" opacity="0.7" stroke-linecap="round"/>
+      <g fill="#e2564d"><circle cx="176" cy="200" r="1.5"/><circle cx="200" cy="202.6" r="1.5"/><circle cx="224" cy="200" r="1.5"/></g>
+    </g>
+
+    <!-- 阴影 -->
+    <g filter="url(#soft2)" opacity="0.18" fill="#8a6a4a">
+      <ellipse cx="200" cy="230" rx="28" ry="3.2"/><ellipse cx="200" cy="215" rx="54" ry="3"/><ellipse cx="350" cy="208" rx="28" ry="2.6"/>
+      <ellipse cx="52" cy="187" rx="16" ry="2"/><ellipse cx="82" cy="193" rx="14" ry="2"/><ellipse cx="92" cy="233" rx="25" ry="2.4"/><ellipse cx="310" cy="235" rx="25" ry="2.4"/>
+      <ellipse cx="118" cy="176" rx="19" ry="1.8"/><ellipse cx="288" cy="178" rx="19" ry="1.8"/>
+    </g>
+    <!-- 纸纹 -->
+    <rect width="400" height="260" filter="url(#grain)"/>
+  </g>
+</svg>

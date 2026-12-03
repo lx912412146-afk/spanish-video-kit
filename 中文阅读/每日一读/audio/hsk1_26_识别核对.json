@@ -1,0 +1,82 @@
+[
+ {
+  "text": "我买了三个苹果。",
+  "ok": true,
+  "asr": "我买了三个苹果",
+  "seed": 1234,
+  "same_seed_as_before": false,
+  "asr_same_as_before": null,
+  "len_now": 1.66,
+  "len_before": null
+ },
+ {
+  "text": "今天我去商店买水果。",
+  "ok": true,
+  "asr": "今天我去商店买水果",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 2.17,
+  "len_before": 2.17
+ },
+ {
+  "text": "我买了三个苹果和两个香蕉。",
+  "ok": true,
+  "asr": "我买了三个苹果和两个香蕉",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 2.961,
+  "len_before": 2.961
+ },
+ {
+  "text": "苹果很大，",
+  "ok": true,
+  "asr": "苹果很大",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.11,
+  "len_before": 1.11
+ },
+ {
+  "text": "香蕉很小。",
+  "ok": true,
+  "asr": "香蕉很小",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.35,
+  "len_before": 1.35
+ },
+ {
+  "text": "我把水果放在桌子上。",
+  "ok": true,
+  "asr": "我把水果放在桌子上",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 2.366,
+  "len_before": 2.366
+ },
+ {
+  "text": "晚上，",
+  "ok": true,
+  "asr": "晚上",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 0.868,
+  "len_before": 0.868
+ },
+ {
+  "text": "我和家人一起吃。",
+  "ok": true,
+  "asr": "我和家人一起吃",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.825,
+  "len_before": 1.825
+ }
+]

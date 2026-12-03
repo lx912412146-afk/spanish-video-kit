@@ -1,0 +1,72 @@
+[
+ {
+  "text": "我的手机。",
+  "ok": true,
+  "asr": "我的手机",
+  "seed": 1234,
+  "same_seed_as_before": false,
+  "asr_same_as_before": null,
+  "len_now": 1.1,
+  "len_before": null
+ },
+ {
+  "text": "我的手机在桌子上。",
+  "ok": true,
+  "asr": "我的手机在桌子上",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 2.08,
+  "len_before": 2.08
+ },
+ {
+  "text": "手机是黑色的。",
+  "ok": true,
+  "asr": "手机是黑色的",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.62,
+  "len_before": 1.62
+ },
+ {
+  "text": "我用手机看时间。",
+  "ok": true,
+  "asr": "我用手机看时间",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.753,
+  "len_before": 1.753
+ },
+ {
+  "text": "下午，",
+  "ok": true,
+  "asr": "下午",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 0.73,
+  "len_before": 0.73
+ },
+ {
+  "text": "朋友给我打电话。",
+  "ok": true,
+  "asr": "朋友给我打电话",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.537,
+  "len_before": 1.537
+ },
+ {
+  "text": "我们说了十分钟。",
+  "ok": true,
+  "asr": "我们说了十分钟",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.79,
+  "len_before": 1.79
+ }
+]

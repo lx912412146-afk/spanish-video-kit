@@ -1,0 +1,92 @@
+[
+ {
+  "text": "我喜欢冬天。",
+  "ok": true,
+  "asr": "我喜欢冬天",
+  "seed": 1234,
+  "same_seed_as_before": false,
+  "asr_same_as_before": null,
+  "len_now": 1.52,
+  "len_before": null
+ },
+ {
+  "text": "我喜欢冬天，",
+  "ok": true,
+  "asr": "我喜欢冬天",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.49,
+  "len_before": 1.49
+ },
+ {
+  "text": "也喜欢夏天。",
+  "ok": true,
+  "asr": "也喜欢夏天",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.67,
+  "len_before": 1.67
+ },
+ {
+  "text": "冬天很冷，",
+  "ok": true,
+  "asr": "冬天很冷",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.36,
+  "len_before": 1.36
+ },
+ {
+  "text": "我在家喝热水。",
+  "ok": true,
+  "asr": "我在家喝热水",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.542,
+  "len_before": 1.542
+ },
+ {
+  "text": "夏天很热，",
+  "ok": true,
+  "asr": "夏天很热",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.34,
+  "len_before": 1.34
+ },
+ {
+  "text": "我喜欢吃西瓜。",
+  "ok": true,
+  "asr": "我喜欢吃西瓜",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.52,
+  "len_before": 1.52
+ },
+ {
+  "text": "春天和秋天也很好。",
+  "ok": true,
+  "asr": "春天和秋天也很好",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 2.1,
+  "len_before": 2.1
+ },
+ {
+  "text": "每个季节都有好天气。",
+  "ok": true,
+  "asr": "每个季节都有好天气",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 2.297,
+  "len_before": 2.297
+ }
+]

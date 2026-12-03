@@ -1,0 +1,163 @@
+{
+ "file": "hsk1_26.mp3",
+ "duration": 21.71,
+ "tempo": 0.75,
+ "tempo_before": 0.75,
+ "sentence_pause": 1.0,
+ "title_read": "我买了三个苹果。",
+ "title_variant": 0,
+ "loudness": {
+  "integrated_lufs": -16.53,
+  "sentence_max_dev_lu": 0.55,
+  "short_term_std_lu": 0.72,
+  "short_term_std_full_lu": 0.7,
+  "peak_dbfs": -2.32,
+  "buzz_hz": 4205.6,
+  "buzz_db": 7.3,
+  "comb_db": -0.56
+ },
+ "voice_cfg": {
+  "label": "Qwen3-TTS 克隆 ref_zh.wav（中文女声），0.75 倍速",
+  "engine": "worker",
+  "python": "self",
+  "script": "qwen3tts.py",
+  "mode": "clone",
+  "model_dir": "西班牙语/models/qwen3-base",
+  "language": "chinese",
+  "seed": 1234,
+  "num_threads": 4,
+  "dtype": "float32",
+  "ref_audio": "教学视频/第一册第1课/build/ref_zh.wav",
+  "ref_text": "同学们好，欢迎来到西班牙语课堂。今天我们一起学习发音、语法和课文，请大家跟着我认真练习。",
+  "lead_in": 0.5,
+  "sentence_pause": 0.8,
+  "tail": 1.2,
+  "clause_pause": 0.35,
+  "lufs": -16.0,
+  "kbps": 128,
+  "debuzz": [],
+  "max_s_per_char": 0.4,
+  "tempo": 0.75,
+  "pitch_cents": 0
+ },
+ "sentences": [
+  {
+   "k": 1,
+   "para": 0,
+   "start": 0.5,
+   "end": 2.16,
+   "parts": [
+    [
+     0.5,
+     2.16
+    ]
+   ],
+   "segments": [
+    "我买了三个苹果。"
+   ],
+   "text": "我买了三个苹果。",
+   "read": "我买了三个苹果。",
+   "asr_final": "我买了三个苹果"
+  },
+  {
+   "k": 2,
+   "para": 1,
+   "start": 3.16,
+   "end": 5.33,
+   "parts": [
+    [
+     3.16,
+     5.33
+    ]
+   ],
+   "segments": [
+    "今天我去商店买水果。"
+   ],
+   "text": "今天我去商店买水果。",
+   "read": "今天我去商店买水果。",
+   "asr_final": "今天我去商店买水果"
+  },
+  {
+   "k": 3,
+   "para": 1,
+   "start": 6.33,
+   "end": 9.291,
+   "parts": [
+    [
+     6.33,
+     9.291
+    ]
+   ],
+   "segments": [
+    "我买了三个苹果和两个香蕉。"
+   ],
+   "text": "我买了三个苹果和两个香蕉。",
+   "read": "我买了三个苹果和两个香蕉。",
+   "asr_final": "我买了三个苹果和两个香蕉"
+  },
+  {
+   "k": 4,
+   "para": 1,
+   "start": 10.291,
+   "end": 13.101,
+   "parts": [
+    [
+     10.291,
+     11.401
+    ],
+    [
+     11.751,
+     13.101
+    ]
+   ],
+   "segments": [
+    "苹果很大，",
+    "香蕉很小。"
+   ],
+   "text": "苹果很大，香蕉很小。",
+   "read": "苹果很大，香蕉很小。",
+   "asr_final": "苹果很大香蕉很小"
+  },
+  {
+   "k": 5,
+   "para": 1,
+   "start": 14.101,
+   "end": 16.467,
+   "parts": [
+    [
+     14.101,
+     16.467
+    ]
+   ],
+   "segments": [
+    "我把水果放在桌子上。"
+   ],
+   "text": "我把水果放在桌子上。",
+   "read": "我把水果放在桌子上。",
+   "asr_final": "我把水果放在桌子上"
+  },
+  {
+   "k": 6,
+   "para": 1,
+   "start": 17.467,
+   "end": 20.51,
+   "parts": [
+    [
+     17.467,
+     18.335
+    ],
+    [
+     18.685,
+     20.51
+    ]
+   ],
+   "segments": [
+    "晚上，",
+    "我和家人一起吃。"
+   ],
+   "text": "晚上，我和家人一起吃。",
+   "read": "晚上，我和家人一起吃。",
+   "asr_final": "晚上我和家人一起吃"
+  }
+ ]
+}

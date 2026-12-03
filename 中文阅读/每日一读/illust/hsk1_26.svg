@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 400 260" width="400" height="260">
+  <!-- 原创插图：我买了三个苹果——晚上家里的餐桌：吊灯下的大盘子里有三个大苹果和两根小香蕉，小碟子、水果刀、纸袋，窗外夜空和月亮；左上保持明亮（水彩风格，纯 SVG 手绘，无外部素材） -->
+  <defs>
+    <filter id="wc" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="7" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="3.2" xChannelSelector="R" yChannelSelector="G" result="d"/>
+      <feGaussianBlur in="d" stdDeviation="0.35"/>
+    </filter>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="5"/></filter>
+    <filter id="soft2" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="2"/></filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3" result="g"/>
+      <feColorMatrix in="g" type="matrix" values="0 0 0 0 0.45  0 0 0 0 0.38  0 0 0 0 0.3  0 0 0 0.09 0"/>
+    </filter>
+    <filter id="edge" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="5"/></filter>
+    <mask id="fade" maskUnits="userSpaceOnUse" x="0" y="0" width="400" height="260">
+      <rect x="7" y="7" width="386" height="246" rx="4" fill="#fff" filter="url(#edge)"/>
+    </mask>
+    <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbf3e6"/><stop offset="0.6" stop-color="#f7e6d0"/><stop offset="1" stop-color="#f1d9be"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffe6a6" stop-opacity="0.85"/><stop offset="0.45" stop-color="#fde2a8" stop-opacity="0.35"/><stop offset="1" stop-color="#fde2a8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="night" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#55668f"/><stop offset="0.6" stop-color="#7479a0"/><stop offset="1" stop-color="#a596ad"/>
+    </linearGradient>
+    <linearGradient id="table" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#dcb995"/><stop offset="1" stop-color="#cca37a"/>
+    </linearGradient>
+    <linearGradient id="curtain" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#efcdb4"/><stop offset="0.5" stop-color="#f6dcc6"/><stop offset="1" stop-color="#e9c4a8"/>
+    </linearGradient>
+    <linearGradient id="bag" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#cfa575"/><stop offset="0.5" stop-color="#e0bb8c"/><stop offset="1" stop-color="#c49a6a"/>
+    </linearGradient>
+    <radialGradient id="appleG" cx="0.36" cy="0.34" r="0.72">
+      <stop offset="0" stop-color="#f69a86"/><stop offset="0.55" stop-color="#e2604f"/><stop offset="1" stop-color="#c4443a"/>
+    </radialGradient>
+    <linearGradient id="banG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f8de7a"/><stop offset="1" stop-color="#e9bd45"/>
+    </linearGradient>
+    <g id="apple">
+      <path d="M0,-7 C4,-11 11,-9 11,-1 C11,7 5,11 0,10 C-5,11 -11,7 -11,-1 C-11,-9 -4,-11 0,-7 Z" fill="url(#appleG)"/>
+      <path d="M0,-7 C0,-10 1,-12 2.4,-13.4" stroke="#7a5a3c" stroke-width="1.3" fill="none" stroke-linecap="round"/>
+      <path d="M1.6,-11 C4,-14.4 8.4,-13.6 9.6,-11.6 C6.6,-9.6 3.6,-9.6 1.6,-11 Z" fill="#7fb062"/>
+      <ellipse cx="-5" cy="-3" rx="2.4" ry="3.6" fill="#ffffff" opacity="0.4" transform="rotate(20 -5 -3)"/>
+    </g>
+    <g id="banana">
+      <path d="M0,0 C6,4 18,4 26,-3 C27.6,-4.4 29.4,-3 28.4,-1.4 C22,8.4 6,10.4 -1,5.4 C-2,3.6 -1.6,1 0,0 Z" fill="url(#banG)"/>
+      <path d="M1,4.4 C8,8 20,6 27,-1.4" stroke="#d9a63a" stroke-width="0.8" fill="none" opacity="0.7"/>
+      <path d="M3,2 C9,4.6 17,4.4 23,0" stroke="#fdf0b8" stroke-width="1.2" fill="none" opacity="0.8" stroke-linecap="round"/>
+      <circle cx="28.4" cy="-2.6" r="1.3" fill="#7a5a3c"/>
+      <path d="M-0.6,1 L-5.4,0 L-5.8,4 L-1,5 Z" fill="#a39a58"/>
+    </g>
+    <g id="dish"><ellipse rx="22" ry="6.4" fill="#e2dacb"/><ellipse cy="-0.5" rx="20" ry="5.4" fill="#fdfaf4"/><ellipse rx="13" ry="3.2" fill="#f2ede3"/><ellipse cy="-0.5" rx="20" ry="5.4" fill="none" stroke="#a9bfcf" stroke-width="0.8"/></g>
+    <g id="fork"><rect x="-0.7" y="0" width="1.4" height="14" rx="0.7"/><path d="M-1.6,-4 L-1.6,0.6 L1.6,0.6 L1.6,-4 M0,-4 L0,0.6" stroke-width="0.8" fill="none"/></g>
+  </defs>
+
+  <g mask="url(#fade)">
+    <!-- 墙和灯光 -->
+    <rect width="400" height="260" fill="url(#wall)"/>
+    <ellipse cx="250" cy="80" rx="170" ry="110" fill="url(#glow)" opacity="0.75"/>
+
+    <g filter="url(#wc)">
+      <!-- 窗外夜空 -->
+      <rect x="296" y="32" width="86" height="94" fill="url(#night)"/>
+      <circle cx="360" cy="56" r="13" fill="#f6ecc4" opacity="0.16" filter="url(#soft2)"/>
+      <circle cx="360" cy="56" r="8.5" fill="#f6ecc4"/>
+      <circle cx="364.6" cy="52.8" r="7.6" fill="#606d95"/>
+      <g fill="#f3e3c0" opacity="0.85"><circle cx="312" cy="46" r="0.9"/><circle cx="330" cy="40" r="0.8"/><circle cx="324" cy="62" r="0.7"/><circle cx="376" cy="78" r="0.7"/><circle cx="342" cy="74" r="0.8"/><circle cx="306" cy="78" r="0.7"/></g>
+      <path d="M296,126 L296,104 L310,104 L310,96 L326,96 L326,108 L342,108 L342,98 L356,90 L370,98 L370,110 L382,110 L382,126 Z" fill="#6c7194"/>
+      <g fill="#f3d39a" opacity="0.85"><rect x="300" y="110" width="3" height="4"/><rect x="316" y="102" width="3" height="4"/><rect x="332" y="114" width="3" height="4"/><rect x="358" y="104" width="3" height="4"/><rect x="374" y="116" width="3" height="4"/></g>
+      <g fill="none" stroke="#efe0c8" stroke-linejoin="round">
+        <rect x="296" y="32" width="86" height="94" stroke-width="6"/>
+        <line x1="339" y1="32" x2="339" y2="126" stroke-width="4"/>
+      </g>
+      <rect x="290" y="124" width="98" height="5" rx="1" fill="#ead6b8"/>
+      <rect x="284" y="24" width="110" height="3" rx="1.4" fill="#c9a57c"/>
+      <path d="M286,27 L302,27 C300,60 298,96 302,130 L288,130 C290,96 284,60 286,27 Z" fill="url(#curtain)"/>
+      <path d="M392,27 L376,27 C378,60 380,96 376,130 L390,130 C388,96 394,60 392,27 Z" fill="url(#curtain)"/>
+      <path d="M294,32 C293,70 293,100 296,128 M384,32 C385,70 385,100 382,128" stroke="#e2b89a" stroke-width="0.9" fill="none"/>
+
+      <!-- 吊灯 -->
+      <path d="M250,0 L250,40" stroke="#a89584" stroke-width="1"/>
+      <path d="M238,40 L262,40 L272,58 L228,58 Z" fill="#e7b278"/>
+      <path d="M238,40 L262,40 L272,58 L228,58 Z" fill="none" stroke="#d29c64" stroke-width="0.8"/>
+      <ellipse cx="250" cy="58.6" rx="22" ry="3.2" fill="#fff2c8"/>
+      <circle cx="250" cy="66" r="20" fill="#fff1c4" opacity="0.45" filter="url(#soft)"/>
+
+      <!-- 餐桌 -->
+      <rect x="0" y="150" width="400" height="110" fill="url(#table)"/>
+      <rect x="0" y="148" width="400" height="4" fill="#e6c9a2"/>
+      <g stroke="#bb926a" stroke-width="0.8" fill="none" opacity="0.4">
+        <path d="M0,166 C80,164 160,168 240,165 C300,163 350,167 400,165"/>
+        <path d="M0,240 C90,237 170,242 250,239 C320,236 360,241 400,239"/>
+      </g>
+      <ellipse cx="244" cy="206" rx="150" ry="44" fill="#fff0c4" opacity="0.4" filter="url(#soft)"/>
+
+      <!-- 买水果的纸袋 -->
+      <path d="M48,136 L58,130 L104,130 L94,136 Z" fill="#9c7450"/>
+      <path d="M58,130 L104,130 L104,133 L60,133.4 Z" fill="#b88d60"/>
+      <path d="M94,136 L104,130 L106,176 L96,182 Z" fill="#c2966a"/>
+      <path d="M94,136 L100,150 L104,130" stroke="#ad8358" stroke-width="0.8" fill="none"/>
+      <path d="M100,150 L101,178" stroke="#ad8358" stroke-width="0.7" opacity="0.7"/>
+      <path d="M48,137.4 L49.5,135 L52.5,137.4 L55.5,135 L58.5,137.4 L61.5,135 L64.5,137.4 L67.5,135 L70.5,137.4 L73.5,135 L76.5,137.4 L79.5,135 L82.5,137.4 L85.5,135 L88.5,137.4 L91.5,135 L94,137.4 L96,182 L46,182 Z" fill="url(#bag)"/>
+      <path d="M54,142 L53,178" stroke="#f0d3a8" stroke-width="1.4" opacity="0.7"/>
+      <path d="M46,172 L96,172" stroke="#c49a6a" stroke-width="0.6" opacity="0.6"/>
+
+      <!-- 小碟子和叉子 -->
+      <use href="#dish" transform="translate(150,174)"/>
+      <use href="#fork" transform="translate(166,170) rotate(70)" fill="#c2bbb2" stroke="#c2bbb2"/>
+      <use href="#dish" transform="translate(104,224) scale(1.2)"/>
+      <use href="#fork" transform="translate(126,222) rotate(64) scale(1.15)" fill="#c2bbb2" stroke="#c2bbb2"/>
+      <use href="#dish" transform="translate(360,222) scale(1.2)"/>
+      <use href="#fork" transform="translate(344,224) rotate(-64) scale(1.15)" fill="#c2bbb2" stroke="#c2bbb2"/>
+
+      <!-- 大水果盘 -->
+      <ellipse cx="240" cy="208" rx="62" ry="17" fill="#e0d8c9"/>
+      <ellipse cx="240" cy="207" rx="58" ry="15" fill="#fdfaf4"/>
+      <ellipse cx="240" cy="207" rx="58" ry="15" fill="none" stroke="#9fb6c8" stroke-width="1.4"/>
+      <ellipse cx="240" cy="208" rx="40" ry="9" fill="#f2ede3"/>
+      <!-- 三个大苹果 -->
+      <use href="#apple" transform="translate(220,188) scale(1.5)"/>
+      <use href="#apple" transform="translate(254,186) scale(1.5)"/>
+      <use href="#apple" transform="translate(236,202) scale(1.55)"/>
+      <!-- 两根小香蕉 -->
+      <use href="#banana" transform="translate(262,199) rotate(-18) scale(0.95,1.45)"/>
+      <use href="#banana" transform="translate(255,211) rotate(-6) scale(0.95,1.45)"/>
+
+      <!-- 水果刀 -->
+      <path d="M176,236 L208,226 C212,225 213,228 209,229.6 L178,239 Z" fill="#dcd8d0"/>
+      <path d="M178,238 L208,228" stroke="#ffffff" stroke-width="0.8" opacity="0.8"/>
+      <path d="M176,236 L160,241 C157,242 157,245 160,244.6 L178,239 Z" fill="#b98a5c"/>
+    </g>
+
+    <!-- 桌上的阴影 -->
+    <g filter="url(#soft2)" opacity="0.2" fill="#7a5a3c">
+      <ellipse cx="242" cy="224" rx="58" ry="3.6"/><ellipse cx="74" cy="181" rx="34" ry="2.6"/><ellipse cx="150" cy="180" rx="20" ry="2"/>
+      <ellipse cx="104" cy="232" rx="25" ry="2.4"/><ellipse cx="360" cy="230" rx="25" ry="2.4"/><ellipse cx="186" cy="242" rx="24" ry="1.8"/>
+    </g>
+    <!-- 纸纹 -->
+    <rect width="400" height="260" filter="url(#grain)"/>
+  </g>
+</svg>

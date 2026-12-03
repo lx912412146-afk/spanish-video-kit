@@ -1,0 +1,153 @@
+{
+ "file": "hsk1_27.mp3",
+ "duration": 18.359,
+ "tempo": 0.75,
+ "tempo_before": 0.75,
+ "sentence_pause": 1.0,
+ "title_read": "我喜欢中国菜。",
+ "title_variant": 0,
+ "loudness": {
+  "integrated_lufs": -16.38,
+  "sentence_max_dev_lu": 0.11,
+  "short_term_std_lu": 0.51,
+  "short_term_std_full_lu": 0.56,
+  "peak_dbfs": -2.51,
+  "buzz_hz": 6415.3,
+  "buzz_db": 6.0,
+  "comb_db": 0.13
+ },
+ "voice_cfg": {
+  "label": "Qwen3-TTS 克隆 ref_zh.wav（中文女声），0.75 倍速",
+  "engine": "worker",
+  "python": "self",
+  "script": "qwen3tts.py",
+  "mode": "clone",
+  "model_dir": "西班牙语/models/qwen3-base",
+  "language": "chinese",
+  "seed": 1234,
+  "num_threads": 4,
+  "dtype": "float32",
+  "ref_audio": "教学视频/第一册第1课/build/ref_zh.wav",
+  "ref_text": "同学们好，欢迎来到西班牙语课堂。今天我们一起学习发音、语法和课文，请大家跟着我认真练习。",
+  "lead_in": 0.5,
+  "sentence_pause": 0.8,
+  "tail": 1.2,
+  "clause_pause": 0.35,
+  "lufs": -16.0,
+  "kbps": 128,
+  "debuzz": [],
+  "max_s_per_char": 0.4,
+  "tempo": 0.75,
+  "pitch_cents": 0
+ },
+ "sentences": [
+  {
+   "k": 1,
+   "para": 0,
+   "start": 0.5,
+   "end": 2.04,
+   "parts": [
+    [
+     0.5,
+     2.04
+    ]
+   ],
+   "segments": [
+    "我喜欢中国菜。"
+   ],
+   "text": "我喜欢中国菜。",
+   "read": "我喜欢中国菜。",
+   "asr_final": "我喜欢中国菜"
+  },
+  {
+   "k": 2,
+   "para": 1,
+   "start": 3.04,
+   "end": 4.58,
+   "parts": [
+    [
+     3.04,
+     4.58
+    ]
+   ],
+   "segments": [
+    "我喜欢中国菜。"
+   ],
+   "text": "我喜欢中国菜。",
+   "read": "我喜欢中国菜。",
+   "asr_final": "我喜欢中国菜"
+  },
+  {
+   "k": 3,
+   "para": 1,
+   "start": 5.58,
+   "end": 7.56,
+   "parts": [
+    [
+     5.58,
+     7.56
+    ]
+   ],
+   "segments": [
+    "中国菜有很多种。"
+   ],
+   "text": "中国菜有很多种。",
+   "read": "中国菜有很多种。",
+   "asr_final": "中国菜有很多种"
+  },
+  {
+   "k": 4,
+   "para": 1,
+   "start": 8.56,
+   "end": 11.0,
+   "parts": [
+    [
+     8.56,
+     11.0
+    ]
+   ],
+   "segments": [
+    "我喜欢吃米饭和鸡肉。"
+   ],
+   "text": "我喜欢吃米饭和鸡肉。",
+   "read": "我喜欢吃米饭和鸡肉。",
+   "asr_final": "我喜欢吃米饭和鸡肉"
+  },
+  {
+   "k": 5,
+   "para": 1,
+   "start": 12.0,
+   "end": 13.879,
+   "parts": [
+    [
+     12.0,
+     13.879
+    ]
+   ],
+   "segments": [
+    "朋友喜欢吃面条。"
+   ],
+   "text": "朋友喜欢吃面条。",
+   "read": "朋友喜欢吃面条。",
+   "asr_final": "朋友喜欢吃面条"
+  },
+  {
+   "k": 6,
+   "para": 1,
+   "start": 14.879,
+   "end": 17.159,
+   "parts": [
+    [
+     14.879,
+     17.159
+    ]
+   ],
+   "segments": [
+    "我们想学着做中国菜。"
+   ],
+   "text": "我们想学着做中国菜。",
+   "read": "我们想学着做中国菜。",
+   "asr_final": "我们想学着做中国菜"
+  }
+ ]
+}

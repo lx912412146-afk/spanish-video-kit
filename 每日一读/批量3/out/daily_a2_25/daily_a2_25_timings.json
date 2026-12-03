@@ -1,0 +1,280 @@
+{
+ "voice": "qwen3_M1F5_25_slow",
+ "file": "daily_a2_25.mp3",
+ "duration": 58.622,
+ "sentence_pause": 1.0,
+ "loudness": {
+  "integrated_lufs": -16.47,
+  "sentence_max_dev_lu": 0.34,
+  "short_term_std_lu": 0.96,
+  "short_term_std_full_lu": 0.96,
+  "peak_dbfs": -1.84,
+  "buzz_hz": 9303.2,
+  "buzz_db": 4.6,
+  "comb_db": -0.3
+ },
+ "voice_cfg": {
+  "label": "Qwen3-TTS 1.7B 克隆音色 M1F5_25，0.8 倍速、音高 +1 半音（2026-10-18 用户要求：语速慢到 0.8 倍、声音稍微高一些；合成后用 soxr 重采样 + ffmpeg atempo 处理，原始合成和 qwen3_M1F5_25 共用缓存；逗号停顿保持 0.28 秒、慢速电平改为 0.75 秒窗 ±6 dB：放慢后短时响度波动在 es02 上从 1.06 降到 0.95 LU（上限 1.0））。2026-11-10 分级阅读第二批：leveler_ladder 末尾加 0.4 秒 ±10 dB、0.3 秒 ±12 dB 两档（a2_18 加了一句以后，前三档的短时响度波动是 1.01–1.06 LU，0.4 秒 ±10 dB 降到 0.96 LU）；只有前面各档都不过才会用到，已通过的篇目结果不变",
+  "engine": "worker",
+  "python": "self",
+  "script": "qwen3tts.py",
+  "mode": "clone",
+  "model_dir": "西班牙语/models/qwen3-base",
+  "language": "spanish",
+  "seed": 1234,
+  "num_threads": 4,
+  "dtype": "float32",
+  "ref_audio": "西班牙语/配音选型/参考音色/M1F5_25.wav",
+  "lead_in": 0.5,
+  "sentence_pause": 1.0,
+  "tail": 1.2,
+  "clause_pause": 0.28,
+  "lufs": -16.0,
+  "kbps": 128,
+  "debuzz": [],
+  "tempo": 0.8,
+  "pitch_cents": 100,
+  "leveler_win": 0.5,
+  "leveler_rng": 8.0,
+  "safe_short_term": 0.97,
+  "leveler_ladder": [
+   [
+    0.75,
+    8.0
+   ],
+   [
+    0.5,
+    8.0
+   ],
+   [
+    0.4,
+    10.0
+   ],
+   [
+    0.3,
+    12.0
+   ]
+  ]
+ },
+ "sentences": [
+  {
+   "k": 1,
+   "para": 1,
+   "start": 0.5,
+   "end": 2.217,
+   "parts": [
+    [
+     0.5,
+     2.217
+    ]
+   ],
+   "segments": [
+    "Mi primera clase de baile."
+   ],
+   "text": "Mi primera clase de baile.",
+   "read": "Mi primera clase de baile."
+  },
+  {
+   "k": 2,
+   "para": 2,
+   "start": 3.217,
+   "end": 6.417,
+   "parts": [
+    [
+     3.217,
+     6.417
+    ]
+   ],
+   "segments": [
+    "El mes pasado me apunté a clases de baile."
+   ],
+   "text": "El mes pasado me apunté a clases de baile.",
+   "read": "El mes pasado me apunté a clases de baile."
+  },
+  {
+   "k": 3,
+   "para": 2,
+   "start": 7.417,
+   "end": 11.387,
+   "parts": [
+    [
+     7.417,
+     11.387
+    ]
+   ],
+   "segments": [
+    "El primer día llegué temprano y la sala estaba vacía."
+   ],
+   "text": "El primer día llegué temprano y la sala estaba vacía.",
+   "read": "El primer día llegué temprano y la sala estaba vacía."
+  },
+  {
+   "k": 4,
+   "para": 2,
+   "start": 12.387,
+   "end": 16.633,
+   "parts": [
+    [
+     12.387,
+     16.633
+    ]
+   ],
+   "segments": [
+    "Tenía el suelo de madera y un espejo que cubría toda una pared."
+   ],
+   "text": "Tenía el suelo de madera y un espejo que cubría toda una pared.",
+   "read": "Tenía el suelo de madera y un espejo que cubría toda una pared."
+  },
+  {
+   "k": 5,
+   "para": 2,
+   "start": 17.633,
+   "end": 23.885,
+   "parts": [
+    [
+     17.633,
+     20.717
+    ],
+    [
+     20.997,
+     22.572
+    ],
+    [
+     22.852,
+     23.885
+    ]
+   ],
+   "segments": [
+    "Delante del espejo había una barra y,",
+    "en un rincón,",
+    "un altavoz."
+   ],
+   "text": "Delante del espejo había una barra y, en un rincón, un altavoz.",
+   "read": "Delante del espejo había una barra y, en un rincón, un altavoz."
+  },
+  {
+   "k": 6,
+   "para": 2,
+   "start": 24.885,
+   "end": 28.045,
+   "parts": [
+    [
+     24.885,
+     28.045
+    ]
+   ],
+   "segments": [
+    "En el suelo había un par de zapatos de baile."
+   ],
+   "text": "En el suelo había un par de zapatos de baile.",
+   "read": "En el suelo había un par de zapatos de baile."
+  },
+  {
+   "k": 7,
+   "para": 3,
+   "start": 29.045,
+   "end": 32.705,
+   "parts": [
+    [
+     29.045,
+     31.705
+    ],
+    [
+     31.985,
+     32.705
+    ]
+   ],
+   "segments": [
+    "Poco después llegó la profesora,",
+    "Inés."
+   ],
+   "text": "Poco después llegó la profesora, Inés.",
+   "read": "Poco después llegó la profesora, Inés."
+  },
+  {
+   "k": 8,
+   "para": 3,
+   "start": 33.705,
+   "end": 38.235,
+   "parts": [
+    [
+     33.705,
+     38.235
+    ]
+   ],
+   "segments": [
+    "Me prestó aquellos zapatos porque yo llevaba zapatillas de deporte."
+   ],
+   "text": "Me prestó aquellos zapatos porque yo llevaba zapatillas de deporte.",
+   "read": "Me prestó aquellos zapatos porque yo llevaba zapatillas de deporte."
+  },
+  {
+   "k": 9,
+   "para": 3,
+   "start": 39.235,
+   "end": 43.415,
+   "parts": [
+    [
+     39.235,
+     43.415
+    ]
+   ],
+   "segments": [
+    "Luego puso música y nos enseñó un paso muy sencillo."
+   ],
+   "text": "Luego puso música y nos enseñó un paso muy sencillo.",
+   "read": "Luego puso música y nos enseñó un paso muy sencillo."
+  },
+  {
+   "k": 10,
+   "para": 3,
+   "start": 44.415,
+   "end": 47.945,
+   "parts": [
+    [
+     44.415,
+     47.945
+    ]
+   ],
+   "segments": [
+    "Yo me miraba en el espejo y me sentía muy torpe."
+   ],
+   "text": "Yo me miraba en el espejo y me sentía muy torpe.",
+   "read": "Yo me miraba en el espejo y me sentía muy torpe."
+  },
+  {
+   "k": 11,
+   "para": 3,
+   "start": 48.945,
+   "end": 52.615,
+   "parts": [
+    [
+     48.945,
+     52.615
+    ]
+   ],
+   "segments": [
+    "Al final de la clase ya bailaba sin mirar al suelo."
+   ],
+   "text": "Al final de la clase ya bailaba sin mirar al suelo.",
+   "read": "Al final de la clase ya bailaba sin mirar al suelo."
+  },
+  {
+   "k": 12,
+   "para": 3,
+   "start": 53.615,
+   "end": 57.422,
+   "parts": [
+    [
+     53.615,
+     57.422
+    ]
+   ],
+   "segments": [
+    "Ahora voy cada jueves y ya no me siento tan torpe."
+   ],
+   "text": "Ahora voy cada jueves y ya no me siento tan torpe.",
+   "read": "Ahora voy cada jueves y ya no me siento tan torpe."
+  }
+ ]
+}

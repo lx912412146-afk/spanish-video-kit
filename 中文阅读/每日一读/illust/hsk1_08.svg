@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 400 260" width="400" height="260">
+  <!-- 原创插图：门边墙上的一周日历——星期一画圈，周一周二是书，周日是太阳和树；门口的书包和运动鞋（水彩风格，纯 SVG 手绘，无外部素材） -->
+  <defs>
+    <filter id="wc" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="7" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="3.2" xChannelSelector="R" yChannelSelector="G" result="d"/>
+      <feGaussianBlur in="d" stdDeviation="0.35"/>
+    </filter>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="5"/></filter>
+    <filter id="soft2" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="2"/></filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3" result="g"/>
+      <feColorMatrix in="g" type="matrix" values="0 0 0 0 0.45  0 0 0 0 0.38  0 0 0 0 0.3  0 0 0 0.09 0"/>
+    </filter>
+    <filter id="edge" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="5"/></filter>
+    <mask id="fade" maskUnits="userSpaceOnUse" x="0" y="0" width="400" height="260">
+      <rect x="7" y="7" width="386" height="246" rx="4" fill="#fff" filter="url(#edge)"/>
+    </mask>
+    <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbf3e6"/><stop offset="0.6" stop-color="#f8e9d6"/><stop offset="1" stop-color="#f4dfc8"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ead2b4"/><stop offset="1" stop-color="#e2c4a2"/>
+    </linearGradient>
+    <linearGradient id="door" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c79a70"/><stop offset="0.5" stop-color="#d6ad84"/><stop offset="1" stop-color="#c2946a"/>
+    </linearGradient>
+    <linearGradient id="bag" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#d4835c"/><stop offset="0.45" stop-color="#e59b74"/><stop offset="1" stop-color="#c8734d"/>
+    </linearGradient>
+    <linearGradient id="cab" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d9b48a"/><stop offset="1" stop-color="#c49a70"/>
+    </linearGradient>
+    <linearGradient id="pot" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#d4835c"/><stop offset="0.45" stop-color="#e59b74"/><stop offset="1" stop-color="#c8734d"/>
+    </linearGradient>
+    <path id="leaf" d="M0,0 C4,-5.5 12,-5.5 16,0 C12,5.5 4,5.5 0,0 Z"/>
+    <g id="bk">
+      <path d="M-7,-5 C-4,-6.5 -1.5,-6 0,-4.5 C1.5,-6 4,-6.5 7,-5 L7,5 C4,3.6 1.5,4 0,5.5 C-1.5,4 -4,3.6 -7,5 Z" fill="#8fb08a"/>
+      <path d="M-6,-4.3 C-3.6,-5.4 -1.5,-5 -0.5,-3.8 L-0.5,4.2 C-1.8,3.1 -3.8,2.8 -6,3.8 Z" fill="#fffaf1"/>
+      <path d="M6,-4.3 C3.6,-5.4 1.5,-5 0.5,-3.8 L0.5,4.2 C1.8,3.1 3.8,2.8 6,3.8 Z" fill="#fffaf1"/>
+    </g>
+    <g id="shoe">
+      <path d="M-12,3 C-12,-2 -9,-5 -5,-5 L-1,-5 C1,-2 5,-1 10,0 C13,0.6 14,2.4 14,4 L14,5 L-12,5 Z" fill="#f4efe6"/>
+      <path d="M-12,5 L14,5 L14,7 C14,7.6 13.5,8 13,8 L-11,8 C-11.6,8 -12,7.6 -12,7 Z" fill="#86a9bc"/>
+      <path d="M-5,-5 L-1,-5 C1,-2 5,-1 8,-0.5 L6,2 C2,1 -2,0 -5,-2 Z" fill="#a9c3d1"/>
+      <g stroke="#86a9bc" stroke-width="0.7"><line x1="-2" y1="-3" x2="1" y2="-1.5"/><line x1="0" y1="-1" x2="3" y2="0.3"/></g>
+    </g>
+  </defs>
+
+  <g mask="url(#fade)">
+    <!-- 墙面和地板 -->
+    <rect width="400" height="260" fill="url(#wall)"/>
+    <rect x="0" y="204" width="400" height="56" fill="url(#floor)"/>
+    <g stroke="#d7b893" stroke-width="0.8" opacity="0.7">
+      <line x1="0" y1="220" x2="400" y2="220"/><line x1="0" y1="238" x2="400" y2="238"/>
+      <line x1="150" y1="204" x2="146" y2="220"/><line x1="270" y1="220" x2="266" y2="238"/><line x1="360" y1="204" x2="357" y2="220"/>
+      <line x1="90" y1="238" x2="86" y2="260"/><line x1="320" y1="238" x2="317" y2="260"/>
+    </g>
+    <rect x="0" y="200" width="400" height="5" fill="#e7cfb0"/>
+
+    <g filter="url(#wc)">
+      <!-- 门 -->
+      <rect x="34" y="58" width="84" height="146" fill="#e4cfb2"/>
+      <rect x="40" y="64" width="72" height="140" fill="url(#door)"/>
+      <g fill="none" stroke="#b78a60" stroke-width="1.4">
+        <rect x="49" y="74" width="54" height="52" rx="2"/><rect x="49" y="136" width="54" height="58" rx="2"/>
+      </g>
+      <g fill="#ddb991" opacity="0.6"><rect x="51" y="76" width="50" height="4"/><rect x="51" y="138" width="50" height="4"/></g>
+      <circle cx="104" cy="134" r="3.2" fill="#e8c27a"/><circle cx="103" cy="133" r="1.1" fill="#fff" opacity="0.6"/>
+
+      <!-- 墙上挂钩和书包 -->
+      <rect x="134" y="80" width="30" height="5" rx="1.5" fill="#c99d74"/>
+      <circle cx="149" cy="88" r="2.4" fill="#a98058"/>
+      <path d="M143,100 C143,84 155,84 155,100" stroke="#b5643f" stroke-width="2.4" fill="none"/>
+      <rect x="132" y="96" width="34" height="46" rx="8" fill="url(#bag)"/>
+      <path d="M132,108 C140,102 158,102 166,108 L166,114 C158,108 140,108 132,114 Z" fill="#c8734d"/>
+      <rect x="137" y="120" width="24" height="17" rx="4" fill="#e9a882"/>
+      <line x1="140" y1="124" x2="158" y2="124" stroke="#c8734d" stroke-width="0.9"/>
+      <rect x="146" y="114" width="6" height="4" rx="1" fill="#f3d08a"/>
+
+      <!-- 挂历：七格一周，不写数字 -->
+      <line x1="284" y1="46" x2="246" y2="60" stroke="#a98058" stroke-width="1"/>
+      <line x1="284" y1="46" x2="322" y2="60" stroke="#a98058" stroke-width="1"/>
+      <circle cx="284" cy="46" r="2" fill="#a98058"/>
+      <rect x="196" y="58" width="176" height="90" rx="2" fill="#fffaf2"/>
+      <rect x="196" y="58" width="176" height="90" rx="2" fill="none" stroke="#e8d8c2" stroke-width="1"/>
+      <rect x="196" y="58" width="176" height="15" rx="2" fill="#e59b8a"/>
+      <g fill="#c9b79c">
+        <rect x="214" y="54" width="2.4" height="8" rx="1"/><rect x="234" y="54" width="2.4" height="8" rx="1"/><rect x="254" y="54" width="2.4" height="8" rx="1"/>
+        <rect x="312" y="54" width="2.4" height="8" rx="1"/><rect x="332" y="54" width="2.4" height="8" rx="1"/><rect x="352" y="54" width="2.4" height="8" rx="1"/>
+      </g>
+      <!-- 星期栏：工作日浅绿，周末浅红 -->
+      <g><rect x="203" y="80" width="20" height="7" rx="1.5" fill="#cfe0bd"/><rect x="226" y="80" width="20" height="7" rx="1.5" fill="#cfe0bd"/><rect x="249" y="80" width="20" height="7" rx="1.5" fill="#cfe0bd"/><rect x="272" y="80" width="20" height="7" rx="1.5" fill="#cfe0bd"/><rect x="295" y="80" width="20" height="7" rx="1.5" fill="#cfe0bd"/><rect x="318" y="80" width="20" height="7" rx="1.5" fill="#f2c4b5"/><rect x="341" y="80" width="20" height="7" rx="1.5" fill="#f2c4b5"/></g>
+      <g fill="none" stroke="#e8d8c2" stroke-width="0.9"><rect x="203" y="91" width="20" height="50"/><rect x="226" y="91" width="20" height="50"/><rect x="249" y="91" width="20" height="50"/><rect x="272" y="91" width="20" height="50"/><rect x="295" y="91" width="20" height="50"/></g>
+      <rect x="318" y="91" width="20" height="50" fill="#fdf0ea" stroke="#efd4c8" stroke-width="0.9"/>
+      <rect x="341" y="91" width="20" height="50" fill="#fdf0ea" stroke="#efd4c8" stroke-width="0.9"/>
+      <!-- 星期一、星期二：去学校学中文（书） -->
+      <use href="#bk" transform="translate(213,114) scale(1.25)"/>
+      <use href="#bk" transform="translate(236,114) scale(1.25)"/>
+      <!-- 星期天：和朋友出去（太阳和树） -->
+      <circle cx="351" cy="102" r="7" fill="#f3c86a" opacity="0.3"/>
+      <circle cx="351" cy="102" r="4.4" fill="#f3c86a"/>
+      <rect x="349.6" y="120" width="2.8" height="11" fill="#a98058"/>
+      <circle cx="351" cy="117" r="6.6" fill="#8fc177"/><circle cx="347.5" cy="120" r="4" fill="#7fb466"/><circle cx="354.5" cy="119.5" r="3.6" fill="#9fcd86"/>
+      <path d="M343,132 C348,129.5 354,129.5 359,132" stroke="#9fc98a" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+      <!-- 今天：星期一画了红圈 -->
+      <ellipse cx="213" cy="115" rx="12.5" ry="24" fill="none" stroke="#d4705a" stroke-width="1.8" transform="rotate(-3 213 115)"/>
+
+      <!-- 阴影 -->
+      <g filter="url(#soft2)" fill="#8a6a4a" opacity="0.2">
+        <ellipse cx="290" cy="206" rx="80" ry="4"/><ellipse cx="76" cy="226" rx="36" ry="3.5"/><ellipse cx="174" cy="206" rx="14" ry="2.5"/>
+      </g>
+
+      <!-- 矮柜和桌上的书 -->
+      <rect x="216" y="172" width="148" height="32" rx="2" fill="url(#cab)"/>
+      <rect x="212" y="168" width="156" height="6" rx="1.5" fill="#dfbc94"/>
+      <g fill="none" stroke="#b78a60" stroke-width="1.1"><rect x="222" y="178" width="66" height="20" rx="1.5"/><rect x="292" y="178" width="66" height="20" rx="1.5"/></g>
+      <g fill="#a98058"><circle cx="255" cy="188" r="1.8"/><circle cx="325" cy="188" r="1.8"/></g>
+      <rect x="226" y="160" width="40" height="8" rx="1.5" fill="#86a9bc"/><rect x="228" y="162" width="38" height="4" fill="#fbf4e6"/>
+      <rect x="229" y="152" width="36" height="8" rx="1.5" fill="#d4835c"/><rect x="231" y="154" width="34" height="4" fill="#fbf4e6"/>
+      <g stroke-linecap="round">
+        <line x1="337" y1="154" x2="333" y2="140" stroke="#e8b85e" stroke-width="2.6"/>
+        <line x1="341" y1="154" x2="342" y2="138" stroke="#86a9bc" stroke-width="2.6"/>
+        <line x1="345" y1="154" x2="350" y2="141" stroke="#df857a" stroke-width="2.6"/>
+      </g>
+      <rect x="332" y="150" width="18" height="18" rx="2.5" fill="#a9c3d1"/>
+      <rect x="332" y="150" width="18" height="2.6" rx="1" fill="#c7dce4"/>
+
+      <!-- 门口的地垫和运动鞋 -->
+      <rect x="36" y="212" width="82" height="20" rx="4" fill="#cfe0bd"/>
+      <rect x="40" y="215" width="74" height="14" rx="2.5" fill="none" stroke="#b6cda2" stroke-width="1"/>
+      <use href="#shoe" transform="translate(64,219) scale(1.05)"/>
+      <use href="#shoe" transform="translate(88,223) scale(1.05)"/>
+
+      <!-- 门边的高盆栽 -->
+      <g stroke="#6f9f55" stroke-width="1.3" fill="none">
+        <path d="M176,182 C174,166 168,154 162,146"/><path d="M176,182 C178,164 182,152 188,144"/><path d="M176,182 C176,168 176,158 176,148"/>
+      </g>
+      <g fill="#79b062">
+        <use href="#leaf" transform="translate(162,148) rotate(-120) scale(1)"/><use href="#leaf" transform="translate(187,146) rotate(-60) scale(1)"/>
+        <use href="#leaf" transform="translate(176,150) rotate(-95) scale(1)"/><use href="#leaf" transform="translate(169,164) rotate(-150) scale(0.9)"/>
+        <use href="#leaf" transform="translate(182,162) rotate(-30) scale(0.9)"/>
+      </g>
+      <path d="M164,180 L188,180 L185,204 L167,204 Z" fill="url(#pot)"/>
+      <rect x="162" y="177" width="28" height="5" rx="1.5" fill="#e09a70"/>
+    </g>
+
+    <!-- 纸纹 -->
+    <rect width="400" height="260" filter="url(#grain)"/>
+  </g>
+</svg>

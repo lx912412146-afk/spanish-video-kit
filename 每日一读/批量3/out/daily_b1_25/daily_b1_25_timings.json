@@ -1,0 +1,275 @@
+{
+ "voice": "qwen3_M1F5_25",
+ "file": "daily_b1_25.mp3",
+ "duration": 60.57,
+ "sentence_pause": 1.0,
+ "loudness": {
+  "integrated_lufs": -16.39,
+  "sentence_max_dev_lu": 0.35,
+  "short_term_std_lu": 0.97,
+  "short_term_std_full_lu": 1.0,
+  "peak_dbfs": -1.67,
+  "buzz_hz": 13500.0,
+  "buzz_db": 6.0,
+  "comb_db": -0.27
+ },
+ "voice_cfg": {
+  "label": "Qwen3-TTS 1.7B（克隆合成音色 Supertonic 3 M1+F5 0.25：更细、稍高的西语男声；真人感最强，2026-10-15 自然度机测 4.26，Supertonic 约 3.4）。2026-11-10 分级阅读第二批（原速）：加 safe_short_term 0.97 和 leveler_ladder，短时响度波动超过安全线时只对这一篇依次加强慢速电平再试（同 qwen3_M1F5_25_slow；默认一档 1.0 秒 ±4 dB 不变，已通过的篇目结果不变）。2026-11-24 每日一读第二批：leveler_ladder 末尾也加 0.4 秒 ±10 dB、0.3 秒 ±12 dB 两档（同 qwen3_M1F5_25_slow；B1-16 在句间 0.8 秒、前四档的短时响度波动是 1.11—1.00 LU）；只有前面各档都不过才会用到，已通过的篇目结果不变",
+  "engine": "worker",
+  "python": "self",
+  "script": "qwen3tts.py",
+  "mode": "clone",
+  "model_dir": "西班牙语/models/qwen3-base",
+  "language": "spanish",
+  "seed": 1234,
+  "num_threads": 4,
+  "dtype": "float32",
+  "ref_audio": "西班牙语/配音选型/参考音色/M1F5_25.wav",
+  "lead_in": 0.5,
+  "sentence_pause": 1.0,
+  "tail": 1.2,
+  "clause_pause": 0.28,
+  "lufs": -16.0,
+  "kbps": 128,
+  "debuzz": [],
+  "safe_short_term": 0.97,
+  "leveler_ladder": [
+   [
+    0.75,
+    6.0
+   ],
+   [
+    0.75,
+    8.0
+   ],
+   [
+    0.5,
+    8.0
+   ],
+   [
+    0.4,
+    10.0
+   ],
+   [
+    0.3,
+    12.0
+   ]
+  ],
+  "leveler_win": 0.75,
+  "leveler_rng": 6.0
+ },
+ "sentences": [
+  {
+   "k": 1,
+   "para": 1,
+   "start": 0.5,
+   "end": 2.16,
+   "parts": [
+    [
+     0.5,
+     2.16
+    ]
+   ],
+   "segments": [
+    "Los festivales de verano."
+   ],
+   "text": "Los festivales de verano.",
+   "read": "Los festivales de verano."
+  },
+  {
+   "k": 2,
+   "para": 2,
+   "start": 3.16,
+   "end": 7.89,
+   "parts": [
+    [
+     3.16,
+     7.89
+    ]
+   ],
+   "segments": [
+    "Mi festival de música favorito es uno pequeño que se celebra cada verano cerca de mi pueblo."
+   ],
+   "text": "Mi festival de música favorito es uno pequeño que se celebra cada verano cerca de mi pueblo.",
+   "read": "Mi festival de música favorito es uno pequeño que se celebra cada verano cerca de mi pueblo."
+  },
+  {
+   "k": 3,
+   "para": 2,
+   "start": 8.89,
+   "end": 13.42,
+   "parts": [
+    [
+     8.89,
+     13.42
+    ]
+   ],
+   "segments": [
+    "El año pasado fui con mi amigo Raúl y pasamos allí todo el fin de semana."
+   ],
+   "text": "El año pasado fui con mi amigo Raúl y pasamos allí todo el fin de semana.",
+   "read": "El año pasado fui con mi amigo Raúl y pasamos allí todo el fin de semana."
+  },
+  {
+   "k": 4,
+   "para": 2,
+   "start": 14.42,
+   "end": 19.55,
+   "parts": [
+    [
+     14.42,
+     17.89
+    ],
+    [
+     18.17,
+     19.55
+    ]
+   ],
+   "segments": [
+    "Dormíamos en una de las tiendas de campaña que había al fondo del prado,",
+    "lejos de la música."
+   ],
+   "text": "Dormíamos en una de las tiendas de campaña que había al fondo del prado, lejos de la música.",
+   "read": "Dormíamos en una de las tiendas de campaña que había al fondo del prado, lejos de la música."
+  },
+  {
+   "k": 5,
+   "para": 2,
+   "start": 20.55,
+   "end": 25.77,
+   "parts": [
+    [
+     20.55,
+     23.94
+    ],
+    [
+     24.22,
+     25.77
+    ]
+   ],
+   "segments": [
+    "Al atardecer se encendían las luces de colores del escenario,",
+    "montado sobre la hierba."
+   ],
+   "text": "Al atardecer se encendían las luces de colores del escenario, montado sobre la hierba.",
+   "read": "Al atardecer se encendían las luces de colores del escenario, montado sobre la hierba."
+  },
+  {
+   "k": 6,
+   "para": 2,
+   "start": 26.77,
+   "end": 31.29,
+   "parts": [
+    [
+     26.77,
+     31.29
+    ]
+   ],
+   "segments": [
+    "Sobre nuestras cabezas colgaban largas hileras de bombillas que daban una luz cálida."
+   ],
+   "text": "Sobre nuestras cabezas colgaban largas hileras de bombillas que daban una luz cálida.",
+   "read": "Sobre nuestras cabezas colgaban largas hileras de bombillas que daban una luz cálida."
+  },
+  {
+   "k": 7,
+   "para": 3,
+   "start": 32.29,
+   "end": 36.42,
+   "parts": [
+    [
+     32.29,
+     36.42
+    ]
+   ],
+   "segments": [
+    "Lo que más me gustó fue escuchar a grupos desconocidos mientras se ponía el sol."
+   ],
+   "text": "Lo que más me gustó fue escuchar a grupos desconocidos mientras se ponía el sol.",
+   "read": "Lo que más me gustó fue escuchar a grupos desconocidos mientras se ponía el sol."
+  },
+  {
+   "k": 8,
+   "para": 3,
+   "start": 37.42,
+   "end": 41.86,
+   "parts": [
+    [
+     37.42,
+     41.86
+    ]
+   ],
+   "segments": [
+    "Además, bailé hasta muy tarde y volví a la tienda cansado pero feliz."
+   ],
+   "text": "Además, bailé hasta muy tarde y volví a la tienda cansado pero feliz.",
+   "read": "Además, bailé hasta muy tarde y volví a la tienda cansado pero feliz."
+  },
+  {
+   "k": 9,
+   "para": 3,
+   "start": 42.86,
+   "end": 48.39,
+   "parts": [
+    [
+     42.86,
+     44.74
+    ],
+    [
+     45.02,
+     48.39
+    ]
+   ],
+   "segments": [
+    "Si piensas ir a un festival,",
+    "es importante que lleves agua, gorra y crema solar."
+   ],
+   "text": "Si piensas ir a un festival, es importante que lleves agua, gorra y crema solar.",
+   "read": "Si piensas ir a un festival, es importante que lleves agua, gorra y crema solar."
+  },
+  {
+   "k": 10,
+   "para": 3,
+   "start": 49.39,
+   "end": 53.38,
+   "parts": [
+    [
+     49.39,
+     51.25
+    ],
+    [
+     51.53,
+     53.38
+    ]
+   ],
+   "segments": [
+    "Aunque de día haga mucho calor,",
+    "por la noche refresca bastante."
+   ],
+   "text": "Aunque de día haga mucho calor, por la noche refresca bastante.",
+   "read": "Aunque de día haga mucho calor, por la noche refresca bastante."
+  },
+  {
+   "k": 11,
+   "para": 3,
+   "start": 54.38,
+   "end": 59.37,
+   "parts": [
+    [
+     54.38,
+     56.68
+    ],
+    [
+     56.96,
+     59.37
+    ]
+   ],
+   "segments": [
+    "El próximo verano me encantaría volver,",
+    "y ya estoy contando los días que faltan."
+   ],
+   "text": "El próximo verano me encantaría volver, y ya estoy contando los días que faltan.",
+   "read": "El próximo verano me encantaría volver, y ya estoy contando los días que faltan."
+  }
+ ]
+}

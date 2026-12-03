@@ -1,0 +1,265 @@
+{
+ "voice": "qwen3_M1F5_25_slow",
+ "file": "daily_a2_27.mp3",
+ "duration": 59.464,
+ "sentence_pause": 1.0,
+ "loudness": {
+  "integrated_lufs": -16.49,
+  "sentence_max_dev_lu": 0.26,
+  "short_term_std_lu": 0.96,
+  "short_term_std_full_lu": 0.96,
+  "peak_dbfs": -1.58,
+  "buzz_hz": 13500.0,
+  "buzz_db": 4.7,
+  "comb_db": 0.13
+ },
+ "voice_cfg": {
+  "label": "Qwen3-TTS 1.7B 克隆音色 M1F5_25，0.8 倍速、音高 +1 半音（2026-10-18 用户要求：语速慢到 0.8 倍、声音稍微高一些；合成后用 soxr 重采样 + ffmpeg atempo 处理，原始合成和 qwen3_M1F5_25 共用缓存；逗号停顿保持 0.28 秒、慢速电平改为 0.75 秒窗 ±6 dB：放慢后短时响度波动在 es02 上从 1.06 降到 0.95 LU（上限 1.0））。2026-11-10 分级阅读第二批：leveler_ladder 末尾加 0.4 秒 ±10 dB、0.3 秒 ±12 dB 两档（a2_18 加了一句以后，前三档的短时响度波动是 1.01–1.06 LU，0.4 秒 ±10 dB 降到 0.96 LU）；只有前面各档都不过才会用到，已通过的篇目结果不变",
+  "engine": "worker",
+  "python": "self",
+  "script": "qwen3tts.py",
+  "mode": "clone",
+  "model_dir": "西班牙语/models/qwen3-base",
+  "language": "spanish",
+  "seed": 1234,
+  "num_threads": 4,
+  "dtype": "float32",
+  "ref_audio": "西班牙语/配音选型/参考音色/M1F5_25.wav",
+  "lead_in": 0.5,
+  "sentence_pause": 1.0,
+  "tail": 1.2,
+  "clause_pause": 0.28,
+  "lufs": -16.0,
+  "kbps": 128,
+  "debuzz": [],
+  "tempo": 0.8,
+  "pitch_cents": 100,
+  "leveler_win": 0.5,
+  "leveler_rng": 8.0,
+  "safe_short_term": 0.97,
+  "leveler_ladder": [
+   [
+    0.75,
+    8.0
+   ],
+   [
+    0.5,
+    8.0
+   ],
+   [
+    0.4,
+    10.0
+   ],
+   [
+    0.3,
+    12.0
+   ]
+  ]
+ },
+ "sentences": [
+  {
+   "k": 1,
+   "para": 1,
+   "start": 0.5,
+   "end": 2.239,
+   "parts": [
+    [
+     0.5,
+     2.239
+    ]
+   ],
+   "segments": [
+    "Un viaje en autocaravana."
+   ],
+   "text": "Un viaje en autocaravana.",
+   "read": "Un viaje en autocaravana."
+  },
+  {
+   "k": 2,
+   "para": 2,
+   "start": 3.239,
+   "end": 7.759,
+   "parts": [
+    [
+     3.239,
+     7.759
+    ]
+   ],
+   "segments": [
+    "En agosto mi hermano Jorge y yo alquilamos una autocaravana."
+   ],
+   "text": "En agosto mi hermano Jorge y yo alquilamos una autocaravana.",
+   "read": "En agosto mi hermano Jorge y yo alquilamos una autocaravana."
+  },
+  {
+   "k": 3,
+   "para": 2,
+   "start": 8.759,
+   "end": 14.319,
+   "parts": [
+    [
+     8.759,
+     14.319
+    ]
+   ],
+   "segments": [
+    "Era blanca y por dentro tenía una cocina, dos camas y un baño pequeño."
+   ],
+   "text": "Era blanca y por dentro tenía una cocina, dos camas y un baño pequeño.",
+   "read": "Era blanca y por dentro tenía una cocina, dos camas y un baño pequeño."
+  },
+  {
+   "k": 4,
+   "para": 2,
+   "start": 15.319,
+   "end": 18.719,
+   "parts": [
+    [
+     15.319,
+     18.719
+    ]
+   ],
+   "segments": [
+    "Durante una semana recorrimos el norte del país."
+   ],
+   "text": "Durante una semana recorrimos el norte del país.",
+   "read": "Durante una semana recorrimos el norte del país."
+  },
+  {
+   "k": 5,
+   "para": 2,
+   "start": 19.719,
+   "end": 23.579,
+   "parts": [
+    [
+     19.719,
+     23.579
+    ]
+   ],
+   "segments": [
+    "Cada noche dormíamos en un lugar diferente y tranquilo."
+   ],
+   "text": "Cada noche dormíamos en un lugar diferente y tranquilo.",
+   "read": "Cada noche dormíamos en un lugar diferente y tranquilo."
+  },
+  {
+   "k": 6,
+   "para": 2,
+   "start": 24.579,
+   "end": 28.519,
+   "parts": [
+    [
+     24.579,
+     28.519
+    ]
+   ],
+   "segments": [
+    "El sitio más bonito fue un lago con montañas al fondo."
+   ],
+   "text": "El sitio más bonito fue un lago con montañas al fondo.",
+   "read": "El sitio más bonito fue un lago con montañas al fondo."
+  },
+  {
+   "k": 7,
+   "para": 3,
+   "start": 29.519,
+   "end": 32.649,
+   "parts": [
+    [
+     29.519,
+     32.649
+    ]
+   ],
+   "segments": [
+    "Aparcamos la autocaravana muy cerca del agua."
+   ],
+   "text": "Aparcamos la autocaravana muy cerca del agua.",
+   "read": "Aparcamos la autocaravana muy cerca del agua."
+  },
+  {
+   "k": 8,
+   "para": 3,
+   "start": 33.649,
+   "end": 38.346,
+   "parts": [
+    [
+     33.649,
+     38.346
+    ]
+   ],
+   "segments": [
+    "Luego sacamos una mesa pequeña y una silla plegable para cada uno."
+   ],
+   "text": "Luego sacamos una mesa pequeña y una silla plegable para cada uno.",
+   "read": "Luego sacamos una mesa pequeña y una silla plegable para cada uno."
+  },
+  {
+   "k": 9,
+   "para": 3,
+   "start": 39.346,
+   "end": 42.646,
+   "parts": [
+    [
+     39.346,
+     42.646
+    ]
+   ],
+   "segments": [
+    "Jorge preparó la cena mientras yo miraba el lago."
+   ],
+   "text": "Jorge preparó la cena mientras yo miraba el lago.",
+   "read": "Jorge preparó la cena mientras yo miraba el lago."
+  },
+  {
+   "k": 10,
+   "para": 3,
+   "start": 43.646,
+   "end": 47.23,
+   "parts": [
+    [
+     43.646,
+     47.23
+    ]
+   ],
+   "segments": [
+    "El agua estaba tan quieta que parecía un espejo."
+   ],
+   "text": "El agua estaba tan quieta que parecía un espejo.",
+   "read": "El agua estaba tan quieta que parecía un espejo."
+  },
+  {
+   "k": 11,
+   "para": 3,
+   "start": 48.23,
+   "end": 53.545,
+   "parts": [
+    [
+     48.23,
+     53.545
+    ]
+   ],
+   "segments": [
+    "Cenamos fuera hasta que el sol se escondió detrás de la montaña más alta."
+   ],
+   "text": "Cenamos fuera hasta que el sol se escondió detrás de la montaña más alta.",
+   "read": "Cenamos fuera hasta que el sol se escondió detrás de la montaña más alta."
+  },
+  {
+   "k": 12,
+   "para": 3,
+   "start": 54.545,
+   "end": 58.264,
+   "parts": [
+    [
+     54.545,
+     58.264
+    ]
+   ],
+   "segments": [
+    "Nunca he dormido tan bien como aquella noche junto al lago."
+   ],
+   "text": "Nunca he dormido tan bien como aquella noche junto al lago.",
+   "read": "Nunca he dormido tan bien como aquella noche junto al lago."
+  }
+ ]
+}

@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 400 260" width="400" height="260">
+  <!-- 原创插图：服装店里的衣架、白上衣和黑连衣裙（水彩风格，纯 SVG 手绘，无外部素材） -->
+  <defs>
+    <filter id="wc" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="7" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="3.2" xChannelSelector="R" yChannelSelector="G" result="d"/>
+      <feGaussianBlur in="d" stdDeviation="0.35"/>
+    </filter>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="5"/></filter>
+    <filter id="soft2" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="2"/></filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3" result="g"/>
+      <feColorMatrix in="g" type="matrix" values="0 0 0 0 0.45  0 0 0 0 0.38  0 0 0 0 0.3  0 0 0 0.09 0"/>
+    </filter>
+    <filter id="edge" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="5"/></filter>
+    <mask id="fade" maskUnits="userSpaceOnUse" x="0" y="0" width="400" height="260">
+      <rect x="7" y="7" width="386" height="246" rx="4" fill="#fff" filter="url(#edge)"/>
+    </mask>
+    <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbf3e6"/><stop offset="0.6" stop-color="#f7e8d4"/><stop offset="1" stop-color="#f2ddc4"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c9d6d4"/><stop offset="1" stop-color="#b9cac8"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e9cfad"/><stop offset="1" stop-color="#dfc09b"/>
+    </linearGradient>
+    <linearGradient id="white" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ebe6dc"/><stop offset="0.45" stop-color="#fffdf8"/><stop offset="1" stop-color="#e4ddd0"/>
+    </linearGradient>
+    <linearGradient id="black" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4a4038"/><stop offset="0.45" stop-color="#5e5653"/><stop offset="1" stop-color="#4a4240"/>
+    </linearGradient>
+    <path id="leaf" d="M0,0 C4,-5.5 12,-5.5 16,0 C12,5.5 4,5.5 0,0 Z"/>
+    <g id="hanger" fill="none" stroke="#a98058" stroke-width="1.3" stroke-linecap="round">
+      <path d="M0,0 C3,0 3.5,-4.5 0.5,-5"/><path d="M-13,7 L0,0 L13,7"/>
+    </g>
+    <path id="shirt" d="M-14,6 L-6,3 C-3,6.5 3,6.5 6,3 L14,6 L21,22 L14,25 L12.5,17 L13,56 L-13,56 L-12.5,17 L-14,25 L-21,22 Z"/>
+    <path id="dress" d="M-11,6 L-5,3 C-2,6.5 2,6.5 5,3 L11,6 L10,24 C13,42 17,62 20,76 L-20,76 C-17,62 -13,42 -10,24 Z"/>
+    <path id="coat" d="M-14,6 L-6,3 C-3,6.5 3,6.5 6,3 L14,6 L19,20 L20,62 L14,62 L13,22 L14,70 L-14,70 L-13,22 L-14,62 L-20,62 L-19,20 Z"/>
+  </defs>
+
+  <g mask="url(#fade)">
+    <!-- 墙面和地板 -->
+    <rect width="400" height="260" fill="url(#wall)"/>
+    <rect x="0" y="208" width="400" height="52" fill="url(#floor)"/>
+    <g stroke="#d5b48d" stroke-width="0.8" opacity="0.6"><line x1="0" y1="226" x2="400" y2="226"/><line x1="0" y1="244" x2="400" y2="244"/><line x1="96" y1="208" x2="93" y2="226"/><line x1="290" y1="208" x2="287" y2="226"/><line x1="200" y1="226" x2="198" y2="244"/></g>
+    <rect x="0" y="204" width="400" height="5" fill="#ead4b6"/>
+
+    <g filter="url(#wc)">
+      <!-- 右边的浅色墙板 -->
+      <rect x="270" y="56" width="126" height="148" rx="2" fill="url(#panel)"/>
+      <rect x="270" y="56" width="126" height="4" fill="#b2c4c2"/>
+
+      <!-- 左边架子上叠好的衣服 -->
+      <g fill="#d9b48a"><rect x="16" y="98" width="88" height="5" rx="1.5"/><rect x="16" y="140" width="88" height="5" rx="1.5"/><rect x="16" y="182" width="88" height="5" rx="1.5"/></g>
+      <g fill="#c19870"><path d="M24,103 L28,110 M96,103 L92,110 M24,145 L28,152 M96,145 L92,152 M24,187 L28,194 M96,187 L92,194" stroke="#c19870" stroke-width="2"/></g>
+      <g>
+        <rect x="22" y="90" width="30" height="8" rx="2" fill="#9cb8cf"/><rect x="23" y="83" width="28" height="7" rx="2" fill="#b3cadb"/><rect x="24" y="77" width="26" height="6" rx="2" fill="#9cb8cf"/>
+        <rect x="60" y="90" width="32" height="8" rx="2" fill="#efc77a"/><rect x="61" y="83" width="30" height="7" rx="2" fill="#f4d697"/>
+        <rect x="22" y="132" width="30" height="8" rx="2" fill="#dd9a78"/><rect x="23" y="125" width="28" height="7" rx="2" fill="#e8b094"/><rect x="24" y="119" width="26" height="6" rx="2" fill="#dd9a78"/>
+        <rect x="60" y="132" width="32" height="8" rx="2" fill="#a9c4a6"/><rect x="61" y="125" width="30" height="7" rx="2" fill="#bfd4bb"/><rect x="62" y="119" width="28" height="6" rx="2" fill="#a9c4a6"/>
+        <rect x="22" y="174" width="30" height="8" rx="2" fill="#efc3b4"/><rect x="23" y="167" width="28" height="7" rx="2" fill="#f5d4c8"/>
+        <rect x="60" y="174" width="32" height="8" rx="2" fill="#c9b8d6"/><rect x="61" y="167" width="30" height="7" rx="2" fill="#d9cbe2"/><rect x="62" y="161" width="28" height="6" rx="2" fill="#c9b8d6"/>
+      </g>
+      <g stroke="#ffffff" stroke-width="0.8" opacity="0.5"><line x1="25" y1="94" x2="49" y2="94"/><line x1="63" y1="94" x2="89" y2="94"/><line x1="25" y1="136" x2="49" y2="136"/><line x1="63" y1="136" x2="89" y2="136"/><line x1="25" y1="178" x2="49" y2="178"/><line x1="63" y1="178" x2="89" y2="178"/></g>
+
+      <!-- 衣架和挂满的衣服 -->
+      <g stroke="#b08a66" stroke-width="3" stroke-linecap="round"><line x1="122" y1="74" x2="122" y2="206"/><line x1="258" y1="74" x2="258" y2="206"/></g>
+      <line x1="118" y1="74" x2="262" y2="74" stroke="#a98058" stroke-width="3.2" stroke-linecap="round"/>
+      <g stroke="#a98058" stroke-width="3" stroke-linecap="round"><line x1="112" y1="206" x2="132" y2="206"/><line x1="248" y1="206" x2="268" y2="206"/></g>
+      <g transform="translate(140,79)"><use href="#hanger"/><use href="#coat" fill="#a9c4a6"/><path d="M0,5 L0,70" stroke="#93b291" stroke-width="0.9"/></g>
+      <g transform="translate(158,79)"><use href="#hanger"/><use href="#dress" fill="#efc3b4"/></g>
+      <g transform="translate(176,79)"><use href="#hanger"/><use href="#shirt" fill="#9cb8cf"/><path d="M-5,4 L0,10 L5,4" stroke="#87a6bf" stroke-width="0.9" fill="none"/></g>
+      <g transform="translate(194,79)"><use href="#hanger"/><use href="#dress" fill="#efc77a"/><path d="M-10,26 L10,26" stroke="#e3b363" stroke-width="1.2"/></g>
+      <g transform="translate(212,79)"><use href="#hanger"/><use href="#coat" fill="#dd9a78"/><path d="M0,5 L0,70" stroke="#c98463" stroke-width="0.9"/></g>
+      <g transform="translate(230,79)"><use href="#hanger"/><use href="#shirt" fill="#c9b8d6"/></g>
+      <g transform="translate(246,79)"><use href="#hanger"/><use href="#dress" fill="#b8d2c4"/></g>
+      <g fill="#ffffff" opacity="0.18"><rect x="130" y="92" width="4" height="50"/><rect x="186" y="92" width="4" height="40"/><rect x="204" y="92" width="4" height="60"/></g>
+
+      <!-- 墙上单独挂着的白上衣和黑连衣裙 -->
+      <g stroke="#a98058" stroke-width="2.4" stroke-linecap="round"><line x1="282" y1="72" x2="370" y2="72"/></g>
+      <circle cx="282" cy="72" r="2.6" fill="#a98058"/><circle cx="370" cy="72" r="2.6" fill="#a98058"/>
+      <g transform="translate(302,78) scale(1.2)">
+        <use href="#hanger"/>
+        <use href="#shirt" fill="url(#white)"/>
+        <path d="M-6,3 L0,11 L6,3" stroke="#d6cfc2" stroke-width="0.9" fill="none"/>
+        <g fill="#d6cfc2"><circle cx="0" cy="20" r="0.9"/><circle cx="0" cy="30" r="0.9"/><circle cx="0" cy="40" r="0.9"/></g>
+        <path d="M-13,50 L13,50" stroke="#e1dace" stroke-width="0.8"/>
+      </g>
+      <g transform="translate(348,78) scale(1.2)">
+        <use href="#hanger"/>
+        <use href="#dress" fill="url(#black)"/>
+        <path d="M-10,24 C-3,26 3,26 10,24" stroke="#6e6662" stroke-width="1" fill="none"/>
+        <path d="M-4,30 C-6,46 -8,60 -10,74" stroke="#6a6260" stroke-width="0.8" fill="none" opacity="0.8"/>
+      </g>
+
+      <!-- 右下角的绿植 -->
+      <path d="M362,182 L390,182 L386,206 L366,206 Z" fill="#df9a72"/>
+      <rect x="359" y="178" width="34" height="6" rx="2" fill="#e5a881"/>
+      <g fill="#7fb466">
+        <use href="#leaf" transform="translate(376,178) rotate(-100) scale(1.1)"/><use href="#leaf" transform="translate(374,178) rotate(-140) scale(1.05)"/><use href="#leaf" transform="translate(378,178) rotate(-60) scale(1.05)"/><use href="#leaf" transform="translate(372,179) rotate(-170) scale(0.95)"/><use href="#leaf" transform="translate(380,179) rotate(-15) scale(0.95)"/>
+      </g>
+
+      <!-- 店里的一张小圆凳 -->
+      <g stroke="#a97f5a" stroke-width="2.4" stroke-linecap="round"><line x1="174" y1="214" x2="170" y2="230"/><line x1="206" y1="214" x2="210" y2="230"/><line x1="190" y1="216" x2="190" y2="232"/></g>
+      <path d="M168,206 C168,214 212,214 212,206 L212,212 C212,220 168,220 168,212 Z" fill="#c7a7a0"/>
+      <ellipse cx="190" cy="206" rx="22" ry="6" fill="#dcbdb4"/>
+      <ellipse cx="186" cy="204.6" rx="10" ry="2.2" fill="#ead2ca" opacity="0.8"/>
+    </g>
+
+    <!-- 地面阴影 -->
+    <g filter="url(#soft2)" opacity="0.2" fill="#8a6a4a">
+      <ellipse cx="190" cy="207" rx="80" ry="3"/><ellipse cx="190" cy="232" rx="26" ry="3"/><ellipse cx="376" cy="207" rx="18" ry="2.5"/><ellipse cx="60" cy="207" rx="44" ry="2.5"/>
+    </g>
+    <!-- 纸纹 -->
+    <rect width="400" height="260" filter="url(#grain)"/>
+  </g>
+</svg>

@@ -1,0 +1,149 @@
+{
+ "id": "daily_a1_29",
+ "level": "A1",
+ "no": 29,
+ "title_es": "El puerto",
+ "title_zh": "港口",
+ "slogan": "每日一读 积少成多",
+ "voice": "qwen3_M1F5_25_slow",
+ "_说明": "西班牙语每日一读 A1 第 29 篇。原创短文。只用陈述式现在时，有 hay、cuando + 现在时、ayudar a + 原形、de mayor quiero ser。12 句，114 词。特别判断：几条彩色小渔船、木头码头、几只海鸥、岸边的白房子都和选题表画面对应；barca 是小船，释义取“小船”；第 2 句写成 una barca azul, una roja y una verde（审校改：原来的 barcas pequeñas de color azul, rojo y verde 可以理解成每条船都有三种颜色，复数又没有冠词；现在全是单数，正好是插图里的三条船），第 6 句叔叔的红色小船是其中一条；están atadas al muelle 译作“拴在码头上”；muelle 是码头；orilla 是岸边；pueblo 在这里是海边的小镇，释义取“小镇”；tío 没说是父亲的哥哥还是弟弟，按口语译作“叔叔”；pescador 是渔民，pescado 是捕上来的鱼，两个词都列进词汇，方便对比；sale al mar 译作“出海”；de mayor 译作“长大以后”。全篇不写 a mar y a 这类结构；gaviotas、barcas、casas 都放在句中，不落在句末、逗号前或紧挨 y；第 9 句写 Los sábados yo lo ayudo，加主语 yo。第 2 句 una barca azul, una roja y una verde 是列举，azul, 登记为不停顿；第 5 句 orilla, 和第 7 句 temprano, cuando 照常停顿。词汇：puerto 在标题里，排在最前；barca、gaviota 原文是复数 barcas、gaviotas，volar 原文是 vuelan，de mayor 原文是句首的 De mayor。合成后改：第 8 句原为 Al mediodía vuelve al puerto con pescado fresco.，成品核查时 puerto 被识别成 puerco，改成 Al mediodía vuelve con pescado fresco.（去掉 al puerto，意思不变；puerto 在第 2、4 句识别都对），译文“回到港口”改成“回来”，正文 114 词。",
+ "no_pause_commas": {
+  "2": [
+   {
+    "after": "azul,",
+    "why": "列举：una barca azul, una roja y una verde（A, B y C）"
+   }
+  ]
+ },
+ "vocab": [
+  [
+   "puerto",
+   "港口",
+   "puerto"
+  ],
+  [
+   "pueblo",
+   "小镇",
+   "pueblo"
+  ],
+  [
+   "mar",
+   "大海",
+   "mar"
+  ],
+  [
+   "barca",
+   "小船",
+   "barcas"
+  ],
+  [
+   "muelle",
+   "码头",
+   "muelle"
+  ],
+  [
+   "gaviota",
+   "海鸥",
+   "gaviotas"
+  ],
+  [
+   "volar",
+   "飞",
+   "vuelan"
+  ],
+  [
+   "orilla",
+   "岸边",
+   "orilla"
+  ],
+  [
+   "pescador",
+   "渔民",
+   "pescador"
+  ],
+  [
+   "temprano",
+   "早",
+   "temprano"
+  ],
+  [
+   "de noche",
+   "夜里",
+   "de noche"
+  ],
+  [
+   "mediodía",
+   "中午",
+   "mediodía"
+  ],
+  [
+   "pescado",
+   "鱼",
+   "pescado"
+  ],
+  [
+   "olor",
+   "气味",
+   "olor"
+  ],
+  [
+   "de mayor",
+   "长大以后",
+   "De mayor"
+  ]
+ ],
+ "paras": [
+  [
+   {
+    "es": "Mi familia y yo vivimos en un pueblo pequeño al lado del mar.",
+    "zh": "我和家人住在海边的一个小镇上。"
+   },
+   {
+    "es": "En el puerto hay una barca azul, una roja y una verde.",
+    "zh": "港口里停着三条小船，一条蓝色，一条红色，一条绿色。"
+   },
+   {
+    "es": "Las barcas están atadas al muelle de madera.",
+    "zh": "小船都拴在木头码头上。"
+   },
+   {
+    "es": "Unas gaviotas blancas vuelan sobre el puerto.",
+    "zh": "几只白色的海鸥在港口上空飞。"
+   },
+   {
+    "es": "En la orilla, todas las casas son de color blanco.",
+    "zh": "岸边的房子全都是白色的。"
+   }
+  ],
+  [
+   {
+    "es": "Mi tío Miguel es pescador y tiene una barca roja.",
+    "zh": "我叔叔米格尔是渔民，他有一条红色的小船。"
+   },
+   {
+    "es": "Sale al mar muy temprano, cuando todavía es de noche.",
+    "zh": "他很早就出海，那时天还黑着。"
+   },
+   {
+    "es": "Al mediodía vuelve con pescado fresco.",
+    "zh": "中午，他带着新鲜的鱼回来。"
+   },
+   {
+    "es": "Los sábados yo lo ayudo a limpiar la barca.",
+    "zh": "每个星期六，我都帮他清洗小船。"
+   },
+   {
+    "es": "Las gaviotas esperan un poco de pescado y hacen mucho ruido.",
+    "zh": "海鸥们等着分一点鱼吃，叫得很吵。"
+   },
+   {
+    "es": "Me gusta mucho el olor del mar por la mañana.",
+    "zh": "我很喜欢早上大海的气味。"
+   },
+   {
+    "es": "De mayor quiero ser pescador como mi tío.",
+    "zh": "长大以后，我想像叔叔一样当个渔民。"
+   }
+  ]
+ ]
+}

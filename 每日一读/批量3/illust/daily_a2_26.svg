@@ -1,0 +1,176 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 400 260" width="400" height="260">
+  <!-- 原创插图：邻居路易斯家的院子——木栅栏、棕色小狗可可、红色的球、狗窝和旁边的黄花（水彩风格，纯 SVG） -->
+  <defs>
+    <filter id="wc" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="7" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="3.2" xChannelSelector="R" yChannelSelector="G" result="d"/>
+      <feGaussianBlur in="d" stdDeviation="0.35"/>
+    </filter>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="5"/></filter>
+    <filter id="soft2" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="2"/></filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3" result="g"/>
+      <feColorMatrix in="g" type="matrix" values="0 0 0 0 0.45  0 0 0 0 0.38  0 0 0 0 0.3  0 0 0 0.09 0"/>
+    </filter>
+    <filter id="edge" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="5"/></filter>
+    <mask id="fade" maskUnits="userSpaceOnUse" x="0" y="0" width="400" height="260">
+      <rect x="7" y="7" width="386" height="246" rx="4" fill="#fff" filter="url(#edge)"/>
+    </mask>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d4e7ee"/><stop offset="0.6" stop-color="#eaf1ec"/><stop offset="1" stop-color="#f7f1df"/>
+    </linearGradient>
+    <linearGradient id="lawn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c9df9f"/><stop offset="0.5" stop-color="#bcd892"/><stop offset="1" stop-color="#adcd84"/>
+    </linearGradient>
+    <linearGradient id="picket" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#dcb98e"/><stop offset="0.5" stop-color="#e6c79e"/><stop offset="1" stop-color="#cfa77c"/>
+    </linearGradient>
+    <linearGradient id="hwall" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbf4e8"/><stop offset="1" stop-color="#efe0ca"/>
+    </linearGradient>
+    <linearGradient id="kennel" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#e8cba4"/><stop offset="0.5" stop-color="#f0d7b2"/><stop offset="1" stop-color="#dcbb92"/>
+    </linearGradient>
+    <linearGradient id="kroof" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d98a68"/><stop offset="1" stop-color="#c3704f"/>
+    </linearGradient>
+    <linearGradient id="fur" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c08a5e"/><stop offset="1" stop-color="#a7754c"/>
+    </linearGradient>
+    <radialGradient id="ball" cx="0.36" cy="0.32" r="0.7">
+      <stop offset="0" stop-color="#f59a88"/><stop offset="0.55" stop-color="#e2604f"/><stop offset="1" stop-color="#c94a3c"/>
+    </radialGradient>
+    <path id="clump" d="M-22,8 C-29,3 -26,-8 -17,-9 C-17,-18 -6,-22 0,-17 C6,-23 18,-19 17,-10 C26,-9 28,3 21,8 C17,14 6,13 0,12 C-8,14 -17,13 -22,8 Z"/>
+    <path id="bush" d="M-14,4 C-18,-2 -13,-9 -7,-8 C-5,-14 4,-15 6,-9 C12,-11 18,-5 15,2 C16,6 10,8 0,7 C-8,8 -12,7 -14,4 Z"/>
+    <g id="picketS"><path d="M0,0 L0,-50 L5,-56 L10,-50 L10,0 Z" fill="url(#picket)"/><path d="M1.4,-49 L5,-53.6 L5,-2 L1.4,-2 Z" fill="#efd9b8" opacity="0.6"/></g>
+    <g id="yflow">
+      <g fill="#f3cd5e"><ellipse cx="0" cy="-3.2" rx="1.8" ry="3"/><ellipse cx="0" cy="3.2" rx="1.8" ry="3"/><ellipse cx="-3.2" cy="0" rx="3" ry="1.8"/><ellipse cx="3.2" cy="0" rx="3" ry="1.8"/>
+      <ellipse cx="-2.3" cy="-2.3" rx="1.6" ry="2.6" transform="rotate(-45 -2.3 -2.3)"/><ellipse cx="2.3" cy="-2.3" rx="1.6" ry="2.6" transform="rotate(45 2.3 -2.3)"/><ellipse cx="-2.3" cy="2.3" rx="1.6" ry="2.6" transform="rotate(45 -2.3 2.3)"/><ellipse cx="2.3" cy="2.3" rx="1.6" ry="2.6" transform="rotate(-45 2.3 2.3)"/></g>
+      <circle r="1.7" fill="#e09a3e"/>
+    </g>
+  </defs>
+
+  <g mask="url(#fade)">
+    <!-- 天空 -->
+    <rect width="400" height="260" fill="url(#sky)"/>
+    <g filter="url(#wc)">
+      <g filter="url(#soft2)" fill="#ffffff" opacity="0.85">
+        <ellipse cx="236" cy="28" rx="20" ry="5"/><ellipse cx="250" cy="25" rx="11" ry="5"/>
+      </g>
+      <!-- 栅栏那边：我家的房子和树 -->
+      <polygon points="262,92 290,62 404,62 410,92" fill="#e2a283"/>
+      <path d="M260,93 L290,61 L404,61" fill="none" stroke="#c98468" stroke-width="2"/>
+      <rect x="270" y="92" width="134" height="80" fill="url(#hwall)"/>
+      <rect x="296" y="104" width="24" height="26" fill="#cfe0e4"/>
+      <g fill="none" stroke="#f6eee2" stroke-width="1.6"><rect x="296" y="104" width="24" height="26"/><line x1="308" y1="104" x2="308" y2="130"/></g>
+      <rect x="292" y="130" width="32" height="3.6" rx="1" fill="#e2cdb2"/>
+      <rect x="346" y="106" width="26" height="60" rx="1" fill="#9fbcae"/>
+      <g stroke="#8cab9c" stroke-width="0.8" fill="none"><rect x="350" y="112" width="18" height="20"/><rect x="350" y="138" width="18" height="22"/></g>
+      <circle cx="368" cy="138" r="1.2" fill="#ecd79a"/>
+      <path d="M150,170 C152,150 154,128 152,104 L160,104 C160,128 164,150 168,170 Z" fill="#9c785c"/>
+      <g fill="#86b06a">
+        <use href="#clump" transform="translate(140,96) scale(1.05)"/><use href="#clump" transform="translate(170,88) scale(-1.1,1.1)"/><use href="#clump" transform="translate(156,74) scale(0.9)"/><use href="#clump" transform="translate(190,100) scale(0.8)"/><use href="#clump" transform="translate(124,106) scale(-0.8,0.8)"/>
+      </g>
+      <g fill="#9dc382"><use href="#clump" transform="translate(146,90) scale(-0.7)"/><use href="#clump" transform="translate(168,80) scale(0.75)"/></g>
+      <!-- 远处的灌木 -->
+      <g fill="#a7c98c">
+        <use href="#bush" transform="translate(20,160) scale(2)"/><use href="#bush" transform="translate(70,164) scale(1.8)"/><use href="#bush" transform="translate(220,162) scale(2)"/><use href="#bush" transform="translate(262,166) scale(1.6)"/>
+      </g>
+      <rect x="0" y="166" width="400" height="12" fill="#c4db9c"/>
+
+      <!-- 两家院子之间的木栅栏 -->
+      <g fill="#c9a074"><rect x="0" y="134" width="400" height="5" rx="1"/><rect x="0" y="160" width="400" height="5" rx="1"/></g>
+      <g>
+        <use href="#picketS" transform="translate(4,184)"/><use href="#picketS" transform="translate(20,184)"/><use href="#picketS" transform="translate(36,184)"/><use href="#picketS" transform="translate(52,184)"/><use href="#picketS" transform="translate(68,184)"/>
+        <use href="#picketS" transform="translate(84,184)"/><use href="#picketS" transform="translate(100,184)"/><use href="#picketS" transform="translate(116,184)"/><use href="#picketS" transform="translate(132,184)"/><use href="#picketS" transform="translate(148,184)"/>
+        <use href="#picketS" transform="translate(164,184)"/><use href="#picketS" transform="translate(180,184)"/><use href="#picketS" transform="translate(196,184)"/><use href="#picketS" transform="translate(212,184)"/><use href="#picketS" transform="translate(228,184)"/>
+        <use href="#picketS" transform="translate(244,184)"/><use href="#picketS" transform="translate(260,184)"/><use href="#picketS" transform="translate(276,184)"/><use href="#picketS" transform="translate(292,184)"/><use href="#picketS" transform="translate(308,184)"/>
+        <use href="#picketS" transform="translate(324,184)"/><use href="#picketS" transform="translate(340,184)"/><use href="#picketS" transform="translate(356,184)"/><use href="#picketS" transform="translate(372,184)"/><use href="#picketS" transform="translate(388,184)"/>
+      </g>
+
+      <!-- 路易斯家的草地 -->
+      <path d="M0,180 C80,178 200,179 300,180 C340,180 370,179 400,180 L400,260 L0,260 Z" fill="url(#lawn)"/>
+      <rect x="0" y="180" width="400" height="5" fill="#a9c787" opacity="0.5"/>
+
+      <!-- 狗窝 -->
+      <path d="M44,214 L44,166 L114,166 L114,214 Z" fill="url(#kennel)"/>
+      <g stroke="#d2ae84" stroke-width="0.8" opacity="0.8"><line x1="44" y1="178" x2="114" y2="178"/><line x1="44" y1="190" x2="114" y2="190"/><line x1="44" y1="202" x2="114" y2="202"/></g>
+      <path d="M66,214 L66,192 C66,178 92,178 92,192 L92,214 Z" fill="#8f6c52"/>
+      <path d="M68,214 L68,193 C68,182 90,182 90,193 L90,214 Z" fill="#7a5c46"/>
+      <polygon points="34,170 79,132 124,170 116,172 79,141 42,172" fill="url(#kroof)"/>
+      <path d="M34,170 L79,132 L124,170" fill="none" stroke="#b5654a" stroke-width="2" stroke-linejoin="round"/>
+      <polygon points="42,172 79,141 116,172" fill="#f3dfc0"/>
+      <polygon points="42,172 79,141 116,172 114,166 79,146 44,166" fill="#e8cba4"/>
+      <rect x="40" y="212" width="78" height="4" rx="1" fill="#cfa87e"/>
+      <!-- 狗窝旁边的黄花 -->
+      <g stroke="#7aa75e" stroke-width="1.2" fill="none" stroke-linecap="round">
+        <path d="M128,214 C127,204 126,198 124,190"/><path d="M136,214 C137,202 138,194 140,186"/><path d="M144,214 C145,206 148,200 152,194"/><path d="M132,214 C130,208 130,204 132,198"/><path d="M150,214 C152,210 156,206 160,204"/><path d="M122,214 C120,210 118,208 115,206"/>
+      </g>
+      <g fill="#86b56b">
+        <use href="#bush" transform="translate(136,214) scale(1.4,0.9)"/>
+        <ellipse cx="122" cy="206" rx="4" ry="2" transform="rotate(-30 122 206)"/><ellipse cx="146" cy="204" rx="4" ry="2" transform="rotate(30 146 204)"/><ellipse cx="139" cy="198" rx="3.6" ry="1.8" transform="rotate(-50 139 198)"/>
+      </g>
+      <g>
+        <use href="#yflow" transform="translate(124,190) scale(1.2)"/><use href="#yflow" transform="translate(140,186) scale(1.3)"/><use href="#yflow" transform="translate(152,194) scale(1.15)"/><use href="#yflow" transform="translate(132,198) scale(1.1)"/>
+        <use href="#yflow" transform="translate(160,204) scale(1)"/><use href="#yflow" transform="translate(115,206) scale(1)"/><use href="#yflow" transform="translate(146,206) scale(0.9)"/>
+      </g>
+      <!-- 饭碗和水碗 -->
+      <path d="M100,226 L122,226 L119,233 L103,233 Z" fill="#8fb3c8"/><ellipse cx="111" cy="226" rx="11" ry="2.6" fill="#a9c6d6"/><ellipse cx="111" cy="226" rx="8.4" ry="1.8" fill="#d8eef2"/>
+      <path d="M72,228 L94,228 L91,235 L75,235 Z" fill="#e3a284"/><ellipse cx="83" cy="228" rx="11" ry="2.6" fill="#eab79c"/><ellipse cx="83" cy="227.6" rx="8.4" ry="1.8" fill="#b98a62"/>
+      <g fill="#a4764e"><circle cx="80" cy="227" r="1.2"/><circle cx="84" cy="226.6" r="1.2"/><circle cx="87" cy="227.4" r="1.1"/></g>
+
+      <!-- 小狗可可（棕色） -->
+      <g transform="translate(266,206) scale(1.12)">
+        <!-- 远侧的腿 -->
+        <g fill="#946640">
+          <rect x="-10" y="2" width="6.4" height="21" rx="3"/><rect x="19" y="0" width="6.4" height="22" rx="3"/>
+        </g>
+        <!-- 尾巴 -->
+        <path d="M22,-6 C30,-10 33,-20 30,-30" fill="none" stroke="#a7754c" stroke-width="5.4" stroke-linecap="round"/>
+        <path d="M22,-6 C30,-10 33,-20 30,-30" fill="none" stroke="#c08a5e" stroke-width="2.4" stroke-linecap="round" opacity="0.6"/>
+        <g fill="none" stroke="#a48a6a" stroke-width="1" stroke-linecap="round" opacity="0.7"><path d="M36,-34 C39,-30 40,-26 39,-22"/><path d="M40,-38 C44,-32 45,-26 43,-20"/></g>
+        <!-- 身体 -->
+        <path d="M-19,-3 C-17,-11 -6,-12.4 6,-11.6 C16,-11 26,-10 27,-1 C28,7 22,11.4 14,11.4 L-6,11.4 C-14,11.4 -21,6 -19,-3 Z" fill="url(#fur)"/>
+        <path d="M-6,-10 C4,-11 16,-10.6 24,-7" fill="none" stroke="#cf9c6e" stroke-width="1.4" opacity="0.6" stroke-linecap="round"/>
+        <path d="M-16,-4 C-20,2 -18,10 -10,11 C-6,8 -6,0 -10,-6 Z" fill="#e6c49c"/>
+        <!-- 近侧的腿 -->
+        <g fill="#b3805a">
+          <path d="M-16.4,4 L-8.6,4 L-9.4,23 L-15.6,23 Z"/><path d="M12,2 C16,2 21,4 20.6,10 L19.6,23 L13.4,23 L13.6,12 C12,9 11,5 12,2 Z"/>
+        </g>
+        <g fill="#ecd2ae"><ellipse cx="-13.4" cy="23.6" rx="4.6" ry="2.4"/><ellipse cx="15.8" cy="23.6" rx="4.6" ry="2.4"/></g>
+        <!-- 头 -->
+        <path d="M-14,-6 C-18,-12 -20,-16 -22,-20 L-10,-14 Z" fill="#b3805a"/>
+        <circle cx="-22" cy="-20" r="12" fill="url(#fur)"/>
+        <ellipse cx="-32" cy="-14" rx="8.4" ry="6" fill="#e6c49c"/>
+        <ellipse cx="-38.6" cy="-16" rx="2.6" ry="2" fill="#5a4a40"/>
+        <ellipse cx="-39.2" cy="-16.6" rx="0.8" ry="0.5" fill="#fff" opacity="0.6"/>
+        <path d="M-37,-11 C-34,-8.4 -30,-8.4 -27,-10" fill="none" stroke="#8a6a50" stroke-width="0.9" stroke-linecap="round"/>
+        <path d="M-33,-9.6 C-33,-5 -28,-4.6 -28,-9 Z" fill="#ec9a96"/>
+        <circle cx="-26" cy="-23" r="2" fill="#4a4038"/><circle cx="-26.6" cy="-23.6" r="0.6" fill="#fff"/>
+        <path d="M-17,-30 C-11,-30 -8,-22 -10,-12 C-12,-8 -16,-10 -16,-14 C-16,-20 -17,-25 -17,-30 Z" fill="#8c5e3c"/>
+        <path d="M-27,-30 C-24,-33 -20,-33 -17,-31" fill="none" stroke="#c99a6c" stroke-width="1.2" opacity="0.7"/>
+        <!-- 蓝色项圈 -->
+        <path d="M-15,-10 C-12,-14 -10,-10 -9,-6 C-11,-4 -14,-4 -15,-6 Z" fill="#7fa6c6"/>
+        <circle cx="-13.6" cy="-4.4" r="1.6" fill="#e9c87e"/>
+      </g>
+      <!-- 红色的球 -->
+      <circle cx="212" cy="226" r="8" fill="url(#ball)"/>
+      <path d="M205,222 C209,226 215,228 219.6,227" fill="none" stroke="#f6c2b4" stroke-width="1.2" opacity="0.8"/>
+      <ellipse cx="209" cy="222" rx="2.2" ry="1.5" fill="#fff" opacity="0.55"/>
+
+      <!-- 前景的草 -->
+      <g stroke="#93b672" stroke-width="1" stroke-linecap="round" fill="none" opacity="0.85">
+        <path d="M20,242 l2,-8 M24,242 l-1,-7 M28,242 l3,-6 M180,248 l2,-7 M184,248 l-1,-6 M188,248 l3,-6 M330,244 l2,-7 M334,244 l-1,-6 M338,244 l3,-6 M370,226 l2,-6 M374,226 l-1,-5 M260,252 l2,-6 M264,252 l-1,-5 M100,250 l2,-6 M104,250 l-1,-5"/>
+      </g>
+      <g fill="#f8f2e6"><circle cx="26" cy="236" r="1.4"/><circle cx="184" cy="242" r="1.4"/><circle cx="334" cy="238" r="1.4"/><circle cx="102" cy="244" r="1.3"/></g>
+    </g>
+
+    <!-- 地面阴影 -->
+    <g filter="url(#soft2)" opacity="0.22" fill="#5f7a45">
+      <ellipse cx="80" cy="216" rx="44" ry="3.4"/><ellipse cx="268" cy="233" rx="36" ry="3.4"/><ellipse cx="213" cy="235" rx="9" ry="2"/>
+      <ellipse cx="111" cy="234" rx="11" ry="1.6"/><ellipse cx="83" cy="236" rx="11" ry="1.6"/><ellipse cx="140" cy="215" rx="22" ry="2.4"/>
+    </g>
+    <!-- 纸纹 -->
+    <rect width="400" height="260" filter="url(#grain)"/>
+  </g>
+</svg>

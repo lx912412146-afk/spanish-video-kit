@@ -1,6 +1,6 @@
 """“每日一读”成品核查（逐句高亮版必查；给了静态版也一起查）：
 
-1. 规格：H.264 1080×1512、24 帧/秒、yuv420p，AAC 48 kHz；视频和音频时长相差不超过 1 帧；总时长 53—67 秒。
+1. 规格：H.264 1080×1512（第三批起是 TikTok 竖屏 1080×1920）、24 帧/秒、yuv420p，AAC 48 kHz；视频和音频时长相差不超过 1 帧；总时长 53—67 秒。
 2. 声音：整体响度 −16±0.7 LUFS、峰值 ≤ −1 dBFS（两个版本时，音轨还要逐样本相同）；逐句切出用 Parakeet 识别，
    和朗读原文逐词比对（同 西班牙语/tools/asr_check_reading.py：换四种切点取最好的，必须 0 处出入）。
 3. 画面：高亮版每一段取中间一帧，和全部源图（静态页＋各句高亮页）逐对比较：只看应显示的图和另一张不同的像素，
@@ -8,6 +8,8 @@
    静态版在全片均匀取 6 个时间点，都必须是静态页。
 4. 版面（layout.json）：页面不滚动、没有文字被截断、底部留白 ≥ 40 px、各区块互不重叠、西语两端对齐的词间空白 ≤ 8 px、
    标题栏左右两块之间留空 ≥ 12 px、插图上的标题不超出插图、词汇栏每条都在栏内。
+   竖屏版（layout.json 里有 safe）：所有区块都在 TikTok 安全区 safe=[左, 上, 右, 下]（CSS px，页面 720×1280）里，
+   词间空白上限按放大倍数（gap_limit＝7.5×放大）。
 5. 内容：词汇 15 条，原文写法都在正文里（完整的词）；中文没有半角标点；朗读文字＝标题＋正文逐句一致。
 
     cd <工具包根目录> && python qa_daily.py <文章.json> <输出目录> <静态版.mp4 或 -> <高亮版.mp4> <ASR 模型目录> [页面目录]
@@ -34,7 +36,10 @@ elif (OUT / 'page').is_dir():
     PAGE = OUT / 'page'
 else:
     PAGE = OUT / ('page_' + a['id'].split('_')[-1])          # 样片 daily_01 → page_01
-FPS, W, H = 24, 1080, 1512
+L = json.loads((PAGE / 'layout.json').read_text('utf-8'))
+VERT = 'safe' in L                                              # 第三批起：TikTok 竖屏 720×1280 CSS px，出图 1080×1920
+FPS, W, H = (24, 1080, 1920) if VERT else (24, 1080, 1512)
+PW, PH = (720, 1280) if VERT else (720, 1008)
 LETTER = 'A-Za-zÁÉÍÓÚÜÑáéíóúüñ'
 errs, notes = [], []
 
@@ -164,11 +169,20 @@ ok(not miss, f'每句从开口到读完都高亮这一句（{len(T["sentences"])
 ok(len(srcs) == len(T['sentences']) + 1, f'源图 {len(srcs)} 张＝静态页＋{len(T["sentences"])} 张高亮页')
 
 # ---- 版面
-L = json.loads((PAGE / 'layout.json').read_text('utf-8'))
-ok(L['scroll'] == [720, 1008] and L['overflow'] == 0, f"页面不滚动、没有截断（scroll {L['scroll']}，overflow {L['overflow']}）")
-bottom = 1008 - max(L['zh'][3], L['aside'][3])
-ok(bottom >= 40, f'底部留白 {bottom:.0f} px')
-ok(L['es_max_gap'] <= 8, f"西语两端对齐最大词间空白 {L['es_max_gap']} px" + (f"（字号 {L['es_font']}）" if 'es_font' in L else ''))
+ok(L['scroll'] == [PW, PH] and L['overflow'] == 0, f"页面不滚动、没有截断（scroll {L['scroll']}，overflow {L['overflow']}）")
+if VERT:
+    sl, st, sr, sb = L['safe']
+    boxes = {k: L[k] for k in ('header', 'ill', 'es', 'zh', 'aside')}
+    boxes.update({f'词汇{i + 1}': v for i, v in enumerate(L['vocab'])})
+    out = [k for k, (x0, y0, x1, y1) in boxes.items() if x0 < sl - 0.5 or y0 < st - 0.5 or x1 > sr + 0.5 or y1 > sb + 0.5]
+    ok(not out, f"全部区块在 TikTok 安全区 {L['safe']} 内（最下 {max(L['zh'][3], L['aside'][3]):.0f} px，放大 {L.get('u')}）"
+       + (f'：超出的 {out}' if out else ''))
+    gap_lim = L['gap_limit']
+else:
+    bottom = 1008 - max(L['zh'][3], L['aside'][3])
+    ok(bottom >= 40, f'底部留白 {bottom:.0f} px')
+    gap_lim = 8
+ok(L['es_max_gap'] <= gap_lim, f"西语两端对齐最大词间空白 {L['es_max_gap']} px（上限 {gap_lim}）" + (f"（字号 {L['es_font']}）" if 'es_font' in L else ''))
 ok(L['ill'][3] < L['es'][1] and L['es'][3] < L['zh'][1] and L['aside'][0] > L['es'][2], '插图、西语、译文、词汇栏互不重叠')
 if 'header_gap' in L:
     ok(L['header_gap'] >= 12, f"标题栏左右留空 {L['header_gap']:.0f} px")

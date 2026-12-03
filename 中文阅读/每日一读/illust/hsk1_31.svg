@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 400 260" width="400" height="260">
+  <!-- 原创插图：我的学校（大教学楼、二楼亮着的教室、院子里很多学生；水彩风格，纯 SVG 手绘，无外部素材） -->
+  <defs>
+    <filter id="wc" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="7" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="3.2" xChannelSelector="R" yChannelSelector="G" result="d"/>
+      <feGaussianBlur in="d" stdDeviation="0.35"/>
+    </filter>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="5"/></filter>
+    <filter id="soft2" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="2"/></filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3" result="g"/>
+      <feColorMatrix in="g" type="matrix" values="0 0 0 0 0.45  0 0 0 0 0.38  0 0 0 0 0.3  0 0 0 0.09 0"/>
+    </filter>
+    <filter id="edge" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="5"/></filter>
+    <mask id="fade" maskUnits="userSpaceOnUse" x="0" y="0" width="400" height="260">
+      <rect x="7" y="7" width="386" height="246" rx="4" fill="#fff" filter="url(#edge)"/>
+    </mask>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d6e8ef"/><stop offset="0.6" stop-color="#eaf2ee"/><stop offset="1" stop-color="#f7f1e2"/>
+    </linearGradient>
+    <linearGradient id="yard" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#efe3cc"/><stop offset="1" stop-color="#e5d0b0"/>
+    </linearGradient>
+    <linearGradient id="bwall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f6e9d6"/><stop offset="1" stop-color="#ecd8bc"/>
+    </linearGradient>
+    <linearGradient id="twall" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ead2b4"/><stop offset="0.5" stop-color="#f1dec4"/><stop offset="1" stop-color="#e4caa9"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e2eef0"/><stop offset="0.6" stop-color="#c9dfe4"/><stop offset="1" stop-color="#b6d0d8"/>
+    </linearGradient>
+    <linearGradient id="path" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f4eadb"/><stop offset="1" stop-color="#ecdcc4"/>
+    </linearGradient>
+    <linearGradient id="trunk" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a5805e"/><stop offset="0.45" stop-color="#bf9a74"/><stop offset="1" stop-color="#94704f"/>
+    </linearGradient>
+    <radialGradient id="lit" cx="0.5" cy="0.5" r="0.6">
+      <stop offset="0" stop-color="#fff3d2"/><stop offset="1" stop-color="#f7dca6"/>
+    </radialGradient>
+    <g id="win"><rect width="16" height="18" fill="url(#glass)"/><rect x="7.2" width="1.6" height="18" fill="#f3e6d2"/><path d="M2,15 L9,3" stroke="#fff" stroke-width="1.4" opacity="0.45"/><rect x="-1.5" y="17.5" width="19" height="2.2" fill="#dfc7a6"/></g>
+    <g id="kid">
+      <path d="M-1.4,-4 L-1.6,0 M1.4,-4 L1.6,0" stroke="#76819a" stroke-width="1.5" stroke-linecap="round"/>
+      <path d="M-2.7,-3.6 C-3,-7 -2.6,-9.2 0,-9.4 C2.6,-9.2 3,-7 2.7,-3.6 Z"/>
+      <circle cy="-11.4" r="2.2" fill="#f1d2b6"/>
+      <path d="M-2.3,-11.4 C-2.4,-14.2 2.4,-14.2 2.3,-11.4 C1.2,-12.6 -1.2,-12.6 -2.3,-11.4 Z" fill="#6e5c4d"/>
+    </g>
+    <g id="bush"><ellipse rx="14" ry="7" fill="#a9cb8e"/><ellipse cx="-5" cy="-3" rx="7" ry="4.5" fill="#bcd8a2"/><ellipse cx="6" cy="-2" rx="6" ry="4" fill="#b4d39a"/></g>
+  </defs>
+
+  <g mask="url(#fade)">
+    <!-- 天空和远处的树 -->
+    <rect width="400" height="260" fill="url(#sky)"/>
+    <g filter="url(#soft2)" fill="#ffffff" opacity="0.8">
+      <ellipse cx="330" cy="30" rx="26" ry="6.5"/><ellipse cx="346" cy="26" rx="14" ry="6"/>
+    </g>
+    <g fill="#d7e6cf" opacity="0.9">
+      <ellipse cx="20" cy="166" rx="40" ry="16"/><ellipse cx="90" cy="168" rx="34" ry="13"/><ellipse cx="126" cy="172" rx="24" ry="10"/>
+    </g>
+    <rect x="0" y="176" width="400" height="84" fill="url(#yard)"/>
+
+    <g filter="url(#wc)">
+      <!-- 教学楼：左翼 -->
+      <rect x="104" y="82" width="124" height="98" fill="url(#bwall)"/>
+      <rect x="100" y="76" width="130" height="7" rx="1" fill="#e3c9a8"/>
+      <!-- 右翼 -->
+      <rect x="294" y="82" width="112" height="98" fill="url(#bwall)"/>
+      <rect x="292" y="76" width="114" height="7" rx="1" fill="#e3c9a8"/>
+      <!-- 楼层腰线 -->
+      <g fill="#e6cfb0">
+        <rect x="104" y="113" width="124" height="2.4"/><rect x="104" y="143" width="124" height="2.4"/>
+        <rect x="294" y="113" width="112" height="2.4"/><rect x="294" y="143" width="112" height="2.4"/>
+      </g>
+      <!-- 中间的门楼 -->
+      <rect x="226" y="58" width="70" height="122" fill="url(#twall)"/>
+      <path d="M220,58 L261,44 L302,58 Z" fill="#d98f6a"/>
+      <rect x="220" y="56" width="82" height="5" rx="1" fill="#cf825d"/>
+      <!-- 钟（不画数字） -->
+      <circle cx="261" cy="73" r="9.5" fill="#fbf6ec" stroke="#cfae86" stroke-width="2"/>
+      <g stroke="#8a7562" stroke-width="1.3" stroke-linecap="round"><line x1="261" y1="73" x2="261" y2="67"/><line x1="261" y1="73" x2="265" y2="75"/></g>
+      <g fill="#cdb69a"><circle cx="261" cy="65.6" r="0.8"/><circle cx="268.4" cy="73" r="0.8"/><circle cx="261" cy="80.4" r="0.8"/><circle cx="253.6" cy="73" r="0.8"/></g>
+      <!-- 门楼的窗 -->
+      <g>
+        <rect x="246" y="90" width="30" height="18" fill="url(#glass)"/><rect x="260" y="90" width="2" height="18" fill="#f3e6d2"/>
+        <rect x="246" y="120" width="30" height="18" fill="url(#glass)"/><rect x="260" y="120" width="2" height="18" fill="#f3e6d2"/>
+        <rect x="244" y="107" width="34" height="2.4" fill="#d9bf9c"/><rect x="244" y="137" width="34" height="2.4" fill="#d9bf9c"/>
+      </g>
+      <!-- 大门和雨棚 -->
+      <rect x="244" y="150" width="34" height="30" fill="#bcd3d8"/>
+      <rect x="260" y="150" width="2" height="30" fill="#eadbc4"/>
+      <rect x="236" y="145" width="50" height="6" rx="1.5" fill="#cf8a63"/>
+      <path d="M248,176 L256,156" stroke="#fff" stroke-width="1.4" opacity="0.4"/>
+      <!-- 台阶 -->
+      <rect x="236" y="179" width="50" height="4" fill="#e9dccb"/><rect x="230" y="183" width="62" height="4" fill="#e2d2bd"/>
+
+      <!-- 窗户：三层 -->
+      <g>
+        <use href="#win" x="110" y="90"/><use href="#win" x="134" y="90"/><use href="#win" x="158" y="90"/><use href="#win" x="182" y="90"/><use href="#win" x="206" y="90"/>
+        <use href="#win" x="110" y="120"/><use href="#win" x="134" y="120"/><use href="#win" x="158" y="120"/>
+        <use href="#win" x="206" y="120"/>
+        <use href="#win" x="110" y="152"/><use href="#win" x="134" y="152"/><use href="#win" x="158" y="152"/><use href="#win" x="182" y="152"/><use href="#win" x="206" y="152"/>
+        <use href="#win" x="302" y="90"/><use href="#win" x="326" y="90"/><use href="#win" x="350" y="90"/><use href="#win" x="374" y="90"/>
+        <use href="#win" x="302" y="120"/><use href="#win" x="326" y="120"/><use href="#win" x="350" y="120"/><use href="#win" x="374" y="120"/>
+        <use href="#win" x="302" y="152"/><use href="#win" x="326" y="152"/><use href="#win" x="350" y="152"/><use href="#win" x="374" y="152"/>
+      </g>
+      <!-- 二楼我的教室：亮着灯，看得见黑板 -->
+      <g filter="url(#soft)" opacity="0.95"><ellipse cx="190" cy="129" rx="19" ry="16" fill="#ffe9b8"/></g>
+      <rect x="181" y="119" width="18" height="20" fill="url(#lit)"/>
+      <rect x="182.4" y="121" width="15.2" height="10.4" fill="#cfa77c"/>
+      <rect x="183.4" y="122" width="13.2" height="8.4" fill="#4f8064"/>
+      <rect x="183.4" y="122" width="13.2" height="2.4" fill="#5f9174" opacity="0.8"/>
+      <rect x="182" y="131.4" width="16" height="1.4" fill="#b98f66"/>
+      <rect x="181" y="134" width="18" height="5" fill="#e7c48f" opacity="0.75"/>
+      <g fill="none" stroke="#e6cfae" stroke-width="1.2"><rect x="181" y="119" width="18" height="20"/></g>
+      <rect x="179.5" y="138.5" width="21" height="2.4" fill="#dfc7a6"/>
+      <!-- 楼基 -->
+      <rect x="104" y="174" width="124" height="6" fill="#dcc3a2"/><rect x="294" y="174" width="112" height="6" fill="#dcc3a2"/>
+
+      <!-- 楼前的灌木 -->
+      <use href="#bush" x="122" y="180"/><use href="#bush" x="160" y="182"/><use href="#bush" x="206" y="181"/>
+      <use href="#bush" x="316" y="181"/><use href="#bush" x="356" y="182"/>
+
+      <!-- 通往大门的路 -->
+      <path d="M232,187 L290,187 L352,262 L170,262 Z" fill="url(#path)"/>
+      <g stroke="#e2d0b4" stroke-width="0.8" opacity="0.8"><line x1="226" y1="198" x2="298" y2="198"/><line x1="214" y1="214" x2="311" y2="214"/><line x1="198" y1="234" x2="328" y2="234"/></g>
+
+      <!-- 左边的大树 -->
+      <path d="M40,214 C44,184 42,160 44,132 L54,132 C54,160 53,184 58,214 Z" fill="url(#trunk)"/>
+      <path d="M48,150 C40,140 34,134 26,130" stroke="#a5805e" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <g fill="#97be7a"><circle cx="50" cy="104" r="34"/><circle cx="20" cy="124" r="22"/><circle cx="82" cy="122" r="24"/><circle cx="50" cy="132" r="22"/></g>
+      <g fill="#aacd8c"><circle cx="42" cy="96" r="22"/><circle cx="74" cy="110" r="15"/><circle cx="20" cy="116" r="13"/></g>
+      <g fill="#c2dea5" opacity="0.7" filter="url(#soft2)"><circle cx="38" cy="88" r="11"/><circle cx="70" cy="104" r="8"/></g>
+      <!-- 右边的小树 -->
+      <path d="M380,216 C382,196 381,182 382,166 L388,166 C388,182 387,196 390,216 Z" fill="url(#trunk)"/>
+      <g fill="#9fc483"><circle cx="385" cy="150" r="22"/><circle cx="366" cy="164" r="14"/><circle cx="402" cy="164" r="15"/></g>
+      <g fill="#b4d598"><circle cx="379" cy="144" r="13"/><circle cx="368" cy="158" r="8"/></g>
+
+      <!-- 院子里很多学生（很小的远景剪影，不画五官） -->
+      <g>
+        <use href="#kid" x="132" y="204" fill="#f5efe4"/><use href="#kid" x="140" y="206" fill="#9fb9d0"/>
+        <use href="#kid" x="176" y="199" fill="#e7a58a"/><use href="#kid" x="184" y="200" fill="#f5efe4"/><use href="#kid" x="191" y="198" fill="#a8c79a"/>
+        <use href="#kid" x="216" y="214" fill="#9fb9d0"/>
+        <use href="#kid" x="306" y="200" fill="#f5efe4"/><use href="#kid" x="314" y="202" fill="#e9c46f"/>
+        <use href="#kid" x="338" y="212" fill="#9fb9d0"/><use href="#kid" x="346" y="211" fill="#e7a58a"/>
+        <use href="#kid" x="100" y="222" fill="#a8c79a"/><use href="#kid" x="108" y="224" fill="#f5efe4"/>
+        <use href="#kid" x="150" y="236" fill="#9fb9d0" transform="translate(150,236) scale(1.1) translate(-150,-236)"/><use href="#kid" x="159" y="234" fill="#e9c46f" transform="translate(159,234) scale(1.1) translate(-159,-234)"/>
+        <use href="#kid" x="238" y="203" fill="#f5efe4"/><use href="#kid" x="358" y="230" fill="#a8c79a" transform="translate(358,230) scale(1.1) translate(-358,-230)"/>
+        <use href="#kid" x="268" y="232" fill="#e7a58a" transform="translate(268,232) scale(1.15) translate(-268,-232)"/>
+        <use href="#kid" x="282" y="236" fill="#f5efe4" transform="translate(282,236) scale(1.15) translate(-282,-236)"/>
+      </g>
+    </g>
+
+    <!-- 地面阴影 -->
+    <g filter="url(#soft2)" opacity="0.18" fill="#8a6a4a">
+      <ellipse cx="50" cy="216" rx="34" ry="4"/><ellipse cx="385" cy="218" rx="16" ry="2.6"/>
+      <ellipse cx="136" cy="205" rx="9" ry="1.4"/><ellipse cx="184" cy="200" rx="12" ry="1.4"/><ellipse cx="216" cy="215" rx="4" ry="1.2"/>
+      <ellipse cx="310" cy="202" rx="8" ry="1.4"/><ellipse cx="342" cy="213" rx="8" ry="1.4"/><ellipse cx="104" cy="224" rx="8" ry="1.4"/><ellipse cx="275" cy="235" rx="11" ry="1.6"/><ellipse cx="155" cy="236" rx="9" ry="1.4"/><ellipse cx="238" cy="203.5" rx="4" ry="1.1"/><ellipse cx="358" cy="230.5" rx="4.4" ry="1.2"/>
+      <ellipse cx="255" cy="188" rx="80" ry="3"/>
+    </g>
+    <!-- 纸纹 -->
+    <rect width="400" height="260" filter="url(#grain)"/>
+  </g>
+</svg>

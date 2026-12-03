@@ -1,0 +1,146 @@
+{
+ "id": "daily_a1_25",
+ "level": "A1",
+ "no": 25,
+ "title_es": "La primavera",
+ "title_zh": "春天",
+ "slogan": "每日一读 积少成多",
+ "voice": "qwen3_M1F5_25_slow",
+ "_说明": "西班牙语每日一读 A1 第 25 篇。原创短文。只用陈述式现在时，有 hace buen tiempo、hay、se ven、ya no、creo que。13 句，118 词。特别判断：小路、开着粉白色花的树、草地上的小花、两只小鸟、远处的房子都和选题表画面对应；camino de tierra 是土路，译作“泥土小路”；árboles en flor 译作“树都开花了”；花的颜色写成 de color blanco y rosa、de color amarillo，用单数，避开复数形容词落在句末；dos pájaros 放在句首，不落在句末；al final del camino 译作“小路的尽头”，对应远处的房子；el aire es suave 译作“空气很柔和”；chaqueta ligera 译作“薄外套”；第 11 句写 escuchar a los pájaros un rato，不写 su canción：两只小鸟在第 6 句，中间隔着一段，su 指谁不清楚；un rato 放在句末，让复数 pájaros 后面紧跟元音开头的 un，不落在句末；tengo más energía 译作“精力更充沛了”。第 8 句把 Paseo 放在句首、第 11 句写 para escuchar，不让 clase、hierba 后面紧跟第一人称动词（免得被识别成第三人称）。第 8 句 tarde, 是补充时间，第 10 句 abrigo, solo、第 12 句 primavera, 照常停顿；全篇没有列举，no_pause_commas 为空。词汇：primavera 在标题里，排在最前；hacer buen tiempo 原文是 hace buen tiempo，crecer 原文是 crecen，pájaro 原文是复数 pájaros，al final de 原文是句首的 Al final del，oler 原文是 huele，ligero 原文是阴性 ligera。",
+ "no_pause_commas": {},
+ "vocab": [
+  [
+   "primavera",
+   "春天",
+   "primavera"
+  ],
+  [
+   "hacer buen tiempo",
+   "天气好",
+   "hace buen tiempo"
+  ],
+  [
+   "camino",
+   "小路",
+   "camino"
+  ],
+  [
+   "tierra",
+   "泥土",
+   "tierra"
+  ],
+  [
+   "en flor",
+   "开着花",
+   "en flor"
+  ],
+  [
+   "hierba",
+   "草地",
+   "hierba"
+  ],
+  [
+   "crecer",
+   "生长",
+   "crecen"
+  ],
+  [
+   "pájaro",
+   "鸟",
+   "pájaros"
+  ],
+  [
+   "rama",
+   "树枝",
+   "rama"
+  ],
+  [
+   "al final de",
+   "在尽头",
+   "Al final del"
+  ],
+  [
+   "oler",
+   "闻起来",
+   "huele"
+  ],
+  [
+   "chaqueta",
+   "外套",
+   "chaqueta"
+  ],
+  [
+   "ligero",
+   "薄的",
+   "ligera"
+  ],
+  [
+   "energía",
+   "精力",
+   "energía"
+  ],
+  [
+   "estación",
+   "季节",
+   "estación"
+  ]
+ ],
+ "paras": [
+  [
+   {
+    "es": "Por fin llega la primavera y hace buen tiempo.",
+    "zh": "春天终于来了，天气很好。"
+   },
+   {
+    "es": "Cerca de mi casa hay un camino de tierra.",
+    "zh": "我家附近有一条泥土小路。"
+   },
+   {
+    "es": "A los dos lados del camino hay árboles en flor.",
+    "zh": "小路两旁的树都开花了。"
+   },
+   {
+    "es": "Sus flores son de color blanco y rosa.",
+    "zh": "树上的花是白色和粉色的。"
+   },
+   {
+    "es": "En la hierba crecen flores pequeñas de color amarillo.",
+    "zh": "草地上长着黄色的小花。"
+   },
+   {
+    "es": "Dos pájaros cantan en una rama.",
+    "zh": "两只小鸟在一根树枝上唱歌。"
+   },
+   {
+    "es": "Al final del camino se ven unas casas con tejado rojo.",
+    "zh": "小路的尽头，能看到几座红屋顶的房子。"
+   }
+  ],
+  [
+   {
+    "es": "Paseo por aquí cada tarde, después de clase.",
+    "zh": "每天下午下课以后，我都来这里散步。"
+   },
+   {
+    "es": "El aire es suave y todo huele muy bien.",
+    "zh": "空气很柔和，到处都很香。"
+   },
+   {
+    "es": "Ya no necesito el abrigo, solo una chaqueta ligera.",
+    "zh": "我已经不用穿大衣了，穿一件薄外套就够了。"
+   },
+   {
+    "es": "A veces me siento en la hierba para escuchar a los pájaros un rato.",
+    "zh": "有时候我坐在草地上，听一会儿小鸟唱歌。"
+   },
+   {
+    "es": "En primavera, yo también tengo más energía.",
+    "zh": "到了春天，我也觉得精力更充沛了。"
+   },
+   {
+    "es": "Creo que es la estación más alegre del año.",
+    "zh": "我觉得春天是一年里最快乐的季节。"
+   }
+  ]
+ ]
+}

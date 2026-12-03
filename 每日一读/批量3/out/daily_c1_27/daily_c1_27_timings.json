@@ -1,0 +1,276 @@
+{
+ "voice": "qwen3_M1F5_25",
+ "file": "daily_c1_27.mp3",
+ "duration": 59.83,
+ "sentence_pause": 1.0,
+ "loudness": {
+  "integrated_lufs": -16.54,
+  "sentence_max_dev_lu": 0.45,
+  "short_term_std_lu": 0.97,
+  "short_term_std_full_lu": 0.99,
+  "peak_dbfs": -1.71,
+  "buzz_hz": 5474.9,
+  "buzz_db": 5.8,
+  "comb_db": 0.44
+ },
+ "voice_cfg": {
+  "label": "Qwen3-TTS 1.7B（克隆合成音色 Supertonic 3 M1+F5 0.25：更细、稍高的西语男声；真人感最强，2026-10-15 自然度机测 4.26，Supertonic 约 3.4）。2026-11-10 分级阅读第二批（原速）：加 safe_short_term 0.97 和 leveler_ladder，短时响度波动超过安全线时只对这一篇依次加强慢速电平再试（同 qwen3_M1F5_25_slow；默认一档 1.0 秒 ±4 dB 不变，已通过的篇目结果不变）。2026-11-24 每日一读第二批：leveler_ladder 末尾也加 0.4 秒 ±10 dB、0.3 秒 ±12 dB 两档（同 qwen3_M1F5_25_slow；B1-16 在句间 0.8 秒、前四档的短时响度波动是 1.11—1.00 LU）；只有前面各档都不过才会用到，已通过的篇目结果不变",
+  "engine": "worker",
+  "python": "self",
+  "script": "qwen3tts.py",
+  "mode": "clone",
+  "model_dir": "西班牙语/models/qwen3-base",
+  "language": "spanish",
+  "seed": 1234,
+  "num_threads": 4,
+  "dtype": "float32",
+  "ref_audio": "西班牙语/配音选型/参考音色/M1F5_25.wav",
+  "lead_in": 0.5,
+  "sentence_pause": 1.0,
+  "tail": 1.2,
+  "clause_pause": 0.28,
+  "lufs": -16.0,
+  "kbps": 128,
+  "debuzz": [],
+  "safe_short_term": 0.97,
+  "leveler_ladder": [
+   [
+    0.75,
+    6.0
+   ],
+   [
+    0.75,
+    8.0
+   ],
+   [
+    0.5,
+    8.0
+   ],
+   [
+    0.4,
+    10.0
+   ],
+   [
+    0.3,
+    12.0
+   ]
+  ],
+  "leveler_win": 0.4,
+  "leveler_rng": 10.0
+ },
+ "sentences": [
+  {
+   "k": 1,
+   "para": 1,
+   "start": 0.5,
+   "end": 1.88,
+   "parts": [
+    [
+     0.5,
+     1.88
+    ]
+   ],
+   "segments": [
+    "Caminar para pensar."
+   ],
+   "text": "Caminar para pensar.",
+   "read": "Caminar para pensar."
+  },
+  {
+   "k": 2,
+   "para": 2,
+   "start": 2.88,
+   "end": 7.99,
+   "parts": [
+    [
+     2.88,
+     4.76
+    ],
+    [
+     5.04,
+     7.99
+    ]
+   ],
+   "segments": [
+    "Cuando un problema se me resiste,",
+    "salgo a caminar por el sendero que atraviesa el bosque."
+   ],
+   "text": "Cuando un problema se me resiste, salgo a caminar por el sendero que atraviesa el bosque.",
+   "read": "Cuando un problema se me resiste, salgo a caminar por el sendero que atraviesa el bosque."
+  },
+  {
+   "k": 3,
+   "para": 2,
+   "start": 8.99,
+   "end": 14.69,
+   "parts": [
+    [
+     8.99,
+     9.93
+    ],
+    [
+     10.21,
+     14.69
+    ]
+   ],
+   "segments": [
+    "En otoño,",
+    "las hojas secas cubren el camino y un sol ya bajo tiñe de oro cada tronco."
+   ],
+   "text": "En otoño, las hojas secas cubren el camino y un sol ya bajo tiñe de oro cada tronco.",
+   "read": "En otoño, las hojas secas cubren el camino y un sol ya bajo tiñe de oro cada tronco."
+  },
+  {
+   "k": 4,
+   "para": 2,
+   "start": 15.69,
+   "end": 22.35,
+   "parts": [
+    [
+     15.69,
+     18.59
+    ],
+    [
+     18.87,
+     20.57
+    ],
+    [
+     20.85,
+     22.35
+    ]
+   ],
+   "segments": [
+    "A un lado del sendero hay un banco de madera,",
+    "pero casi nunca me detengo:",
+    "prefiero seguir andando."
+   ],
+   "text": "A un lado del sendero hay un banco de madera, pero casi nunca me detengo: prefiero seguir andando.",
+   "read": "A un lado del sendero hay un banco de madera, pero casi nunca me detengo: prefiero seguir andando."
+  },
+  {
+   "k": 5,
+   "para": 2,
+   "start": 23.35,
+   "end": 27.8,
+   "parts": [
+    [
+     23.35,
+     24.58
+    ],
+    [
+     24.86,
+     27.8
+    ]
+   ],
+   "segments": [
+    "Sin que me lo proponga,",
+    "las ideas empiezan a ordenarse al compás de la marcha."
+   ],
+   "text": "Sin que me lo proponga, las ideas empiezan a ordenarse al compás de la marcha.",
+   "read": "Sin que me lo proponga, las ideas empiezan a ordenarse al compás de la marcha."
+  },
+  {
+   "k": 6,
+   "para": 3,
+   "start": 28.8,
+   "end": 36.02,
+   "parts": [
+    [
+     28.8,
+     32.34
+    ],
+    [
+     32.62,
+     34.27
+    ],
+    [
+     34.55,
+     36.02
+    ]
+   ],
+   "segments": [
+    "Caminar mantiene ocupado el cuerpo lo justo para que la mente,",
+    "liberada de vigilarlo,",
+    "pueda divagar sin perderse."
+   ],
+   "text": "Caminar mantiene ocupado el cuerpo lo justo para que la mente, liberada de vigilarlo, pueda divagar sin perderse.",
+   "read": "Caminar mantiene ocupado el cuerpo lo justo para que la mente, liberada de vigilarlo, pueda divagar sin perderse."
+  },
+  {
+   "k": 7,
+   "para": 3,
+   "start": 37.02,
+   "end": 43.87,
+   "parts": [
+    [
+     37.02,
+     38.04
+    ],
+    [
+     38.32,
+     39.71
+    ],
+    [
+     39.99,
+     43.87
+    ]
+   ],
+   "segments": [
+    "El paisaje,",
+    "que cambia sin cesar,",
+    "ofrece a la atención estímulos leves que la despiertan sin acapararla."
+   ],
+   "text": "El paisaje, que cambia sin cesar, ofrece a la atención estímulos leves que la despiertan sin acapararla.",
+   "read": "El paisaje, que cambia sin cesar, ofrece a la atención estímulos leves que la despiertan sin acapararla."
+  },
+  {
+   "k": 8,
+   "para": 3,
+   "start": 44.87,
+   "end": 52.44,
+   "parts": [
+    [
+     44.87,
+     48.97
+    ],
+    [
+     49.25,
+     50.64
+    ],
+    [
+     50.92,
+     52.44
+    ]
+   ],
+   "segments": [
+    "Así, lo que frente al papel parecía un callejón sin salida se revela,",
+    "a mitad de camino,",
+    "como un simple rodeo."
+   ],
+   "text": "Así, lo que frente al papel parecía un callejón sin salida se revela, a mitad de camino, como un simple rodeo.",
+   "read": "Así, lo que frente al papel parecía un callejón sin salida se revela, a mitad de camino, como un simple rodeo."
+  },
+  {
+   "k": 9,
+   "para": 3,
+   "start": 53.44,
+   "end": 58.63,
+   "parts": [
+    [
+     53.44,
+     56.11
+    ],
+    [
+     56.39,
+     58.63
+    ]
+   ],
+   "segments": [
+    "Caminar no resuelve los problemas por nosotros,",
+    "pero los devuelve a su tamaño real."
+   ],
+   "text": "Caminar no resuelve los problemas por nosotros, pero los devuelve a su tamaño real.",
+   "read": "Caminar no resuelve los problemas por nosotros, pero los devuelve a su tamaño real."
+  }
+ ]
+}

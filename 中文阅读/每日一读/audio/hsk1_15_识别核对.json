@@ -1,0 +1,72 @@
+[
+ {
+  "text": "今天星期几？",
+  "ok": true,
+  "asr": "今天星期几",
+  "seed": 1234,
+  "same_seed_as_before": false,
+  "asr_same_as_before": null,
+  "len_now": 1.229,
+  "len_before": null
+ },
+ {
+  "text": "今天星期三。",
+  "ok": true,
+  "asr": "今天星期三",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.37,
+  "len_before": 1.37
+ },
+ {
+  "text": "上午我有两节中文课。",
+  "ok": true,
+  "asr": "上午我有两节中文课",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 2.53,
+  "len_before": 2.53
+ },
+ {
+  "text": "下午没有课，",
+  "ok": true,
+  "asr": "下午没有课",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.39,
+  "len_before": 1.39
+ },
+ {
+  "text": "我回家。",
+  "ok": true,
+  "asr": "我回家",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 0.85,
+  "len_before": 0.85
+ },
+ {
+  "text": "我想和朋友去喝茶。",
+  "ok": true,
+  "asr": "我想和朋友去喝茶",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 2.09,
+  "len_before": 2.09
+ },
+ {
+  "text": "我们晚上八点见。",
+  "ok": true,
+  "asr": "我们晚上八点见",
+  "seed": 1234,
+  "same_seed_as_before": true,
+  "asr_same_as_before": true,
+  "len_now": 1.697,
+  "len_before": 1.697
+ }
+]

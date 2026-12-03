@@ -317,6 +317,7 @@ Qwen3 每一段的原始合成都缓存在 `西班牙语/audio/_合成缓存/`�
 
 - [`中文阅读/`](中文阅读/)：把《HSK 1级中文阅读教材 · 第一册：我的中文生活》（面向西班牙语母语的中文初学者，50 篇）做成逐句精读视频，版式沿用西班牙语分级阅读：汉字上方逐字注拼音、重点词汇编号并给出拼音和西语释义、原文下面是西语翻译。朗读用 Qwen3-TTS 克隆中文女声（0.75 倍速），每段用 SenseVoice 识别核对。
   - 50 篇全部做完（2026-10-21）。视频在 Release `hsk1-reading`（`hsk1_01.mp4` … `hsk1_50.mp4`）。
+  - **每日一读（TikTok 竖屏）**（2026-12-03）：同样 50 篇改成“每日一读”的单页形式，1080×1920，逐句高亮（课文和对应的西语译文一起标黄），语速和原来一样，每篇配一张新画的水彩插图；15.8—22.6 秒，核查共 1800 项全部通过。材料在 [`中文阅读/每日一读/`](中文阅读/每日一读/)，视频在 Release `hsk1-daily-reading`。
 
 ## 西班牙语高考白皮书
 
@@ -375,6 +376,10 @@ Qwen3 每一段的原始合成都缓存在 `西班牙语/audio/_合成缓存/`�
   - 文章、插图、朗读 MP3、时间表、核查报告、审读记录在 `每日一读/批量2/`；篇目见 `每日一读/批量2/选题表.md`，每篇的数据见 `每日一读/批量2/成品一览.md`。
   - 每篇的成品核查全部通过，50 篇共 2076 项。
   - 视频在 Release `daily-reading-batch2`。
+- **第三批 50 篇**（2026-12-03，TikTok 竖屏 1080×1920）：A1—C1 各级第 21—30 篇，音色、逐句高亮和做法同前两批，内容都在 TikTok 安全区里，整页按篇幅放大；先写文章、再照文章画插图。每篇 53.4—63.0 秒（平均 59.2 秒）。
+  - 文章、插图、画面说明、朗读 MP3、时间表、核查报告、审读记录在 `每日一读/批量3/`；篇目见 `每日一读/批量3/选题表.md`，每篇的数据见 `每日一读/批量3/成品一览.md`。
+  - 每篇的成品核查全部通过，50 篇共 2090 项。
+  - 视频在 Release `daily-reading-batch3`。
 
 ## 教学视频
 
@@ -423,6 +428,8 @@ Qwen3 每一段的原始合成都缓存在 `西班牙语/audio/_合成缓存/`�
 | `daily-reading` | 每日一读（单页朗读视频）：第 01 篇样片 `daily_01_Mi_pequeno_huerto_highlight.mp4`（逐句高亮版，选定的成品）、`daily_01_Mi_pequeno_huerto.mp4`（静态版，备用）、`daily-reading-SHA256SUMS.txt` |
 | `daily-reading-50` | 每日一读 50 篇（A1—C1 每级 10 篇，逐句高亮版）：`daily_A1-01_Mi_abuela.mp4` … `daily_C1-10_La_plaza_lugar_de_encuentro.mp4`、`daily-reading-50-SHA256SUMS.txt` |
 | `daily-reading-batch2` | 每日一读第二批 50 篇（A1—C1 各级第 11—20 篇，逐句高亮版）：`daily_A1-11_La_tienda_de_flores.mp4` … `daily_C1-20_La_musica_y_la_memoria.mp4`、`daily-reading-batch2-SHA256SUMS.txt` |
+| `daily-reading-batch3` | 每日一读第三批 50 篇（A1—C1 各级第 21—30 篇，TikTok 竖屏 1080×1920，逐句高亮版）：`daily_A1-21_La_piscina.mp4` … `daily_C1-30_La_vejez_como_etapa_plena.mp4`、`daily-reading-batch3-SHA256SUMS.txt` |
+| `hsk1-daily-reading` | HSK1 每日一读（TikTok 竖屏 1080×1920，逐句高亮版）：`hsk1_daily_01_Me_llamo_Ana.mp4` … `hsk1_daily_50_Mi_vida_aprendiendo_chino.mp4`、`hsk1-daily-reading-SHA256SUMS.txt` |
 
 ## 来源与改动
 
@@ -505,3 +512,7 @@ Qwen3 每一段的原始合成都缓存在 `西班牙语/audio/_合成缓存/`�
     - `西班牙语/tools/voices.json`：`qwen3_M1F5_25`（原速）的 `leveler_ladder` 末尾也加 0.4 秒 ±10 dB、0.3 秒 ±12 dB 两档（同慢速音色）。只有前面各档都不过才会用到，已通过的篇目结果不变。
   - 2026-11-25：
     - 新增 `试卷/第二册分阶段模拟卷/`（《现代西班牙语》第二册 7 套分阶段高考模拟卷的原文、审校记录、两次盲做的答案、听力核对报告和程序）和 Release `exam-book2-stages`。
+  - 2026-12-03：
+    - 每日一读第三批 50 篇（A1—C1 各级第 21—30 篇，原创短文和插图，TikTok 竖屏 1080×1920，逐句高亮版）和 Release `daily-reading-batch3`；新增 `每日一读/批量3/`（选题表、编写／插图／审校要求、文章、插图、画面说明、朗读、核查报告、审读记录、成品一览）。
+    - HSK1 每日一读（`中文阅读/` 的 50 篇改成每日一读的单页形式，TikTok 竖屏 1080×1920，逐句高亮，语速不变，新画插图）和 Release `hsk1-daily-reading`；新增 `中文阅读/每日一读/`（插图、画面说明、插图核对、朗读、核查报告和程序）。
+    - `每日一读/tools/`：新增 `render_page_v.py`（TikTok 竖屏排版，内容放在安全区里，整页按倍数放大）；`run_batch.py` 按批次目录里的 `批次设置.json` 选排版程序；`qa_daily.py` 按 `layout.json` 自动切换竖屏的规格和版面检查；`make_daily_video.py` 尺寸跟页面图片走；`check_daily.py` 读第三批的选题表，第三批按前两批实测的每词秒数估算时长，caliento 列为高风险词；`collect_batch.py` 各批次带的说明文件可以不同，并复制画面说明；`summary_batch.py` 竖屏版多一列放大倍数，留白按安全区底边算。

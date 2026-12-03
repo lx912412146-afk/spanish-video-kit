@@ -1,0 +1,256 @@
+{
+ "voice": "qwen3_M1F5_25",
+ "file": "daily_c1_26.mp3",
+ "duration": 56.46,
+ "sentence_pause": 1.0,
+ "loudness": {
+  "integrated_lufs": -16.42,
+  "sentence_max_dev_lu": 0.28,
+  "short_term_std_lu": 0.87,
+  "short_term_std_full_lu": 0.88,
+  "peak_dbfs": -1.74,
+  "buzz_hz": 8782.5,
+  "buzz_db": 6.2,
+  "comb_db": -0.1
+ },
+ "voice_cfg": {
+  "label": "Qwen3-TTS 1.7B（克隆合成音色 Supertonic 3 M1+F5 0.25：更细、稍高的西语男声；真人感最强，2026-10-15 自然度机测 4.26，Supertonic 约 3.4）。2026-11-10 分级阅读第二批（原速）：加 safe_short_term 0.97 和 leveler_ladder，短时响度波动超过安全线时只对这一篇依次加强慢速电平再试（同 qwen3_M1F5_25_slow；默认一档 1.0 秒 ±4 dB 不变，已通过的篇目结果不变）。2026-11-24 每日一读第二批：leveler_ladder 末尾也加 0.4 秒 ±10 dB、0.3 秒 ±12 dB 两档（同 qwen3_M1F5_25_slow；B1-16 在句间 0.8 秒、前四档的短时响度波动是 1.11—1.00 LU）；只有前面各档都不过才会用到，已通过的篇目结果不变",
+  "engine": "worker",
+  "python": "self",
+  "script": "qwen3tts.py",
+  "mode": "clone",
+  "model_dir": "西班牙语/models/qwen3-base",
+  "language": "spanish",
+  "seed": 1234,
+  "num_threads": 4,
+  "dtype": "float32",
+  "ref_audio": "西班牙语/配音选型/参考音色/M1F5_25.wav",
+  "lead_in": 0.5,
+  "sentence_pause": 1.0,
+  "tail": 1.2,
+  "clause_pause": 0.28,
+  "lufs": -16.0,
+  "kbps": 128,
+  "debuzz": [],
+  "safe_short_term": 0.97,
+  "leveler_ladder": [
+   [
+    0.75,
+    6.0
+   ],
+   [
+    0.75,
+    8.0
+   ],
+   [
+    0.5,
+    8.0
+   ],
+   [
+    0.4,
+    10.0
+   ],
+   [
+    0.3,
+    12.0
+   ]
+  ],
+  "leveler_win": 1.0,
+  "leveler_rng": 4.0
+ },
+ "sentences": [
+  {
+   "k": 1,
+   "para": 1,
+   "start": 0.5,
+   "end": 2.11,
+   "parts": [
+    [
+     0.5,
+     2.11
+    ]
+   ],
+   "segments": [
+    "La cocina como cultura."
+   ],
+   "text": "La cocina como cultura.",
+   "read": "La cocina como cultura."
+  },
+  {
+   "k": 2,
+   "para": 2,
+   "start": 3.11,
+   "end": 8.14,
+   "parts": [
+    [
+     3.11,
+     4.95
+    ],
+    [
+     5.23,
+     8.14
+    ]
+   ],
+   "segments": [
+    "En la vieja cocina de mi abuela,",
+    "una cazuela de barro hierve despacio sobre el fuego."
+   ],
+   "text": "En la vieja cocina de mi abuela, una cazuela de barro hierve despacio sobre el fuego.",
+   "read": "En la vieja cocina de mi abuela, una cazuela de barro hierve despacio sobre el fuego."
+  },
+  {
+   "k": 3,
+   "para": 2,
+   "start": 9.14,
+   "end": 13.96,
+   "parts": [
+    [
+     9.14,
+     13.96
+    ]
+   ],
+   "segments": [
+    "De una viga cuelgan una ristra de ajos y unos manojos de tomillo que perfuman la casa."
+   ],
+   "text": "De una viga cuelgan una ristra de ajos y unos manojos de tomillo que perfuman la casa.",
+   "read": "De una viga cuelgan una ristra de ajos y unos manojos de tomillo que perfuman la casa."
+  },
+  {
+   "k": 4,
+   "para": 2,
+   "start": 14.96,
+   "end": 18.74,
+   "parts": [
+    [
+     14.96,
+     18.74
+    ]
+   ],
+   "segments": [
+    "Sobre la mesa esperan una barra de pan y una vasija de aceite de oliva."
+   ],
+   "text": "Sobre la mesa esperan una barra de pan y una vasija de aceite de oliva.",
+   "read": "Sobre la mesa esperan una barra de pan y una vasija de aceite de oliva."
+  },
+  {
+   "k": 5,
+   "para": 2,
+   "start": 19.74,
+   "end": 26.59,
+   "parts": [
+    [
+     19.74,
+     22.17
+    ],
+    [
+     22.45,
+     24.07
+    ],
+    [
+     24.35,
+     26.59
+    ]
+   ],
+   "segments": [
+    "Mi abuela jamás ha usado un recetario:",
+    "aprendió mirando a su madre,",
+    "y yo aprendo mirándola a ella."
+   ],
+   "text": "Mi abuela jamás ha usado un recetario: aprendió mirando a su madre, y yo aprendo mirándola a ella.",
+   "read": "Mi abuela jamás ha usado un recetario: aprendió mirando a su madre, y yo aprendo mirándola a ella."
+  },
+  {
+   "k": 6,
+   "para": 3,
+   "start": 27.59,
+   "end": 33.67,
+   "parts": [
+    [
+     27.59,
+     30.47
+    ],
+    [
+     30.75,
+     33.67
+    ]
+   ],
+   "segments": [
+    "Cada plato tradicional condensa la historia de un lugar,",
+    "incluida la escasez que obligó a no desperdiciar nada."
+   ],
+   "text": "Cada plato tradicional condensa la historia de un lugar, incluida la escasez que obligó a no desperdiciar nada.",
+   "read": "Cada plato tradicional condensa la historia de un lugar, incluida la escasez que obligó a no desperdiciar nada."
+  },
+  {
+   "k": 7,
+   "para": 3,
+   "start": 34.67,
+   "end": 40.75,
+   "parts": [
+    [
+     34.67,
+     37.99
+    ],
+    [
+     38.27,
+     40.75
+    ]
+   ],
+   "segments": [
+    "Que el pan duro acabe en sopa de ajo no es simple ingenio,",
+    "sino una forma de respeto hacia el alimento."
+   ],
+   "text": "Que el pan duro acabe en sopa de ajo no es simple ingenio, sino una forma de respeto hacia el alimento.",
+   "read": "Que el pan duro acabe en sopa de ajo no es simple ingenio, sino una forma de respeto hacia el alimento."
+  },
+  {
+   "k": 8,
+   "para": 3,
+   "start": 41.75,
+   "end": 49.37,
+   "parts": [
+    [
+     41.75,
+     44.67
+    ],
+    [
+     44.95,
+     46.82
+    ],
+    [
+     47.1,
+     49.37
+    ]
+   ],
+   "segments": [
+    "Cocinar una receta heredada se parece a hablar una lengua:",
+    "se respeta su gramática,",
+    "pero cada cocinero le da su acento."
+   ],
+   "text": "Cocinar una receta heredada se parece a hablar una lengua: se respeta su gramática, pero cada cocinero le da su acento.",
+   "read": "Cocinar una receta heredada se parece a hablar una lengua: se respeta su gramática, pero cada cocinero le da su acento."
+  },
+  {
+   "k": 9,
+   "para": 3,
+   "start": 50.37,
+   "end": 55.26,
+   "parts": [
+    [
+     50.37,
+     52.03
+    ],
+    [
+     52.31,
+     55.26
+    ]
+   ],
+   "segments": [
+    "Ninguna cocina es pura,",
+    "y precisamente su mestizaje es lo que la mantiene viva."
+   ],
+   "text": "Ninguna cocina es pura, y precisamente su mestizaje es lo que la mantiene viva.",
+   "read": "Ninguna cocina es pura, y precisamente su mestizaje es lo que la mantiene viva."
+  }
+ ]
+}

@@ -1,0 +1,273 @@
+{
+ "voice": "qwen3_M1F5_25",
+ "file": "daily_b2_22.mp3",
+ "duration": 60.0,
+ "sentence_pause": 1.0,
+ "loudness": {
+  "integrated_lufs": -16.47,
+  "sentence_max_dev_lu": 0.32,
+  "short_term_std_lu": 0.96,
+  "short_term_std_full_lu": 0.97,
+  "peak_dbfs": -1.82,
+  "buzz_hz": 10637.7,
+  "buzz_db": 5.7,
+  "comb_db": 0.08
+ },
+ "voice_cfg": {
+  "label": "Qwen3-TTS 1.7B（克隆合成音色 Supertonic 3 M1+F5 0.25：更细、稍高的西语男声；真人感最强，2026-10-15 自然度机测 4.26，Supertonic 约 3.4）。2026-11-10 分级阅读第二批（原速）：加 safe_short_term 0.97 和 leveler_ladder，短时响度波动超过安全线时只对这一篇依次加强慢速电平再试（同 qwen3_M1F5_25_slow；默认一档 1.0 秒 ±4 dB 不变，已通过的篇目结果不变）。2026-11-24 每日一读第二批：leveler_ladder 末尾也加 0.4 秒 ±10 dB、0.3 秒 ±12 dB 两档（同 qwen3_M1F5_25_slow；B1-16 在句间 0.8 秒、前四档的短时响度波动是 1.11—1.00 LU）；只有前面各档都不过才会用到，已通过的篇目结果不变",
+  "engine": "worker",
+  "python": "self",
+  "script": "qwen3tts.py",
+  "mode": "clone",
+  "model_dir": "西班牙语/models/qwen3-base",
+  "language": "spanish",
+  "seed": 1234,
+  "num_threads": 4,
+  "dtype": "float32",
+  "ref_audio": "西班牙语/配音选型/参考音色/M1F5_25.wav",
+  "lead_in": 0.5,
+  "sentence_pause": 1.0,
+  "tail": 1.2,
+  "clause_pause": 0.28,
+  "lufs": -16.0,
+  "kbps": 128,
+  "debuzz": [],
+  "safe_short_term": 0.97,
+  "leveler_ladder": [
+   [
+    0.75,
+    6.0
+   ],
+   [
+    0.75,
+    8.0
+   ],
+   [
+    0.5,
+    8.0
+   ],
+   [
+    0.4,
+    10.0
+   ],
+   [
+    0.3,
+    12.0
+   ]
+  ],
+  "leveler_win": 0.4,
+  "leveler_rng": 10.0
+ },
+ "sentences": [
+  {
+   "k": 1,
+   "para": 1,
+   "start": 0.5,
+   "end": 2.29,
+   "parts": [
+    [
+     0.5,
+     2.29
+    ]
+   ],
+   "segments": [
+    "Comer productos de temporada."
+   ],
+   "text": "Comer productos de temporada.",
+   "read": "Comer productos de temporada."
+  },
+  {
+   "k": 2,
+   "para": 2,
+   "start": 3.29,
+   "end": 6.26,
+   "parts": [
+    [
+     3.29,
+     6.26
+    ]
+   ],
+   "segments": [
+    "Los sábados hago la compra en un puesto del mercado."
+   ],
+   "text": "Los sábados hago la compra en un puesto del mercado.",
+   "read": "Los sábados hago la compra en un puesto del mercado."
+  },
+  {
+   "k": 3,
+   "para": 2,
+   "start": 7.26,
+   "end": 11.62,
+   "parts": [
+    [
+     7.26,
+     8.01
+    ],
+    [
+     8.29,
+     11.62
+    ]
+   ],
+   "segments": [
+    "Su dueño,",
+    "Manuel, solo vende lo que da la tierra en cada estación."
+   ],
+   "text": "Su dueño, Manuel, solo vende lo que da la tierra en cada estación.",
+   "read": "Su dueño, Manuel, solo vende lo que da la tierra en cada estación."
+  },
+  {
+   "k": 4,
+   "para": 2,
+   "start": 12.62,
+   "end": 19.01,
+   "parts": [
+    [
+     12.62,
+     19.01
+    ]
+   ],
+   "segments": [
+    "Esta mañana había cajas de tomates, pimientos verdes, naranjas y calabazas recién traídas del campo."
+   ],
+   "text": "Esta mañana había cajas de tomates, pimientos verdes, naranjas y calabazas recién traídas del campo.",
+   "read": "Esta mañana había cajas de tomates, pimientos verdes, naranjas y calabazas recién traídas del campo."
+  },
+  {
+   "k": 5,
+   "para": 2,
+   "start": 20.01,
+   "end": 24.14,
+   "parts": [
+    [
+     20.01,
+     22.67
+    ],
+    [
+     22.95,
+     24.14
+    ]
+   ],
+   "segments": [
+    "Junto a las cajas había una pequeña pizarra,",
+    "todavía en blanco."
+   ],
+   "text": "Junto a las cajas había una pequeña pizarra, todavía en blanco.",
+   "read": "Junto a las cajas había una pequeña pizarra, todavía en blanco."
+  },
+  {
+   "k": 6,
+   "para": 2,
+   "start": 25.14,
+   "end": 30.24,
+   "parts": [
+    [
+     25.14,
+     27.18
+    ],
+    [
+     27.46,
+     30.24
+    ]
+   ],
+   "segments": [
+    "Una vez le pedí fresas en invierno,",
+    "y me miró como si le hubiera pedido algo imposible."
+   ],
+   "text": "Una vez le pedí fresas en invierno, y me miró como si le hubiera pedido algo imposible.",
+   "read": "Una vez le pedí fresas en invierno, y me miró como si le hubiera pedido algo imposible."
+  },
+  {
+   "k": 7,
+   "para": 3,
+   "start": 31.24,
+   "end": 39.35,
+   "parts": [
+    [
+     31.24,
+     33.4
+    ],
+    [
+     33.68,
+     34.81
+    ],
+    [
+     35.09,
+     39.35
+    ]
+   ],
+   "segments": [
+    "Al principio me sentí decepcionado;",
+    "sin embargo,",
+    "los productos de temporada saben mejor porque se recogen en su punto."
+   ],
+   "text": "Al principio me sentí decepcionado; sin embargo, los productos de temporada saben mejor porque se recogen en su punto.",
+   "read": "Al principio me sentí decepcionado; sin embargo, los productos de temporada saben mejor porque se recogen en su punto."
+  },
+  {
+   "k": 8,
+   "para": 3,
+   "start": 40.35,
+   "end": 45.3,
+   "parts": [
+    [
+     40.35,
+     45.3
+    ]
+   ],
+   "segments": [
+    "Además, suelen ser más baratos y no recorren medio mundo para llegar a nuestra mesa."
+   ],
+   "text": "Además, suelen ser más baratos y no recorren medio mundo para llegar a nuestra mesa.",
+   "read": "Además, suelen ser más baratos y no recorren medio mundo para llegar a nuestra mesa."
+  },
+  {
+   "k": 9,
+   "para": 3,
+   "start": 46.3,
+   "end": 51.45,
+   "parts": [
+    [
+     46.3,
+     47.59
+    ],
+    [
+     47.87,
+     51.45
+    ]
+   ],
+   "segments": [
+    "No obstante,",
+    "nos hemos acostumbrado a encontrarlo todo en cualquier época del año."
+   ],
+   "text": "No obstante, nos hemos acostumbrado a encontrarlo todo en cualquier época del año.",
+   "read": "No obstante, nos hemos acostumbrado a encontrarlo todo en cualquier época del año."
+  },
+  {
+   "k": 10,
+   "para": 3,
+   "start": 52.45,
+   "end": 58.8,
+   "parts": [
+    [
+     52.45,
+     53.2
+    ],
+    [
+     53.48,
+     56.37
+    ],
+    [
+     56.65,
+     58.8
+    ]
+   ],
+   "segments": [
+    "Por lo tanto,",
+    "seguir el calendario de la tierra exige paciencia,",
+    "pero nos devuelve el placer de esperar."
+   ],
+   "text": "Por lo tanto, seguir el calendario de la tierra exige paciencia, pero nos devuelve el placer de esperar.",
+   "read": "Por lo tanto, seguir el calendario de la tierra exige paciencia, pero nos devuelve el placer de esperar."
+  }
+ ]
+}

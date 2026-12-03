@@ -1,0 +1,168 @@
+{
+ "file": "hsk1_28.mp3",
+ "duration": 19.435,
+ "tempo": 0.75,
+ "tempo_before": 0.75,
+ "sentence_pause": 1.0,
+ "title_read": "我和朋友吃饭。",
+ "title_variant": 0,
+ "loudness": {
+  "integrated_lufs": -16.38,
+  "sentence_max_dev_lu": 0.38,
+  "short_term_std_lu": 0.59,
+  "short_term_std_full_lu": 0.61,
+  "peak_dbfs": -1.95,
+  "buzz_hz": 2240.5,
+  "buzz_db": 5.5,
+  "comb_db": 0.43
+ },
+ "voice_cfg": {
+  "label": "Qwen3-TTS 克隆 ref_zh.wav（中文女声），0.75 倍速",
+  "engine": "worker",
+  "python": "self",
+  "script": "qwen3tts.py",
+  "mode": "clone",
+  "model_dir": "西班牙语/models/qwen3-base",
+  "language": "chinese",
+  "seed": 1234,
+  "num_threads": 4,
+  "dtype": "float32",
+  "ref_audio": "教学视频/第一册第1课/build/ref_zh.wav",
+  "ref_text": "同学们好，欢迎来到西班牙语课堂。今天我们一起学习发音、语法和课文，请大家跟着我认真练习。",
+  "lead_in": 0.5,
+  "sentence_pause": 0.8,
+  "tail": 1.2,
+  "clause_pause": 0.35,
+  "lufs": -16.0,
+  "kbps": 128,
+  "debuzz": [],
+  "max_s_per_char": 0.4,
+  "tempo": 0.75,
+  "pitch_cents": 0
+ },
+ "sentences": [
+  {
+   "k": 1,
+   "para": 0,
+   "start": 0.5,
+   "end": 1.891,
+   "parts": [
+    [
+     0.5,
+     1.891
+    ]
+   ],
+   "segments": [
+    "我和朋友吃饭。"
+   ],
+   "text": "我和朋友吃饭。",
+   "read": "我和朋友吃饭。",
+   "asr_final": "我和朋友吃饭"
+  },
+  {
+   "k": 2,
+   "para": 1,
+   "start": 2.891,
+   "end": 6.048,
+   "parts": [
+    [
+     2.891,
+     3.872
+    ],
+    [
+     4.222,
+     6.048
+    ]
+   ],
+   "segments": [
+    "今天晚上，",
+    "我和朋友一起吃饭。"
+   ],
+   "text": "今天晚上，我和朋友一起吃饭。",
+   "read": "今天晚上，我和朋友一起吃饭。",
+   "asr_final": "今天晚上我和朋友一起吃饭"
+  },
+  {
+   "k": 3,
+   "para": 1,
+   "start": 7.048,
+   "end": 8.662,
+   "parts": [
+    [
+     7.048,
+     8.662
+    ]
+   ],
+   "segments": [
+    "我们想吃面条。"
+   ],
+   "text": "我们想吃面条。",
+   "read": "我们想吃面条。",
+   "asr_final": "我们想吃面条"
+  },
+  {
+   "k": 4,
+   "para": 1,
+   "start": 9.662,
+   "end": 11.312,
+   "parts": [
+    [
+     9.662,
+     11.312
+    ]
+   ],
+   "segments": [
+    "朋友还要一杯茶。"
+   ],
+   "text": "朋友还要一杯茶。",
+   "read": "朋友还要一杯茶。",
+   "asr_final": "朋友还要一杯茶"
+  },
+  {
+   "k": 5,
+   "para": 1,
+   "start": 12.312,
+   "end": 14.474,
+   "parts": [
+    [
+     12.312,
+     13.184
+    ],
+    [
+     13.534,
+     14.474
+    ]
+   ],
+   "segments": [
+    "我喝水，",
+    "不喝茶。"
+   ],
+   "text": "我喝水，不喝茶。",
+   "read": "我喝水，不喝茶。",
+   "asr_final": "我喝水不喝茶"
+  },
+  {
+   "k": 6,
+   "para": 1,
+   "start": 15.474,
+   "end": 18.235,
+   "parts": [
+    [
+     15.474,
+     16.435
+    ],
+    [
+     16.785,
+     18.235
+    ]
+   ],
+   "segments": [
+    "吃完饭，",
+    "我们一起回家。"
+   ],
+   "text": "吃完饭，我们一起回家。",
+   "read": "吃完饭，我们一起回家。",
+   "asr_final": "吃完饭我们一起回家"
+  }
+ ]
+}

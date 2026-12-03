@@ -1,0 +1,264 @@
+{
+ "voice": "qwen3_M1F5_25",
+ "file": "daily_c1_23.mp3",
+ "duration": 59.71,
+ "sentence_pause": 1.0,
+ "loudness": {
+  "integrated_lufs": -16.52,
+  "sentence_max_dev_lu": 0.46,
+  "short_term_std_lu": 0.94,
+  "short_term_std_full_lu": 0.98,
+  "peak_dbfs": -1.77,
+  "buzz_hz": 5474.9,
+  "buzz_db": 5.8,
+  "comb_db": 0.15
+ },
+ "voice_cfg": {
+  "label": "Qwen3-TTS 1.7B（克隆合成音色 Supertonic 3 M1+F5 0.25：更细、稍高的西语男声；真人感最强，2026-10-15 自然度机测 4.26，Supertonic 约 3.4）。2026-11-10 分级阅读第二批（原速）：加 safe_short_term 0.97 和 leveler_ladder，短时响度波动超过安全线时只对这一篇依次加强慢速电平再试（同 qwen3_M1F5_25_slow；默认一档 1.0 秒 ±4 dB 不变，已通过的篇目结果不变）。2026-11-24 每日一读第二批：leveler_ladder 末尾也加 0.4 秒 ±10 dB、0.3 秒 ±12 dB 两档（同 qwen3_M1F5_25_slow；B1-16 在句间 0.8 秒、前四档的短时响度波动是 1.11—1.00 LU）；只有前面各档都不过才会用到，已通过的篇目结果不变",
+  "engine": "worker",
+  "python": "self",
+  "script": "qwen3tts.py",
+  "mode": "clone",
+  "model_dir": "西班牙语/models/qwen3-base",
+  "language": "spanish",
+  "seed": 1234,
+  "num_threads": 4,
+  "dtype": "float32",
+  "ref_audio": "西班牙语/配音选型/参考音色/M1F5_25.wav",
+  "lead_in": 0.5,
+  "sentence_pause": 1.0,
+  "tail": 1.2,
+  "clause_pause": 0.28,
+  "lufs": -16.0,
+  "kbps": 128,
+  "debuzz": [],
+  "safe_short_term": 0.97,
+  "leveler_ladder": [
+   [
+    0.75,
+    6.0
+   ],
+   [
+    0.75,
+    8.0
+   ],
+   [
+    0.5,
+    8.0
+   ],
+   [
+    0.4,
+    10.0
+   ],
+   [
+    0.3,
+    12.0
+   ]
+  ],
+  "leveler_win": 0.3,
+  "leveler_rng": 12.0
+ },
+ "sentences": [
+  {
+   "k": 1,
+   "para": 1,
+   "start": 0.5,
+   "end": 2.02,
+   "parts": [
+    [
+     0.5,
+     2.02
+    ]
+   ],
+   "segments": [
+    "Leer en voz alta."
+   ],
+   "text": "Leer en voz alta.",
+   "read": "Leer en voz alta."
+  },
+  {
+   "k": 2,
+   "para": 2,
+   "start": 3.02,
+   "end": 11.15,
+   "parts": [
+    [
+     3.02,
+     3.98
+    ],
+    [
+     4.26,
+     5.81
+    ],
+    [
+     6.09,
+     7.76
+    ],
+    [
+     8.04,
+     9.47
+    ],
+    [
+     9.75,
+     11.15
+    ]
+   ],
+   "segments": [
+    "Cada noche,",
+    "después de cenar,",
+    "me siento en la butaca,",
+    "bajo la lámpara de pie,",
+    "con un libro abierto."
+   ],
+   "text": "Cada noche, después de cenar, me siento en la butaca, bajo la lámpara de pie, con un libro abierto.",
+   "read": "Cada noche, después de cenar, me siento en la butaca, bajo la lámpara de pie, con un libro abierto."
+  },
+  {
+   "k": 3,
+   "para": 2,
+   "start": 12.15,
+   "end": 18.82,
+   "parts": [
+    [
+     12.15,
+     13.14
+    ],
+    [
+     13.42,
+     14.79
+    ],
+    [
+     15.07,
+     18.82
+    ]
+   ],
+   "segments": [
+    "Frente a mí,",
+    "en una silla pequeña,",
+    "mi hija Inés escucha muy atenta mientras yo le leo un capítulo."
+   ],
+   "text": "Frente a mí, en una silla pequeña, mi hija Inés escucha muy atenta mientras yo le leo un capítulo.",
+   "read": "Frente a mí, en una silla pequeña, mi hija Inés escucha muy atenta mientras yo le leo un capítulo."
+  },
+  {
+   "k": 4,
+   "para": 2,
+   "start": 19.82,
+   "end": 25.36,
+   "parts": [
+    [
+     19.82,
+     21.69
+    ],
+    [
+     21.97,
+     25.36
+    ]
+   ],
+   "segments": [
+    "A veces se ríe antes de tiempo,",
+    "porque se sabe el cuento de memoria y anticipa cada giro."
+   ],
+   "text": "A veces se ríe antes de tiempo, porque se sabe el cuento de memoria y anticipa cada giro.",
+   "read": "A veces se ríe antes de tiempo, porque se sabe el cuento de memoria y anticipa cada giro."
+  },
+  {
+   "k": 5,
+   "para": 3,
+   "start": 26.36,
+   "end": 33.97,
+   "parts": [
+    [
+     26.36,
+     27.68
+    ],
+    [
+     27.96,
+     30.03
+    ],
+    [
+     30.31,
+     33.97
+    ]
+   ],
+   "segments": [
+    "Durante mucho tiempo,",
+    "leer en voz alta fue lo habitual;",
+    "la lectura silenciosa y solitaria es una costumbre más reciente."
+   ],
+   "text": "Durante mucho tiempo, leer en voz alta fue lo habitual; la lectura silenciosa y solitaria es una costumbre más reciente.",
+   "read": "Durante mucho tiempo, leer en voz alta fue lo habitual; la lectura silenciosa y solitaria es una costumbre más reciente."
+  },
+  {
+   "k": 6,
+   "para": 3,
+   "start": 34.97,
+   "end": 42.22,
+   "parts": [
+    [
+     34.97,
+     38.42
+    ],
+    [
+     38.7,
+     42.22
+    ]
+   ],
+   "segments": [
+    "Leer para otro exige respetar el ritmo de cada frase,",
+    "respirar donde lo pide la puntuación y no saltarse nada."
+   ],
+   "text": "Leer para otro exige respetar el ritmo de cada frase, respirar donde lo pide la puntuación y no saltarse nada.",
+   "read": "Leer para otro exige respetar el ritmo de cada frase, respirar donde lo pide la puntuación y no saltarse nada."
+  },
+  {
+   "k": 7,
+   "para": 3,
+   "start": 43.22,
+   "end": 50.21,
+   "parts": [
+    [
+     43.22,
+     46.35
+    ],
+    [
+     46.63,
+     50.21
+    ]
+   ],
+   "segments": [
+    "Además, la voz convierte la lectura en un regalo:",
+    "quien escucha recibe la historia envuelta en el timbre de alguien cercano."
+   ],
+   "text": "Además, la voz convierte la lectura en un regalo: quien escucha recibe la historia envuelta en el timbre de alguien cercano.",
+   "read": "Además, la voz convierte la lectura en un regalo: quien escucha recibe la historia envuelta en el timbre de alguien cercano."
+  },
+  {
+   "k": 8,
+   "para": 3,
+   "start": 51.21,
+   "end": 58.51,
+   "parts": [
+    [
+     51.21,
+     53.09
+    ],
+    [
+     53.37,
+     55.75
+    ],
+    [
+     56.03,
+     58.51
+    ]
+   ],
+   "segments": [
+    "Cuando Inés por fin se duerme,",
+    "yo sigo leyendo un rato sin bajar la voz,",
+    "como si el libro también necesitara un oyente."
+   ],
+   "text": "Cuando Inés por fin se duerme, yo sigo leyendo un rato sin bajar la voz, como si el libro también necesitara un oyente.",
+   "read": "Cuando Inés por fin se duerme, yo sigo leyendo un rato sin bajar la voz, como si el libro también necesitara un oyente."
+  }
+ ]
+}

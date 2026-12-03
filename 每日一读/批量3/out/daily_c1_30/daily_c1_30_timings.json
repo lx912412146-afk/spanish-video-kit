@@ -1,0 +1,254 @@
+{
+ "voice": "qwen3_M1F5_25",
+ "file": "daily_c1_30.mp3",
+ "duration": 59.14,
+ "sentence_pause": 1.0,
+ "loudness": {
+  "integrated_lufs": -16.48,
+  "sentence_max_dev_lu": 0.3,
+  "short_term_std_lu": 0.94,
+  "short_term_std_full_lu": 0.94,
+  "peak_dbfs": -1.83,
+  "buzz_hz": 13500.0,
+  "buzz_db": 6.4,
+  "comb_db": -0.57
+ },
+ "voice_cfg": {
+  "label": "Qwen3-TTS 1.7B（克隆合成音色 Supertonic 3 M1+F5 0.25：更细、稍高的西语男声；真人感最强，2026-10-15 自然度机测 4.26，Supertonic 约 3.4）。2026-11-10 分级阅读第二批（原速）：加 safe_short_term 0.97 和 leveler_ladder，短时响度波动超过安全线时只对这一篇依次加强慢速电平再试（同 qwen3_M1F5_25_slow；默认一档 1.0 秒 ±4 dB 不变，已通过的篇目结果不变）。2026-11-24 每日一读第二批：leveler_ladder 末尾也加 0.4 秒 ±10 dB、0.3 秒 ±12 dB 两档（同 qwen3_M1F5_25_slow；B1-16 在句间 0.8 秒、前四档的短时响度波动是 1.11—1.00 LU）；只有前面各档都不过才会用到，已通过的篇目结果不变",
+  "engine": "worker",
+  "python": "self",
+  "script": "qwen3tts.py",
+  "mode": "clone",
+  "model_dir": "西班牙语/models/qwen3-base",
+  "language": "spanish",
+  "seed": 1234,
+  "num_threads": 4,
+  "dtype": "float32",
+  "ref_audio": "西班牙语/配音选型/参考音色/M1F5_25.wav",
+  "lead_in": 0.5,
+  "sentence_pause": 1.0,
+  "tail": 1.2,
+  "clause_pause": 0.28,
+  "lufs": -16.0,
+  "kbps": 128,
+  "debuzz": [],
+  "safe_short_term": 0.97,
+  "leveler_ladder": [
+   [
+    0.75,
+    6.0
+   ],
+   [
+    0.75,
+    8.0
+   ],
+   [
+    0.5,
+    8.0
+   ],
+   [
+    0.4,
+    10.0
+   ],
+   [
+    0.3,
+    12.0
+   ]
+  ],
+  "leveler_win": 0.75,
+  "leveler_rng": 6.0
+ },
+ "sentences": [
+  {
+   "k": 1,
+   "para": 1,
+   "start": 0.5,
+   "end": 2.17,
+   "parts": [
+    [
+     0.5,
+     2.17
+    ]
+   ],
+   "segments": [
+    "La vejez como etapa plena."
+   ],
+   "text": "La vejez como etapa plena.",
+   "read": "La vejez como etapa plena."
+  },
+  {
+   "k": 2,
+   "para": 2,
+   "start": 3.17,
+   "end": 9.74,
+   "parts": [
+    [
+     3.17,
+     4.57
+    ],
+    [
+     4.85,
+     7.49
+    ],
+    [
+     7.77,
+     9.74
+    ]
+   ],
+   "segments": [
+    "Cuando visito a mi padre,",
+    "lo primero que veo es el banco del jardín,",
+    "rodeado de rosales en flor."
+   ],
+   "text": "Cuando visito a mi padre, lo primero que veo es el banco del jardín, rodeado de rosales en flor.",
+   "read": "Cuando visito a mi padre, lo primero que veo es el banco del jardín, rodeado de rosales en flor."
+  },
+  {
+   "k": 3,
+   "para": 2,
+   "start": 10.74,
+   "end": 16.16,
+   "parts": [
+    [
+     10.74,
+     13.82
+    ],
+    [
+     14.1,
+     16.16
+    ]
+   ],
+   "segments": [
+    "Sobre el asiento ha dejado un sombrero de paja y un libro,",
+    "con el bastón apoyado en el respaldo."
+   ],
+   "text": "Sobre el asiento ha dejado un sombrero de paja y un libro, con el bastón apoyado en el respaldo.",
+   "read": "Sobre el asiento ha dejado un sombrero de paja y un libro, con el bastón apoyado en el respaldo."
+  },
+  {
+   "k": 4,
+   "para": 2,
+   "start": 17.16,
+   "end": 26.71,
+   "parts": [
+    [
+     17.16,
+     19.16
+    ],
+    [
+     19.44,
+     23.96
+    ],
+    [
+     24.24,
+     25.64
+    ],
+    [
+     25.92,
+     26.71
+    ]
+   ],
+   "segments": [
+    "A sus años camina despacio,",
+    "pero sigue leyendo cada tarde y cuidando las rosas con una paciencia que yo,",
+    "siempre apresurado,",
+    "no tengo."
+   ],
+   "text": "A sus años camina despacio, pero sigue leyendo cada tarde y cuidando las rosas con una paciencia que yo, siempre apresurado, no tengo.",
+   "read": "A sus años camina despacio, pero sigue leyendo cada tarde y cuidando las rosas con una paciencia que yo, siempre apresurado, no tengo."
+  },
+  {
+   "k": 5,
+   "para": 3,
+   "start": 27.71,
+   "end": 34.12,
+   "parts": [
+    [
+     27.71,
+     30.45
+    ],
+    [
+     30.73,
+     34.12
+    ]
+   ],
+   "segments": [
+    "Solemos hablar de la vejez en términos de pérdida,",
+    "como si a partir de cierta edad la vida solo pudiera menguar."
+   ],
+   "text": "Solemos hablar de la vejez en términos de pérdida, como si a partir de cierta edad la vida solo pudiera menguar.",
+   "read": "Solemos hablar de la vejez en términos de pérdida, como si a partir de cierta edad la vida solo pudiera menguar."
+  },
+  {
+   "k": 6,
+   "para": 3,
+   "start": 35.12,
+   "end": 43.5,
+   "parts": [
+    [
+     35.12,
+     36.69
+    ],
+    [
+     36.97,
+     38.26
+    ],
+    [
+     38.54,
+     43.5
+    ]
+   ],
+   "segments": [
+    "Las pérdidas existen,",
+    "desde luego,",
+    "pero no agotan una etapa que trae libertad, serenidad y una curiosidad sin prisa."
+   ],
+   "text": "Las pérdidas existen, desde luego, pero no agotan una etapa que trae libertad, serenidad y una curiosidad sin prisa.",
+   "read": "Las pérdidas existen, desde luego, pero no agotan una etapa que trae libertad, serenidad y una curiosidad sin prisa."
+  },
+  {
+   "k": 7,
+   "para": 3,
+   "start": 44.5,
+   "end": 49.83,
+   "parts": [
+    [
+     44.5,
+     45.94
+    ],
+    [
+     46.22,
+     49.83
+    ]
+   ],
+   "segments": [
+    "Ya sin nada que demostrar,",
+    "mi padre ha empezado a estudiar botánica por puro placer."
+   ],
+   "text": "Ya sin nada que demostrar, mi padre ha empezado a estudiar botánica por puro placer.",
+   "read": "Ya sin nada que demostrar, mi padre ha empezado a estudiar botánica por puro placer."
+  },
+  {
+   "k": 8,
+   "para": 3,
+   "start": 50.83,
+   "end": 57.94,
+   "parts": [
+    [
+     50.83,
+     54.72
+    ],
+    [
+     55.0,
+     57.94
+    ]
+   ],
+   "segments": [
+    "Quizá una sociedad obsesionada con producir no sepa ver esa plenitud,",
+    "pero yo la reconozco cada vez que vuelvo a este jardín."
+   ],
+   "text": "Quizá una sociedad obsesionada con producir no sepa ver esa plenitud, pero yo la reconozco cada vez que vuelvo a este jardín.",
+   "read": "Quizá una sociedad obsesionada con producir no sepa ver esa plenitud, pero yo la reconozco cada vez que vuelvo a este jardín."
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "id": "daily_b2_27",
+ "level": "B2",
+ "no": 27,
+ "title_es": "Aprender jugando",
+ "title_zh": "在游戏中学习",
+ "slogan": "每日一读 积少成多",
+ "voice": "qwen3_M1F5_25",
+ "_说明": "西班牙语每日一读 B2 第 27 篇。原创短文。语法：过去未完成时（pensaba、temían）、temer que + 过去虚拟式（restara）、副动词作方式状语（disfrutando，呼应标题 Aprender jugando）、自复被动（se aprende、se recuerda）、现在完成时（he observado）、no … sino、条件式（no debería ser）；连接语 en cambio、sin embargo、además、de hecho、por lo tanto。9 句，130 词。第一人称叙述者为男性（como maestro）。maestro 是小学老师；perder el tiempo 译作“浪费时间”；rompecabezas 是单数，译作“一盒拼图”；rotuladores 译作“彩笔”；第 2 句的彩色积木、拼图、彩笔和地球仪和插图里教室桌上的东西一一对应；restar seriedad 是“使不够严肃”；第 9 句 una manera seria de aprender 和第 5 句的 seriedad 前后呼应。第 1 句原想用 Cuando empecé a trabajar，empecé 和 a 元音连读，改为 En mis primeros años como maestro。第 3、4 句句首的 Con los bloques、Con el globo 很短，后面不加逗号，也避开逗号前的复数词尾 bloques。第 2 句 bloques de colores, un rompecabezas, varios rotuladores y un globo terráqueo 是名词列举（A, B, C y D），colores、rompecabezas 后的两个逗号不停顿；第 6 句 concentración, paciencia y cooperación 是名词列举，concentración 后的逗号不停顿；第 2 句 en cambio 两边、第 7 句 cuando 从句后的逗号照常停顿。审校改动：第 3 句 aprenden a sumar y a medir 改为 aprenden a sumar y medir。sumar y a 里正好有 mar y a，第二批 a mar y a 连读被识别成 María，编写要求要避开这类结构；aprender a 后面并列两个原形动词时第二个 a 可以省（aprender a leer y escribir），译文不变。",
+ "no_pause_commas": {
+  "2": [
+   {
+    "after": "colores,",
+    "why": "列举：bloques de colores, un rompecabezas, varios rotuladores y un globo terráqueo（A, B, C y D）"
+   },
+   {
+    "after": "rompecabezas,",
+    "why": "同一个列举：un rompecabezas, varios rotuladores y un globo terráqueo"
+   }
+  ],
+  "6": [
+   {
+    "after": "concentración,",
+    "why": "列举：concentración, paciencia y cooperación（A, B y C）"
+   }
+  ]
+ },
+ "vocab": [
+  [
+   "maestro",
+   "小学老师",
+   "maestro"
+  ],
+  [
+   "perder el tiempo",
+   "浪费时间",
+   "perder el tiempo"
+  ],
+  [
+   "bloque",
+   "积木",
+   "bloques"
+  ],
+  [
+   "rompecabezas",
+   "拼图",
+   "rompecabezas"
+  ],
+  [
+   "rotulador",
+   "彩笔",
+   "rotuladores"
+  ],
+  [
+   "globo terráqueo",
+   "地球仪",
+   "globo terráqueo"
+  ],
+  [
+   "sumar",
+   "做加法",
+   "sumar"
+  ],
+  [
+   "sin darse cuenta",
+   "不知不觉",
+   "sin darse cuenta"
+  ],
+  [
+   "planear",
+   "计划",
+   "planean"
+  ],
+  [
+   "restar",
+   "削弱",
+   "restara"
+  ],
+  [
+   "seriedad",
+   "严肃",
+   "seriedad"
+  ],
+  [
+   "esforzarse",
+   "努力",
+   "esforzarse"
+  ],
+  [
+   "salir mal",
+   "搞砸",
+   "sale mal"
+  ],
+  [
+   "fracaso",
+   "失败",
+   "fracaso"
+  ],
+  [
+   "premio",
+   "奖励",
+   "premio"
+  ]
+ ],
+ "paras": [
+  [
+   {
+    "es": "En mis primeros años como maestro, pensaba que jugar en clase era perder el tiempo.",
+    "zh": "刚当小学老师的那几年，我认为在课堂上玩游戏就是浪费时间。"
+   },
+   {
+    "es": "Hoy, en cambio, sobre la mesa del aula hay bloques de colores, un rompecabezas, varios rotuladores y un globo terráqueo.",
+    "zh": "如今，教室的桌子上却摆着彩色积木、一盒拼图、几支彩笔和一个地球仪。"
+   },
+   {
+    "es": "Con los bloques los niños aprenden a sumar y medir sin darse cuenta.",
+    "zh": "孩子们用积木搭搭拼拼，不知不觉就学会了加法和测量。"
+   },
+   {
+    "es": "Con el globo planean viajes imaginarios y descubren dónde está cada país.",
+    "zh": "他们转着地球仪，计划一场场想象中的旅行，弄清每个国家在哪里。"
+   }
+  ],
+  [
+   {
+    "es": "Al principio, algunas familias temían que tanto juego restara seriedad al aprendizaje.",
+    "zh": "起初，一些家长担心玩得太多会让学习变得不够严肃。"
+   },
+   {
+    "es": "Sin embargo, jugar no es lo opuesto a esforzarse: exige concentración, paciencia y cooperación.",
+    "zh": "然而，玩耍并不是努力的反面：它需要专注、耐心与合作。"
+   },
+   {
+    "es": "Además, cuando un juego sale mal, los niños vuelven a intentarlo sin miedo al fracaso.",
+    "zh": "此外，游戏玩砸了，孩子们会再试一次，并不害怕失败。"
+   },
+   {
+    "es": "De hecho, he observado que lo que se aprende disfrutando se recuerda mejor.",
+    "zh": "事实上，我注意到，在快乐中学到的东西记得更牢。"
+   },
+   {
+    "es": "Por lo tanto, el juego no debería ser un premio, sino una manera seria de aprender.",
+    "zh": "因此，游戏不应只是一种奖励，而应是一种严肃的学习方式。"
+   }
+  ]
+ ]
+}
